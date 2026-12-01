@@ -97,7 +97,7 @@
     "dividendYield": 7.22,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 7.22,
+    "indicatedDividendYield": 7.24,
     "secYield": 7.23,
     "secYieldUnsubsidized": 7.23,
     "tr1yText": "3.84%",
@@ -108,7 +108,7 @@
     "cagr5yText": "4.72%",
     "cagr10yText": "4.46%",
     "siAnnText": "3.81%",
-    "indicatedDividendYieldText": "7.22%",
+    "indicatedDividendYieldText": "7.24%",
     "dividendYieldText": "7.22%",
     "secYieldText": "7.23%",
     "secYieldUnsubsidizedText": "7.23%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/01/2026",
+        "12/01/2026",
+        "12/04/2026",
+        "0.242235",
+        "-",
+        "-"
+      ],
       [
         "11/02/2026",
         "11/02/2026",
@@ -1434,7 +1442,7 @@
     ]
   },
   "holdings": {
-    "totalRows": 623,
+    "totalRows": 625,
     "pageSize": 250,
     "pageCount": 3,
     "pages": [
@@ -1442,7 +1450,7 @@
       "./holdings/002.json",
       "./holdings/003.json"
     ],
-    "asOfDate": "27-Nov-2026",
+    "asOfDate": "30-Nov-2026",
     "status": "ok"
   },
   "history": {
