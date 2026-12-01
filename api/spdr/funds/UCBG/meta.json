@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$48.13",
-    "value": 48.13,
-    "asOfDate": "Nov 27 2026"
+    "display": "$48.40",
+    "value": 48.4,
+    "asOfDate": "Nov 30 2026"
   },
   "aum": {
-    "display": "$2,401.49 M",
-    "value": 2401490000,
-    "asOfDate": "Nov 27 2026"
+    "display": "$2,415.34 M",
+    "value": 2415340000,
+    "asOfDate": "Nov 30 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$48.05",
-    "premiumDiscount": "0.06%"
+    "closePrice": "$48.46",
+    "premiumDiscount": "-0.08%"
   },
   "inceptionDate": "Sep 01 2026",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.37,
+    "dividendYield": 0.36,
     "dividendYieldSource": "indicated",
     "dividendYieldBasis": "indicated",
-    "indicatedDividendYield": 0.37,
+    "indicatedDividendYield": 0.36,
     "secYield": 1.45,
     "secYieldUnsubsidized": 1.45,
     "tr1yText": null,
@@ -108,8 +108,8 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": null,
-    "indicatedDividendYieldText": "0.37%",
-    "dividendYieldText": "0.37%",
+    "indicatedDividendYieldText": "0.36%",
+    "dividendYieldText": "0.36%",
     "secYieldText": "1.45%",
     "secYieldUnsubsidizedText": "1.45%",
     "ytdText": null,
@@ -138,7 +138,7 @@
     ]
   },
   "holdings": {
-    "totalRows": 889,
+    "totalRows": 904,
     "pageSize": 250,
     "pageCount": 4,
     "pages": [
@@ -147,11 +147,11 @@
       "./holdings/003.json",
       "./holdings/004.json"
     ],
-    "asOfDate": "27-Nov-2026",
+    "asOfDate": "30-Nov-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 62,
+    "totalRows": 63,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -159,12 +159,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 62,
+    "totalRows": 63,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "27-Nov-2026"
+    "asOfDate": "30-Nov-2026"
   }
 }
