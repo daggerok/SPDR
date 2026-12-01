@@ -2,7 +2,7 @@
   "ticker": "RWX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 5020,
+  "totalRows": 5021,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "12-Dec-2018",
+      "NAV": "37.394401",
+      "Shares Outstanding": "65135379",
+      "Total Net Assets": "2435698494.81"
+    },
     {
       "Date": "11-Dec-2018",
       "NAV": "36.845873",
@@ -6003,12 +6009,6 @@
       "NAV": "41.785297",
       "Shares Outstanding": "117335379",
       "Total Net Assets": "4902893619.07"
-    },
-    {
-      "Date": "22-Dec-2014",
-      "NAV": "41.976788",
-      "Shares Outstanding": "117335379",
-      "Total Net Assets": "4925362294.08"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "GNR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4080,
+  "totalRows": 4081,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "01-Dec-2022",
+      "NAV": "60.338026",
+      "Shares Outstanding": "60250000",
+      "Total Net Assets": "3635365250.44"
+    },
     {
       "Date": "30-Nov-2022",
       "NAV": "59.986709",
@@ -6003,12 +6009,6 @@
       "NAV": "43.579526",
       "Shares Outstanding": "31200000",
       "Total Net Assets": "1359681213.12"
-    },
-    {
-      "Date": "12-Dec-2018",
-      "NAV": "43.62181",
-      "Shares Outstanding": "31200000",
-      "Total Net Assets": "1361000485.28"
     }
   ]
 }

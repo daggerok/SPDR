@@ -40,7 +40,7 @@
   "pricing": {
     "exchange": "NYSE ARCA",
     "closePrice": "$72.16",
-    "premiumDiscount": null
+    "premiumDiscount": "-0.17%"
   },
   "inceptionDate": "Jun 25 2018",
   "returns": {
@@ -131,7 +131,7 @@
     "status": "empty"
   },
   "history": {
-    "totalRows": 2159,
+    "totalRows": 2160,
     "pageSize": 1000,
     "pageCount": 3,
     "pages": [
@@ -141,12 +141,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 487,
+    "totalRows": 488,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "27-Nov-2026"
+    "asOfDate": "30-Nov-2026"
   }
 }

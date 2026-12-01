@@ -40,7 +40,7 @@
   "pricing": {
     "exchange": "NYSE ARCA",
     "closePrice": "$334.40",
-    "premiumDiscount": null
+    "premiumDiscount": "-0.14%"
   },
   "inceptionDate": "Nov 18 2004",
   "returns": {
@@ -131,7 +131,7 @@
     "status": "empty"
   },
   "history": {
-    "totalRows": 5581,
+    "totalRows": 5582,
     "pageSize": 1000,
     "pageCount": 6,
     "pages": [
@@ -144,12 +144,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 487,
+    "totalRows": 488,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "27-Nov-2026"
+    "asOfDate": "30-Nov-2026"
   }
 }
