@@ -2,7 +2,7 @@
   "ticker": "SPAB",
   "page": 36,
   "pageSize": 250,
-  "totalRows": 8780,
+  "totalRows": 8781,
   "headers": [
     "Name",
     "Identifier",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FED HM LN PC POOL C01375 FG 07/32 FIXED 6.5",
+      "Identifier": "US31292HQ494",
+      "SEDOL": "B9JS621",
+      "Weight": "0.000002",
+      "Coupon": "6.5",
+      "Par Value": "203.7",
+      "Market Value": "208.26",
+      "Local Currency": "USD",
+      "Maturity": "07/01/2032"
+    },
     {
       "Name": "FED HM LN PC POOL A79022 FG 07/38 FIXED 5.5",
       "Identifier": "US3128LDAX28",
@@ -338,10 +349,10 @@
       "Name": "US DOLLAR",
       "Identifier": "999USDZ92",
       "SEDOL": "-",
-      "Weight": "-0.000243",
+      "Weight": "-0.013877",
       "Coupon": "0",
-      "Par Value": "-25310.95",
-      "Market Value": "-25310.95",
+      "Par Value": "-1446934.72",
+      "Market Value": "-1446934.72",
       "Local Currency": "USD",
       "Maturity": "-"
     }
