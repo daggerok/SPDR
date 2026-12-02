@@ -2,7 +2,7 @@
   "ticker": "NZAC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 3020,
+  "totalRows": 3021,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "01-Dec-2026",
+      "NAV": "44.431602",
+      "Shares Outstanding": "4300000",
+      "Total Net Assets": "191055887.41"
+    },
     {
       "Date": "30-Nov-2026",
       "NAV": "44.177675",
@@ -6003,12 +6009,6 @@
       "NAV": "26.894877",
       "Shares Outstanding": "8500000",
       "Total Net Assets": "228606452.87"
-    },
-    {
-      "Date": "05-Dec-2022",
-      "NAV": "27.213288",
-      "Shares Outstanding": "8500000",
-      "Total Net Assets": "231312950.19"
     }
   ]
 }

@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$44.18",
-    "value": 44.18,
-    "asOfDate": "Nov 30 2026"
+    "display": "$44.43",
+    "value": 44.43,
+    "asOfDate": "Dec 01 2026"
   },
   "aum": {
-    "display": "$189.96 M",
-    "value": 189960000,
-    "asOfDate": "Nov 30 2026"
+    "display": "$191.06 M",
+    "value": 191060000,
+    "asOfDate": "Dec 01 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$44.26",
-    "premiumDiscount": "0.11%"
+    "closePrice": "$44.55",
+    "premiumDiscount": "0.29%"
   },
   "inceptionDate": "Nov 25 2014",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 0.67,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 1.34,
+    "indicatedDividendYield": 1.95,
     "secYield": 1.32,
     "secYieldUnsubsidized": 1.32,
     "tr1yText": "7.48%",
@@ -108,7 +108,7 @@
     "cagr5yText": "8.58%",
     "cagr10yText": "11.69%",
     "siAnnText": "9.80%",
-    "indicatedDividendYieldText": "1.34%",
+    "indicatedDividendYieldText": "1.95%",
     "dividendYieldText": "0.67%",
     "secYieldText": "1.32%",
     "secYieldUnsubsidizedText": "1.32%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/02/2026",
+        "12/02/2026",
+        "12/08/2026",
+        "0.433714",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "06/01/2026",
         "06/01/2026",
@@ -322,19 +330,20 @@
     ]
   },
   "holdings": {
-    "totalRows": 747,
+    "totalRows": 753,
     "pageSize": 250,
-    "pageCount": 3,
+    "pageCount": 4,
     "pages": [
       "./holdings/001.json",
       "./holdings/002.json",
-      "./holdings/003.json"
+      "./holdings/003.json",
+      "./holdings/004.json"
     ],
-    "asOfDate": "30-Nov-2026",
+    "asOfDate": "01-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 3020,
+    "totalRows": 3021,
     "pageSize": 1000,
     "pageCount": 4,
     "pages": [
@@ -345,12 +354,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 479,
+    "totalRows": 480,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "30-Nov-2026"
+    "asOfDate": "01-Dec-2026"
   }
 }

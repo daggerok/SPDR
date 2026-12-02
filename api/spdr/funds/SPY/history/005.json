@@ -2,7 +2,7 @@
   "ticker": "SPY",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 5789,
+  "totalRows": 5790,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "07-Jan-2011",
+      "NAV": "127.15139",
+      "Shares Outstanding": "728482116",
+      "Total Net Assets": "92627513987.44"
+    },
     {
       "Date": "06-Jan-2011",
       "NAV": "127.386974",
@@ -6003,12 +6009,6 @@
       "NAV": "142.710174",
       "Shares Outstanding": "445772473",
       "Total Net Assets": "63616267345.79"
-    },
-    {
-      "Date": "22-Jan-2007",
-      "NAV": "142.207669",
-      "Shares Outstanding": "447172473",
-      "Total Net Assets": "63591354908.33"
     }
   ]
 }

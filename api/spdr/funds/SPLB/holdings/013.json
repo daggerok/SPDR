@@ -2,7 +2,7 @@
   "ticker": "SPLB",
   "page": 13,
   "pageSize": 250,
-  "totalRows": 3001,
+  "totalRows": 3003,
   "headers": [
     "Name",
     "Identifier",
@@ -16,15 +16,37 @@
   ],
   "rows": [
     {
+      "Name": "VODAFONE GROUP PLC SR UNSECURED 02/37 6.15",
+      "Identifier": "US92857WAQ33",
+      "SEDOL": "B1SBFX9",
+      "Weight": "0",
+      "Coupon": "6.15",
+      "Par Value": "0",
+      "Market Value": "0",
+      "Local Currency": "USD",
+      "Maturity": "02/27/2037"
+    },
+    {
       "Name": "UDR INC COMPANY GUAR 11/34 3.1",
       "Identifier": "US90265EAS90",
       "SEDOL": "BJK69Y7",
       "Weight": "-0.000001",
       "Coupon": "3.1",
       "Par Value": "0",
-      "Market Value": "-9.64",
+      "Market Value": "-9.82",
       "Local Currency": "USD",
       "Maturity": "11/01/2034"
+    },
+    {
+      "Name": "US DOLLAR",
+      "Identifier": "999USDZ92",
+      "SEDOL": "-",
+      "Weight": "-0.05739",
+      "Coupon": "0",
+      "Par Value": "-672663.02",
+      "Market Value": "-672663.02",
+      "Local Currency": "USD",
+      "Maturity": "-"
     }
   ]
 }

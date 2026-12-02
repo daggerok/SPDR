@@ -2,7 +2,7 @@
   "ticker": "XBI",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 5241,
+  "totalRows": 5242,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "14-Dec-2018",
+      "NAV": "76.725487",
+      "Shares Outstanding": "50000000",
+      "Total Net Assets": "3836274372.12"
+    },
     {
       "Date": "13-Dec-2018",
       "NAV": "77.780742",
@@ -6003,12 +6009,6 @@
       "NAV": "186.816366",
       "Shares Outstanding": "7500000",
       "Total Net Assets": "1401122746.81"
-    },
-    {
-      "Date": "24-Dec-2014",
-      "NAV": "182.722495",
-      "Shares Outstanding": "7250000",
-      "Total Net Assets": "1324738088.91"
     }
   ]
 }

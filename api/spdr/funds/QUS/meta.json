@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$194.22",
-    "value": 194.22,
-    "asOfDate": "Nov 30 2026"
+    "display": "$195.04",
+    "value": 195.04,
+    "asOfDate": "Dec 01 2026"
   },
   "aum": {
-    "display": "$1,693.61 M",
-    "value": 1693610000,
-    "asOfDate": "Nov 30 2026"
+    "display": "$1,587.62 M",
+    "value": 1587620000,
+    "asOfDate": "Dec 01 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$194.23",
-    "premiumDiscount": "-0.05%"
+    "closePrice": "$195.05",
+    "premiumDiscount": "0.04%"
   },
   "inceptionDate": "Apr 15 2015",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 0.52,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 1.04,
+    "indicatedDividendYield": 1.59,
     "secYield": 1.19,
     "secYieldUnsubsidized": 1.19,
     "tr1yText": "15.74%",
@@ -108,7 +108,7 @@
     "cagr5yText": "10.84%",
     "cagr10yText": "14.11%",
     "siAnnText": "12.70%",
-    "indicatedDividendYieldText": "1.04%",
+    "indicatedDividendYieldText": "1.59%",
     "dividendYieldText": "0.52%",
     "secYieldText": "1.19%",
     "secYieldUnsubsidizedText": "1.19%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/02/2026",
+        "12/02/2026",
+        "12/08/2026",
+        "1.553835",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "06/01/2026",
         "06/01/2026",
@@ -369,11 +377,11 @@
       "./holdings/001.json",
       "./holdings/002.json"
     ],
-    "asOfDate": "30-Nov-2026",
+    "asOfDate": "01-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 2925,
+    "totalRows": 2926,
     "pageSize": 1000,
     "pageCount": 3,
     "pages": [
@@ -383,12 +391,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 479,
+    "totalRows": 480,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "30-Nov-2026"
+    "asOfDate": "01-Dec-2026"
   }
 }
