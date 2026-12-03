@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$44.43",
-    "value": 44.43,
-    "asOfDate": "Dec 01 2026"
+    "display": "$44.01",
+    "value": 44.01,
+    "asOfDate": "Dec 02 2026"
   },
   "aum": {
-    "display": "$191.06 M",
-    "value": 191060000,
-    "asOfDate": "Dec 01 2026"
+    "display": "$189.24 M",
+    "value": 189240000,
+    "asOfDate": "Dec 02 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$44.55",
-    "premiumDiscount": "0.29%"
+    "closePrice": "$44.10",
+    "premiumDiscount": "0.20%"
   },
   "inceptionDate": "Nov 25 2014",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 0.66,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 1.95,
+    "indicatedDividendYield": 1.97,
     "secYield": 1.32,
     "secYieldUnsubsidized": 1.32,
     "tr1yText": "7.48%",
@@ -108,7 +108,7 @@
     "cagr5yText": "8.58%",
     "cagr10yText": "11.69%",
     "siAnnText": "9.80%",
-    "indicatedDividendYieldText": "1.95%",
+    "indicatedDividendYieldText": "1.97%",
     "dividendYieldText": "0.66%",
     "secYieldText": "1.32%",
     "secYieldUnsubsidizedText": "1.32%",
@@ -330,20 +330,19 @@
     ]
   },
   "holdings": {
-    "totalRows": 755,
+    "totalRows": 739,
     "pageSize": 250,
-    "pageCount": 4,
+    "pageCount": 3,
     "pages": [
       "./holdings/001.json",
       "./holdings/002.json",
-      "./holdings/003.json",
-      "./holdings/004.json"
+      "./holdings/003.json"
     ],
-    "asOfDate": "01-Dec-2026",
+    "asOfDate": "02-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 3021,
+    "totalRows": 3022,
     "pageSize": 1000,
     "pageCount": 4,
     "pages": [
@@ -354,12 +353,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 480,
+    "totalRows": 481,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "01-Dec-2026"
+    "asOfDate": "02-Dec-2026"
   }
 }

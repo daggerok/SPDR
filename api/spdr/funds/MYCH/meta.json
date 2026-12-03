@@ -30,17 +30,17 @@
   "nav": {
     "display": "$24.50",
     "value": 24.5,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "aum": {
-    "display": "$971.51 M",
-    "value": 971510000,
-    "asOfDate": "Dec 01 2026"
+    "display": "$975.13 M",
+    "value": 975130000,
+    "asOfDate": "Dec 02 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
     "closePrice": "$24.52",
-    "premiumDiscount": "0.05%"
+    "premiumDiscount": "0.10%"
   },
   "inceptionDate": "Sep 23 2024",
   "returns": {
@@ -353,11 +353,11 @@
       "./holdings/001.json",
       "./holdings/002.json"
     ],
-    "asOfDate": "01-Dec-2026",
+    "asOfDate": "02-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 550,
+    "totalRows": 551,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -365,12 +365,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 480,
+    "totalRows": 481,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "01-Dec-2026"
+    "asOfDate": "02-Dec-2026"
   }
 }

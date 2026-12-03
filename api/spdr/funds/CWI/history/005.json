@@ -2,7 +2,7 @@
   "ticker": "CWI",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 5008,
+  "totalRows": 5009,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "10-Jan-2011",
+      "NAV": "33.17382",
+      "Shares Outstanding": "12400000",
+      "Total Net Assets": "411355365.16"
+    },
     {
       "Date": "07-Jan-2011",
       "NAV": "33.464962",
@@ -6003,12 +6009,6 @@
       "NAV": "36.990128",
       "Shares Outstanding": "600000",
       "Total Net Assets": "22194076.59"
-    },
-    {
-      "Date": "23-Jan-2007",
-      "NAV": "36.820374",
-      "Shares Outstanding": "600000",
-      "Total Net Assets": "22092224.33"
     }
   ]
 }

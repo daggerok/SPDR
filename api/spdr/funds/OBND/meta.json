@@ -30,17 +30,17 @@
   "nav": {
     "display": "$24.54",
     "value": 24.54,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "aum": {
     "display": "$25.77 M",
     "value": 25770000,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "pricing": {
     "exchange": "Cboe BZX Exchange, Inc",
-    "closePrice": "$24.54",
-    "premiumDiscount": "-0.02%"
+    "closePrice": "$24.50",
+    "premiumDiscount": "-0.14%"
   },
   "inceptionDate": "Sep 27 2021",
   "returns": {
@@ -634,18 +634,18 @@
     ]
   },
   "holdings": {
-    "totalRows": 397,
+    "totalRows": 394,
     "pageSize": 250,
     "pageCount": 2,
     "pages": [
       "./holdings/001.json",
       "./holdings/002.json"
     ],
-    "asOfDate": "01-Dec-2026",
+    "asOfDate": "02-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 1301,
+    "totalRows": 1302,
     "pageSize": 1000,
     "pageCount": 2,
     "pages": [
@@ -654,12 +654,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 480,
+    "totalRows": 481,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "01-Dec-2026"
+    "asOfDate": "02-Dec-2026"
   }
 }

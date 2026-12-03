@@ -2,7 +2,7 @@
   "ticker": "ULST",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3306,
+  "totalRows": 3307,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "17-Dec-2018",
+      "NAV": "40.162283",
+      "Shares Outstanding": "2900000",
+      "Total Net Assets": "116470621.45"
+    },
     {
       "Date": "14-Dec-2018",
       "NAV": "40.159447",
@@ -6003,12 +6009,6 @@
       "NAV": "40.02062",
       "Shares Outstanding": "400000",
       "Total Net Assets": "16008248.01"
-    },
-    {
-      "Date": "26-Dec-2014",
-      "NAV": "40.033825",
-      "Shares Outstanding": "400000",
-      "Total Net Assets": "16013529.91"
     }
   ]
 }

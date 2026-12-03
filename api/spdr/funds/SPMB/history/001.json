@@ -2,7 +2,7 @@
   "ticker": "SPMB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4499,
+  "totalRows": 4500,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "02-Dec-2026",
+      "NAV": "21.3813",
+      "Shares Outstanding": "325500000",
+      "Total Net Assets": "6959613286.63"
+    },
     {
       "Date": "01-Dec-2026",
       "NAV": "21.398452",
@@ -6003,12 +6009,6 @@
       "NAV": "22.24336",
       "Shares Outstanding": "178500000",
       "Total Net Assets": "3970439694.01"
-    },
-    {
-      "Date": "06-Dec-2022",
-      "NAV": "21.987147",
-      "Shares Outstanding": "178500000",
-      "Total Net Assets": "3924705680.36"
     }
   ]
 }
