@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$23.97",
-    "value": 23.97,
-    "asOfDate": "Dec 02 2026"
+    "display": "$24.03",
+    "value": 24.03,
+    "asOfDate": "Dec 03 2026"
   },
   "aum": {
-    "display": "$19.42 M",
-    "value": 19420000,
-    "asOfDate": "Dec 02 2026"
+    "display": "$19.46 M",
+    "value": 19460000,
+    "asOfDate": "Dec 03 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$23.99",
-    "premiumDiscount": "-0.01%"
+    "closePrice": "$24.08",
+    "premiumDiscount": "0.23%"
   },
   "inceptionDate": "Jul 29 2025",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 10.33,
-    "dividendYield": 13.97,
+    "dividendYield": 13.93,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 15.36,
+    "indicatedDividendYield": 15.32,
     "secYield": 0.89,
     "secYieldUnsubsidized": 0.89,
     "tr1yText": "9.00%",
@@ -108,8 +108,8 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": "10.33%",
-    "indicatedDividendYieldText": "15.36%",
-    "dividendYieldText": "13.97%",
+    "indicatedDividendYieldText": "15.32%",
+    "dividendYieldText": "13.93%",
     "secYieldText": "0.89%",
     "secYieldUnsubsidizedText": "0.89%",
     "ytdText": "6.61%",
@@ -258,17 +258,17 @@
     ]
   },
   "holdings": {
-    "totalRows": 4,
+    "totalRows": 5,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "02-Dec-2026",
+    "asOfDate": "03-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 340,
+    "totalRows": 341,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -276,12 +276,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 340,
+    "totalRows": 341,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "02-Dec-2026"
+    "asOfDate": "03-Dec-2026"
   }
 }

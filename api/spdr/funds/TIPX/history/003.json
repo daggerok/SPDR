@@ -2,7 +2,7 @@
   "ticker": "TIPX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3400,
+  "totalRows": 3401,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "18-Dec-2018",
+      "NAV": "18.86631",
+      "Shares Outstanding": "16000000",
+      "Total Net Assets": "301860959.64"
+    },
     {
       "Date": "17-Dec-2018",
       "NAV": "18.833779",
@@ -6003,12 +6009,6 @@
       "NAV": "19.066859",
       "Shares Outstanding": "600000",
       "Total Net Assets": "11440115.49"
-    },
-    {
-      "Date": "29-Dec-2014",
-      "NAV": "19.058294",
-      "Shares Outstanding": "600000",
-      "Total Net Assets": "11434976.51"
     }
   ]
 }

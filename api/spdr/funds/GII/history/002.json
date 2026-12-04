@@ -2,7 +2,7 @@
   "ticker": "GII",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4999,
+  "totalRows": 5000,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "07-Dec-2022",
+      "NAV": "53.940289",
+      "Shares Outstanding": "10750000",
+      "Total Net Assets": "579858111.53"
+    },
     {
       "Date": "06-Dec-2022",
       "NAV": "54.108784",
@@ -6003,12 +6009,6 @@
       "NAV": "46.700637",
       "Shares Outstanding": "5900000",
       "Total Net Assets": "275533760.13"
-    },
-    {
-      "Date": "18-Dec-2018",
-      "NAV": "46.44755",
-      "Shares Outstanding": "5900000",
-      "Total Net Assets": "274040547.11"
     }
   ]
 }

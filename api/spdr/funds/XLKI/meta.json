@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$22.20",
-    "value": 22.2,
-    "asOfDate": "Dec 02 2026"
+    "display": "$22.53",
+    "value": 22.53,
+    "asOfDate": "Dec 03 2026"
   },
   "aum": {
-    "display": "$38.40 M",
-    "value": 38400000,
-    "asOfDate": "Dec 02 2026"
+    "display": "$39.65 M",
+    "value": 39650000,
+    "asOfDate": "Dec 03 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$22.23",
-    "premiumDiscount": "0.05%"
+    "closePrice": "$22.54",
+    "premiumDiscount": "-0.06%"
   },
   "inceptionDate": "Jul 29 2025",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 18.63,
-    "dividendYield": 22.44,
+    "dividendYield": 22.11,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 20.94,
+    "indicatedDividendYield": 20.64,
     "secYield": 0.27,
     "secYieldUnsubsidized": 0.27,
     "tr1yText": "11.73%",
@@ -108,8 +108,8 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": "18.63%",
-    "indicatedDividendYieldText": "20.94%",
-    "dividendYieldText": "22.44%",
+    "indicatedDividendYieldText": "20.64%",
+    "dividendYieldText": "22.11%",
     "secYieldText": "0.27%",
     "secYieldUnsubsidizedText": "0.27%",
     "ytdText": "12.46%",
@@ -258,17 +258,17 @@
     ]
   },
   "holdings": {
-    "totalRows": 9,
+    "totalRows": 8,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "02-Dec-2026",
+    "asOfDate": "03-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 340,
+    "totalRows": 341,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -276,12 +276,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 340,
+    "totalRows": 341,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "02-Dec-2026"
+    "asOfDate": "03-Dec-2026"
   }
 }

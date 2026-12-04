@@ -2,7 +2,7 @@
   "ticker": "BWZ",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4500,
+  "totalRows": 4501,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "29-Dec-2014",
+      "NAV": "32.212579",
+      "Shares Outstanding": "7600000",
+      "Total Net Assets": "244815598.6"
+    },
     {
       "Date": "26-Dec-2014",
       "NAV": "32.252072",
@@ -6003,12 +6009,6 @@
       "NAV": "36.370891",
       "Shares Outstanding": "4500000",
       "Total Net Assets": "163669010.66"
-    },
-    {
-      "Date": "11-Jan-2011",
-      "NAV": "36.10035",
-      "Shares Outstanding": "4500000",
-      "Total Net Assets": "162451573.06"
     }
   ]
 }

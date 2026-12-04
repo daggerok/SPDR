@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$33.80",
-    "value": 33.8,
-    "asOfDate": "Dec 02 2026"
+    "display": "$33.75",
+    "value": 33.75,
+    "asOfDate": "Dec 03 2026"
   },
   "aum": {
-    "display": "$68.27 M",
-    "value": 68270000,
-    "asOfDate": "Dec 02 2026"
+    "display": "$68.51 M",
+    "value": 68510000,
+    "asOfDate": "Dec 03 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$33.81",
-    "premiumDiscount": "0.02%"
+    "closePrice": "$33.75",
+    "premiumDiscount": "0.00%"
   },
   "inceptionDate": "Apr 25 2012",
   "returns": {
@@ -98,8 +98,8 @@
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
     "indicatedDividendYield": 4.05,
-    "secYield": 4.98,
-    "secYieldUnsubsidized": 4.98,
+    "secYield": 4.96,
+    "secYieldUnsubsidized": 4.96,
     "tr1yText": "7.48%",
     "tr3yText": "40.04%",
     "tr5yText": "20.85%",
@@ -110,8 +110,8 @@
     "siAnnText": "5.09%",
     "indicatedDividendYieldText": "4.05%",
     "dividendYieldText": "4.72%",
-    "secYieldText": "4.98%",
-    "secYieldUnsubsidizedText": "4.98%",
+    "secYieldText": "4.96%",
+    "secYieldUnsubsidizedText": "4.96%",
     "ytdText": "6.30%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-10-31"
@@ -600,11 +600,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "02-Dec-2026",
+    "asOfDate": "03-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 3675,
+    "totalRows": 3676,
     "pageSize": 1000,
     "pageCount": 4,
     "pages": [
@@ -615,12 +615,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 481,
+    "totalRows": 482,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "02-Dec-2026"
+    "asOfDate": "03-Dec-2026"
   }
 }

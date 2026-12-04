@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$102.28",
-    "value": 102.28,
-    "asOfDate": "Dec 02 2026"
+    "display": "$103.00",
+    "value": 103,
+    "asOfDate": "Dec 03 2026"
   },
   "aum": {
-    "display": "$1,508.64 M",
-    "value": 1508640000,
-    "asOfDate": "Dec 02 2026"
+    "display": "$1,519.25 M",
+    "value": 1519250000,
+    "asOfDate": "Dec 03 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$102.30",
-    "premiumDiscount": "0.02%"
+    "closePrice": "$103.04",
+    "premiumDiscount": "0.01%"
   },
   "inceptionDate": "Jan 31 2006",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": 6.35,
     "cagr10y": 13.31,
     "siAnn": 4.77,
-    "dividendYield": 1.07,
+    "dividendYield": 1.06,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 2.1,
+    "indicatedDividendYield": 2.08,
     "secYield": 0.71,
     "secYieldUnsubsidized": 0.71,
     "tr1yText": "-2.77%",
@@ -108,8 +108,8 @@
     "cagr5yText": "6.35%",
     "cagr10yText": "13.31%",
     "siAnnText": "4.77%",
-    "indicatedDividendYieldText": "2.10%",
-    "dividendYieldText": "1.07%",
+    "indicatedDividendYieldText": "2.08%",
+    "dividendYieldText": "1.06%",
     "secYieldText": "0.71%",
     "secYieldUnsubsidizedText": "0.71%",
     "ytdText": "-1.01%",
@@ -778,17 +778,17 @@
     ]
   },
   "holdings": {
-    "totalRows": 35,
+    "totalRows": 36,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "02-Dec-2026",
+    "asOfDate": "03-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 5243,
+    "totalRows": 5244,
     "pageSize": 1000,
     "pageCount": 6,
     "pages": [
@@ -801,12 +801,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 481,
+    "totalRows": 482,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "02-Dec-2026"
+    "asOfDate": "03-Dec-2026"
   }
 }

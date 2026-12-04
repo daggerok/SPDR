@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$21.10",
-    "value": 21.1,
-    "asOfDate": "Dec 02 2026"
+    "display": "$21.32",
+    "value": 21.32,
+    "asOfDate": "Dec 03 2026"
   },
   "aum": {
-    "display": "$0.42 M",
-    "value": 420000,
-    "asOfDate": "Dec 02 2026"
+    "display": "$0.43 M",
+    "value": 430000,
+    "asOfDate": "Dec 03 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$21.12",
-    "premiumDiscount": "0.01%"
+    "closePrice": "$21.30",
+    "premiumDiscount": "0.00%"
   },
   "inceptionDate": "Oct 13 2026",
   "returns": {
@@ -98,8 +98,8 @@
     "dividendYieldSource": null,
     "dividendYieldBasis": null,
     "indicatedDividendYield": null,
-    "secYield": 0.42,
-    "secYieldUnsubsidized": 0.42,
+    "secYield": 0.41,
+    "secYieldUnsubsidized": 0.41,
     "tr1yText": null,
     "tr3yText": null,
     "tr5yText": null,
@@ -110,8 +110,8 @@
     "siAnnText": null,
     "indicatedDividendYieldText": null,
     "dividendYieldText": null,
-    "secYieldText": "0.42%",
-    "secYieldUnsubsidizedText": "0.42%",
+    "secYieldText": "0.41%",
+    "secYieldUnsubsidizedText": "0.41%",
     "ytdText": null,
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": null
@@ -128,11 +128,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "02-Dec-2026",
+    "asOfDate": "03-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 36,
+    "totalRows": 37,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -140,12 +140,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 36,
+    "totalRows": 37,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "02-Dec-2026"
+    "asOfDate": "03-Dec-2026"
   }
 }

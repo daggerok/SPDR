@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$44.01",
-    "value": 44.01,
-    "asOfDate": "Dec 02 2026"
+    "display": "$44.11",
+    "value": 44.11,
+    "asOfDate": "Dec 03 2026"
   },
   "aum": {
-    "display": "$189.24 M",
-    "value": 189240000,
-    "asOfDate": "Dec 02 2026"
+    "display": "$194.10 M",
+    "value": 194100000,
+    "asOfDate": "Dec 03 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$44.10",
-    "premiumDiscount": "0.20%"
+    "closePrice": "$44.16",
+    "premiumDiscount": "0.10%"
   },
   "inceptionDate": "Nov 25 2014",
   "returns": {
@@ -94,7 +94,7 @@
     "cagr5y": 8.58,
     "cagr10y": 11.69,
     "siAnn": 9.8,
-    "dividendYield": 1.66,
+    "dividendYield": 1.65,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
     "indicatedDividendYield": 1.97,
@@ -109,7 +109,7 @@
     "cagr10yText": "11.69%",
     "siAnnText": "9.80%",
     "indicatedDividendYieldText": "1.97%",
-    "dividendYieldText": "1.66%",
+    "dividendYieldText": "1.65%",
     "secYieldText": "1.33%",
     "secYieldUnsubsidizedText": "1.33%",
     "ytdText": "7.10%",
@@ -330,7 +330,7 @@
     ]
   },
   "holdings": {
-    "totalRows": 739,
+    "totalRows": 736,
     "pageSize": 250,
     "pageCount": 3,
     "pages": [
@@ -338,11 +338,11 @@
       "./holdings/002.json",
       "./holdings/003.json"
     ],
-    "asOfDate": "02-Dec-2026",
+    "asOfDate": "03-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 3022,
+    "totalRows": 3023,
     "pageSize": 1000,
     "pageCount": 4,
     "pages": [
@@ -353,12 +353,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 481,
+    "totalRows": 482,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "02-Dec-2026"
+    "asOfDate": "03-Dec-2026"
   }
 }

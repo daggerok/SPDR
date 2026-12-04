@@ -2,7 +2,7 @@
   "ticker": "OBND",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1302,
+  "totalRows": 1303,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "03-Dec-2026",
+      "NAV": "24.533303",
+      "Shares Outstanding": "1050000",
+      "Total Net Assets": "25759968.31"
+    },
     {
       "Date": "02-Dec-2026",
       "NAV": "24.539923",
@@ -6003,12 +6009,6 @@
       "NAV": "25.987726",
       "Shares Outstanding": "1300000",
       "Total Net Assets": "33784043.52"
-    },
-    {
-      "Date": "07-Dec-2022",
-      "NAV": "26.0322",
-      "Shares Outstanding": "1300000",
-      "Total Net Assets": "33841860.55"
     }
   ]
 }
