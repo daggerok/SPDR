@@ -586,6 +586,11 @@ describe('pipeline', () => {
     expect(requests.filter((url) => SWING_CHART_URL.test(url)).map((url) => /chart\/([^?]+)/.exec(url)?.[1]).sort()).toEqual(['GLD', 'QQQ', 'SPY', 'SPY', 'XLK']);
     const spy = row(dir, 'SPY').metrics;
     expect([spy.athBasis, spy.athPrice, spy.high60d, spy.volatility1y]).toEqual(['daily closes since 2025-01-02', 69.9, 69.9, expect.any(Number)]);
+    // ranges.json (price-ranges block, tap mode) from the same chart, no extra request: the 300 rising closes from 2025-01-02 to
+    // 2025-10-28 cover 1W to 6M, 1Y and longer are null; the highest close of every covered window is the last one
+    const ranges = readJson(dir, 'ranges.json');
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['GLD', 'SPY', 'XLK']]);
+    expect(ranges.ranges.XLK).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
   });
 
   test('distributions: the full per-fund history is stored (not only the latest row); a failed history keeps the fund as published', async () => {
@@ -706,12 +711,14 @@ describe('pipeline 2', () => {
     installMock();
     await runMain();
     const meta = readFileSync(join(dir, 'funds/SPY/meta.json'), 'utf8');
+    const ranges = readFileSync(join(dir, 'ranges.json'), 'utf8');
     const prev = row(dir, 'SPY');
     installMock({ nav: { SPY: 777, XLK: 200, GLD: 300 }, failNavhist: new Set(['SPY']) });
     await runMain();
     expect(row(dir, 'SPY')).toEqual(prev);
     expect(prev.navValue).toBe(500);
     expect(readFileSync(join(dir, 'funds/SPY/meta.json'), 'utf8')).toBe(meta);
+    expect(readFileSync(join(dir, 'ranges.json'), 'utf8')).toBe(ranges);
   });
 
   test('a closed fund is never fetched or reported failed: its files stay as published, its index row says closed, a rerun writes nothing', async () => {
