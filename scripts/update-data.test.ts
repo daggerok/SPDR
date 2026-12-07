@@ -590,6 +590,11 @@ describe('pipeline', () => {
     // 2025-10-28 cover 1W to 6M, 1Y and longer are null; the highest close of every covered window is the last one
     const ranges = readJson(dir, 'ranges.json');
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['GLD', 'SPY', 'XLK']]);
+    const candles = readJson(dir, 'candles.json');
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['GLD', 'SPY', 'XLK']]);
+    // XLK: the mock gives one close a calendar day, 40 on 2025-01-02 rising by 0.1 to 69.9 on 2025-10-28 (a Tuesday); D is the last three
+    // bars, W starts on Mondays, M, Q, Y on first days, the year before 2025 has no bars, ath = the highest close before September and before October
+    expect(candles.candles.XLK).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', D: [['2025-10-26', 69.7, 69.7, 69.7], ['2025-10-27', 69.8, 69.8, 69.8], ['2025-10-28', 69.9, 69.9, 69.9]], W: [['2025-10-13', 68.4, 69, 69], ['2025-10-20', 69.1, 69.7, 69.7], ['2025-10-27', 69.8, 69.9, 69.9]], M: [['2025-08-01', 61.1, 64.1, 64.1], ['2025-09-01', 64.2, 67.1, 67.1], ['2025-10-01', 67.2, 69.9, 69.9]], Q: [['2025-04-01', 48.9, 57.9, 57.9], ['2025-07-01', 58, 67.1, 67.1], ['2025-10-01', 67.2, 69.9, 69.9]], Y: [null, null, ['2025-01-01', 40, 69.9, 69.9]], ath: [[64.1, '2025-08-31'], [67.1, '2025-09-30']] });
     expect(ranges.ranges.XLK).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
   });
 
@@ -712,6 +717,7 @@ describe('pipeline 2', () => {
     await runMain();
     const meta = readFileSync(join(dir, 'funds/SPY/meta.json'), 'utf8');
     const ranges = readFileSync(join(dir, 'ranges.json'), 'utf8');
+    const candles = readFileSync(join(dir, 'candles.json'), 'utf8');
     const prev = row(dir, 'SPY');
     installMock({ nav: { SPY: 777, XLK: 200, GLD: 300 }, failNavhist: new Set(['SPY']) });
     await runMain();
@@ -719,6 +725,7 @@ describe('pipeline 2', () => {
     expect(prev.navValue).toBe(500);
     expect(readFileSync(join(dir, 'funds/SPY/meta.json'), 'utf8')).toBe(meta);
     expect(readFileSync(join(dir, 'ranges.json'), 'utf8')).toBe(ranges);
+    expect(readFileSync(join(dir, 'candles.json'), 'utf8')).toBe(candles);
   });
 
   test('a closed fund is never fetched or reported failed: its files stay as published, its index row says closed, a rerun writes nothing', async () => {
