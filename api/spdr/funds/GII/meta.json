@@ -28,40 +28,40 @@
     "value": null
   },
   "nav": {
-    "display": "$76.12",
-    "value": 76.12,
-    "asOfDate": "Dec 03 2026"
+    "display": "$76.29",
+    "value": 76.29,
+    "asOfDate": "Dec 04 2026"
   },
   "aum": {
-    "display": "$970.58 M",
-    "value": 970580000,
-    "asOfDate": "Dec 03 2026"
+    "display": "$972.76 M",
+    "value": 972760000,
+    "asOfDate": "Dec 04 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$76.06",
-    "premiumDiscount": "-0.06%"
+    "closePrice": "$76.15",
+    "premiumDiscount": "-0.14%"
   },
   "inceptionDate": "Jan 25 2007",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 6.84,
-      "mo1Text": "6.84%",
-      "qtd": 6.84,
-      "qtdText": "6.84%",
-      "ytd": 8.38,
-      "ytdText": "8.38%",
-      "yr1": 11.07,
-      "yr1Text": "11.07%",
-      "yr3": 19.87,
-      "yr3Text": "19.87%",
-      "yr5": 9.85,
-      "yr5Text": "9.85%",
-      "yr10": 8.21,
-      "yr10Text": "8.21%",
-      "sinceInception": 5.39,
-      "sinceInceptionText": "5.39%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.06,
+      "mo1Text": "0.06%",
+      "qtd": 6.91,
+      "qtdText": "6.91%",
+      "ytd": 8.44,
+      "ytdText": "8.44%",
+      "yr1": 7.63,
+      "yr1Text": "7.63%",
+      "yr3": 16.28,
+      "yr3Text": "16.28%",
+      "yr5": 11.08,
+      "yr5Text": "11.08%",
+      "yr10": 8.67,
+      "yr10Text": "8.67%",
+      "sinceInception": 5.37,
+      "sinceInceptionText": "5.37%",
       "inceptionDate": "Jan 25 2007"
     },
     "quarterEnd": {
@@ -85,36 +85,36 @@
     }
   },
   "metrics": {
-    "ytd": 8.38,
-    "tr1y": 11.07,
-    "tr3y": 72.24,
-    "tr5y": 59.96,
-    "tr10y": 120.13,
-    "cagr3y": 19.87,
-    "cagr5y": 9.85,
-    "cagr10y": 8.21,
-    "siAnn": 5.39,
+    "ytd": 8.44,
+    "tr1y": 7.63,
+    "tr3y": 57.22,
+    "tr5y": 69.11,
+    "tr10y": 129.67,
+    "cagr3y": 16.28,
+    "cagr5y": 11.08,
+    "cagr10y": 8.67,
+    "siAnn": 5.37,
     "dividendYield": 2.65,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
     "indicatedDividendYield": 2.06,
     "secYield": 2.78,
     "secYieldUnsubsidized": 2.78,
-    "tr1yText": "11.07%",
-    "tr3yText": "72.24%",
-    "tr5yText": "59.96%",
-    "tr10yText": "120.13%",
-    "cagr3yText": "19.87%",
-    "cagr5yText": "9.85%",
-    "cagr10yText": "8.21%",
-    "siAnnText": "5.39%",
+    "tr1yText": "7.63%",
+    "tr3yText": "57.22%",
+    "tr5yText": "69.11%",
+    "tr10yText": "129.67%",
+    "cagr3yText": "16.28%",
+    "cagr5yText": "11.08%",
+    "cagr10yText": "8.67%",
+    "siAnnText": "5.37%",
     "indicatedDividendYieldText": "2.06%",
     "dividendYieldText": "2.65%",
     "secYieldText": "2.78%",
     "secYieldUnsubsidizedText": "2.78%",
-    "ytdText": "8.38%",
+    "ytdText": "8.44%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "distributions": {
     "frequency": "Semi-Annually",
@@ -426,25 +426,26 @@
     ]
   },
   "holdings": {
-    "totalRows": 90,
+    "totalRows": 96,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "03-Dec-2026",
+    "asOfDate": "04-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 5000,
+    "totalRows": 5001,
     "pageSize": 1000,
-    "pageCount": 5,
+    "pageCount": 6,
     "pages": [
       "./history/001.json",
       "./history/002.json",
       "./history/003.json",
       "./history/004.json",
-      "./history/005.json"
+      "./history/005.json",
+      "./history/006.json"
     ]
   },
   "premiumDiscountHistory": {

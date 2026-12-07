@@ -2,7 +2,7 @@
   "ticker": "CNRG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2040,
+  "totalRows": 2041,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "04-Dec-2026",
+      "NAV": "74.171181",
+      "Shares Outstanding": "2045000",
+      "Total Net Assets": "151680066.15"
+    },
     {
       "Date": "03-Dec-2026",
       "NAV": "76.810375",
@@ -6003,12 +6009,6 @@
       "NAV": "87.76667",
       "Shares Outstanding": "3985000",
       "Total Net Assets": "349750181.73"
-    },
-    {
-      "Date": "08-Dec-2022",
-      "NAV": "88.438952",
-      "Shares Outstanding": "3985000",
-      "Total Net Assets": "352429223.03"
     }
   ]
 }
