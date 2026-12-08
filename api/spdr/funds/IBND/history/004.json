@@ -2,7 +2,7 @@
   "ticker": "IBND",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4166,
+  "totalRows": 4167,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "31-Dec-2014",
+      "NAV": "34.309943",
+      "Shares Outstanding": "7600000",
+      "Total Net Assets": "260755570.19"
+    },
     {
       "Date": "30-Dec-2014",
       "NAV": "34.442731",
@@ -6003,12 +6009,6 @@
       "NAV": "31.891185",
       "Shares Outstanding": "300000",
       "Total Net Assets": "9567355.57"
-    },
-    {
-      "Date": "13-Jan-2011",
-      "NAV": "31.822524",
-      "Shares Outstanding": "300000",
-      "Total Net Assets": "9546757.13"
     }
   ]
 }
