@@ -2,7 +2,7 @@
   "ticker": "JNK",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 1146,
+  "totalRows": 1147,
   "headers": [
     "Name",
     "Identifier",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NAVIENT LLC SR UNSECURED 10/31 9.375",
+      "Identifier": "US63938CAR97",
+      "SEDOL": "BW5VRK0",
+      "Weight": "0.019961",
+      "Coupon": "9.375",
+      "Par Value": "1572000",
+      "Market Value": "1200347.76",
+      "Local Currency": "USD",
+      "Maturity": "10/15/2031"
+    },
     {
       "Name": "ADVANTAGE SALES + MARKET SR SECURED 144A 11/30 9",
       "Identifier": "US00775DAC83",
@@ -1616,8 +1627,8 @@
       "SEDOL": "-",
       "Weight": "-0.073398",
       "Coupon": "0",
-      "Par Value": "-4413849.18",
-      "Market Value": "-4413849.18",
+      "Par Value": "-4413849.12",
+      "Market Value": "-4413849.12",
       "Local Currency": "USD",
       "Maturity": "-"
     }

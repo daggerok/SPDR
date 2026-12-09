@@ -2,7 +2,7 @@
   "ticker": "MDYV",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 5300,
+  "totalRows": 5301,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "02-Jan-2015",
+      "NAV": "84.739626",
+      "Shares Outstanding": "1200000",
+      "Total Net Assets": "101687550.86"
+    },
     {
       "Date": "31-Dec-2014",
       "NAV": "84.92465",
@@ -6003,12 +6009,6 @@
       "NAV": "56.290905",
       "Shares Outstanding": "500000",
       "Total Net Assets": "28145452.42"
-    },
-    {
-      "Date": "14-Jan-2011",
-      "NAV": "55.697571",
-      "Shares Outstanding": "500000",
-      "Total Net Assets": "27848785.26"
     }
   ]
 }

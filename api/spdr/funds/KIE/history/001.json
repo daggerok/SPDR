@@ -2,7 +2,7 @@
   "ticker": "KIE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5300,
+  "totalRows": 5301,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "08-Dec-2026",
+      "NAV": "64.205585",
+      "Shares Outstanding": "8750000",
+      "Total Net Assets": "561798868.44"
+    },
     {
       "Date": "07-Dec-2026",
       "NAV": "64.108264",
@@ -6003,12 +6009,6 @@
       "NAV": "41.435953",
       "Shares Outstanding": "12900000",
       "Total Net Assets": "534523795.35"
-    },
-    {
-      "Date": "12-Dec-2022",
-      "NAV": "41.496346",
-      "Shares Outstanding": "12700000",
-      "Total Net Assets": "527003592.34"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SPMD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5300,
+  "totalRows": 5301,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "08-Dec-2026",
+      "NAV": "63.573633",
+      "Shares Outstanding": "293900000",
+      "Total Net Assets": "18684290859.04"
+    },
     {
       "Date": "07-Dec-2026",
       "NAV": "63.590088",
@@ -6003,12 +6009,6 @@
       "NAV": "44.026249",
       "Shares Outstanding": "126300000",
       "Total Net Assets": "5560515309.25"
-    },
-    {
-      "Date": "12-Dec-2022",
-      "NAV": "43.770847",
-      "Shares Outstanding": "126200000",
-      "Total Net Assets": "5523880829.44"
     }
   ]
 }

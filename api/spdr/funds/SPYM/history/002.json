@@ -2,7 +2,7 @@
   "ticker": "SPYM",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 5300,
+  "totalRows": 5301,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "12-Dec-2022",
+      "NAV": "46.904512",
+      "Shares Outstanding": "335850000",
+      "Total Net Assets": "15752880374.78"
+    },
     {
       "Date": "09-Dec-2022",
       "NAV": "46.244148",
@@ -6003,12 +6009,6 @@
       "NAV": "27.328329",
       "Shares Outstanding": "58200000",
       "Total Net Assets": "1590508756.85"
-    },
-    {
-      "Date": "21-Dec-2018",
-      "NAV": "28.098116",
-      "Shares Outstanding": "58450000",
-      "Total Net Assets": "1642334872.4"
     }
   ]
 }

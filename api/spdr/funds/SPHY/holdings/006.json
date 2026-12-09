@@ -2,7 +2,7 @@
   "ticker": "SPHY",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 1921,
+  "totalRows": 1922,
   "headers": [
     "Name",
     "Identifier",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ASHLAND INC SR UNSECURED 05/43 6.875",
+      "Identifier": "US044209AM68",
+      "SEDOL": "BDT2D86",
+      "Weight": "0.02912",
+      "Coupon": "6.875",
+      "Par Value": "3476000",
+      "Market Value": "3368800.16",
+      "Local Currency": "USD",
+      "Maturity": "05/15/2043"
+    },
     {
       "Name": "K HOVNANIAN ENTERPRISES COMPANY GUAR 144A 10/33 8.375",
       "Identifier": "US48251UAQ13",
@@ -542,6 +553,17 @@
       "Market Value": "3125233.18",
       "Local Currency": "USD",
       "Maturity": "10/01/2028"
+    },
+    {
+      "Name": "BOYD GAMING CORP SR UNSECURED 144A 01/34 6.75",
+      "Identifier": "103304BX8",
+      "SEDOL": "-",
+      "Weight": "0.027013",
+      "Coupon": "6.75",
+      "Par Value": "3125000",
+      "Market Value": "3125000",
+      "Local Currency": "USD",
+      "Maturity": "01/15/2034"
     },
     {
       "Name": "ENERFLEX INC SR UNSECURED 144A 01/31 6.875",
@@ -2742,28 +2764,6 @@
       "Market Value": "2099813.32",
       "Local Currency": "USD",
       "Maturity": "01/31/2057"
-    },
-    {
-      "Name": "LGI HOMES INC COMPANY GUAR 144A 11/32 7",
-      "Identifier": "US50187TAK25",
-      "SEDOL": "BT6MDW5",
-      "Weight": "0.018129",
-      "Coupon": "7",
-      "Par Value": "2328000",
-      "Market Value": "2097225.36",
-      "Local Currency": "USD",
-      "Maturity": "11/15/2032"
-    },
-    {
-      "Name": "RAILWORKS HOLDINGS LP/R SECURED 144A 11/28 8.25",
-      "Identifier": "US75079MAA71",
-      "SEDOL": "BLCW419",
-      "Weight": "0.017984",
-      "Coupon": "8.25",
-      "Par Value": "2098000",
-      "Market Value": "2080502.68",
-      "Local Currency": "USD",
-      "Maturity": "11/15/2028"
     }
   ]
 }

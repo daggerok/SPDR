@@ -2,7 +2,7 @@
   "ticker": "MDYV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 5300,
+  "totalRows": 5301,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "12-Dec-2022",
+      "NAV": "66.326317",
+      "Shares Outstanding": "36400000",
+      "Total Net Assets": "2414277930.34"
+    },
     {
       "Date": "09-Dec-2022",
       "NAV": "65.671785",
@@ -6003,12 +6009,6 @@
       "NAV": "41.840751",
       "Shares Outstanding": "20650000",
       "Total Net Assets": "864011512.45"
-    },
-    {
-      "Date": "21-Dec-2018",
-      "NAV": "43.254478",
-      "Shares Outstanding": "24550000",
-      "Total Net Assets": "1061897429.65"
     }
   ]
 }

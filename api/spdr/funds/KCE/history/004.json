@@ -2,7 +2,7 @@
   "ticker": "KCE",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 5300,
+  "totalRows": 5301,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "02-Jan-2015",
+      "NAV": "50.457495",
+      "Shares Outstanding": "3900000",
+      "Total Net Assets": "196784232.01"
+    },
     {
       "Date": "31-Dec-2014",
       "NAV": "50.579599",
@@ -6003,12 +6009,6 @@
       "NAV": "40.052482",
       "Shares Outstanding": "1950000",
       "Total Net Assets": "78102339.96"
-    },
-    {
-      "Date": "14-Jan-2011",
-      "NAV": "40.062647",
-      "Shares Outstanding": "1950000",
-      "Total Net Assets": "78122161.21"
     }
   ]
 }
