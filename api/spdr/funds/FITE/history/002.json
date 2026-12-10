@@ -2,7 +2,7 @@
   "ticker": "FITE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2250,
+  "totalRows": 2251,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "13-Dec-2022",
+      "NAV": "44.037997",
+      "Shares Outstanding": "650000",
+      "Total Net Assets": "28624698.12"
+    },
     {
       "Date": "12-Dec-2022",
       "NAV": "43.753841",
@@ -6003,12 +6009,6 @@
       "NAV": "28.518442",
       "Shares Outstanding": "300000",
       "Total Net Assets": "8555532.63"
-    },
-    {
-      "Date": "24-Dec-2018",
-      "NAV": "27.330004",
-      "Shares Outstanding": "300000",
-      "Total Net Assets": "8199001.09"
     }
   ]
 }

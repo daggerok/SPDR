@@ -2,7 +2,7 @@
   "ticker": "XTL",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 40,
+  "totalRows": 41,
   "headers": [
     "Name",
     "Ticker",
@@ -15,23 +15,23 @@
   ],
   "rows": [
     {
-      "Name": "EXTREME NETWORKS INC",
-      "Ticker": "EXTR",
-      "Identifier": "30226D106",
-      "SEDOL": "2407052",
-      "Weight": "4.716589",
-      "Sector": "-",
-      "Shares Held": "551983",
-      "Local Currency": "USD"
-    },
-    {
       "Name": "UBIQUITI INC",
       "Ticker": "UI",
       "Identifier": "90353W103",
       "SEDOL": "BK9Z6V8",
-      "Weight": "4.693061",
+      "Weight": "4.74225",
       "Sector": "-",
       "Shares Held": "22751",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "EXTREME NETWORKS INC",
+      "Ticker": "EXTR",
+      "Identifier": "30226D106",
+      "SEDOL": "2407052",
+      "Weight": "4.458671",
+      "Sector": "-",
+      "Shares Held": "551983",
       "Local Currency": "USD"
     },
     {
@@ -39,7 +39,7 @@
       "Ticker": "MSI",
       "Identifier": "620076307",
       "SEDOL": "B5BKPQ4",
-      "Weight": "3.981557",
+      "Weight": "3.939095",
       "Sector": "-",
       "Shares Held": "25760",
       "Local Currency": "USD"
@@ -49,9 +49,19 @@
       "Ticker": "CMCSA",
       "Identifier": "20030N101",
       "SEDOL": "2044545",
-      "Weight": "3.674931",
+      "Weight": "3.635629",
       "Sector": "-",
       "Shares Held": "481731",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "CISCO SYSTEMS INC",
+      "Ticker": "CSCO",
+      "Identifier": "17275R102",
+      "SEDOL": "2198163",
+      "Weight": "3.625438",
+      "Sector": "-",
+      "Shares Held": "108252",
       "Local Currency": "USD"
     },
     {
@@ -59,7 +69,7 @@
       "Ticker": "ATEX",
       "Identifier": "03676C100",
       "SEDOL": "BJVNMJ3",
-      "Weight": "3.582434",
+      "Weight": "3.600004",
       "Sector": "-",
       "Shares Held": "115759",
       "Local Currency": "USD"
@@ -69,19 +79,9 @@
       "Ticker": "LBTYA",
       "Identifier": "G61188101",
       "SEDOL": "BS71B31",
-      "Weight": "3.573342",
+      "Weight": "3.537689",
       "Sector": "-",
       "Shares Held": "1127083",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "CISCO SYSTEMS INC",
-      "Ticker": "CSCO",
-      "Identifier": "17275R102",
-      "SEDOL": "2198163",
-      "Weight": "3.538195",
-      "Sector": "-",
-      "Shares Held": "108252",
       "Local Currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "Ticker": "GSAT",
       "Identifier": "378973507",
       "SEDOL": "BRJMM32",
-      "Weight": "3.514222",
+      "Weight": "3.485289",
       "Sector": "-",
       "Shares Held": "145023",
       "Local Currency": "USD"
@@ -99,39 +99,9 @@
       "Ticker": "ANET",
       "Identifier": "040413205",
       "SEDOL": "BL9XPM3",
-      "Weight": "3.320628",
+      "Weight": "3.325578",
       "Sector": "-",
       "Shares Held": "61397",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "VIASAT INC",
-      "Ticker": "VSAT",
-      "Identifier": "92552V100",
-      "SEDOL": "2946243",
-      "Weight": "3.310189",
-      "Sector": "-",
-      "Shares Held": "163701",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "VERIZON COMMUNICATIONS INC",
-      "Ticker": "VZ",
-      "Identifier": "92343V104",
-      "SEDOL": "2090571",
-      "Weight": "3.261676",
-      "Sector": "-",
-      "Shares Held": "238153",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "NETSCOUT SYSTEMS INC",
-      "Ticker": "NTCT",
-      "Identifier": "64115T104",
-      "SEDOL": "2447285",
-      "Weight": "3.249432",
-      "Sector": "-",
-      "Shares Held": "317576",
       "Local Currency": "USD"
     },
     {
@@ -139,7 +109,7 @@
       "Ticker": "IRDM",
       "Identifier": "46269C102",
       "SEDOL": "B2QH310",
-      "Weight": "3.238512",
+      "Weight": "3.236468",
       "Sector": "-",
       "Shares Held": "251709",
       "Local Currency": "USD"
@@ -149,19 +119,39 @@
       "Ticker": "CALX",
       "Identifier": "13100M509",
       "SEDOL": "B3S4L67",
-      "Weight": "3.210903",
+      "Weight": "3.221594",
       "Sector": "-",
       "Shares Held": "343952",
       "Local Currency": "USD"
     },
     {
-      "Name": "T MOBILE US INC",
-      "Ticker": "TMUS",
-      "Identifier": "872590104",
-      "SEDOL": "B94Q9V0",
-      "Weight": "3.084834",
+      "Name": "NETSCOUT SYSTEMS INC",
+      "Ticker": "NTCT",
+      "Identifier": "64115T104",
+      "SEDOL": "2447285",
+      "Weight": "3.203017",
       "Sector": "-",
-      "Shares Held": "66793",
+      "Shares Held": "317576",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "VERIZON COMMUNICATIONS INC",
+      "Ticker": "VZ",
+      "Identifier": "92343V104",
+      "SEDOL": "2090571",
+      "Weight": "3.201745",
+      "Sector": "-",
+      "Shares Held": "238153",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "VIASAT INC",
+      "Ticker": "VSAT",
+      "Identifier": "92552V100",
+      "SEDOL": "2946243",
+      "Weight": "3.197082",
+      "Sector": "-",
+      "Shares Held": "163701",
       "Local Currency": "USD"
     },
     {
@@ -169,9 +159,19 @@
       "Ticker": "SPCX",
       "Identifier": "84615Q103",
       "SEDOL": "BXCVG25",
-      "Weight": "3.030314",
+      "Weight": "3.077021",
       "Sector": "-",
       "Shares Held": "80284",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "T MOBILE US INC",
+      "Ticker": "TMUS",
+      "Identifier": "872590104",
+      "SEDOL": "B94Q9V0",
+      "Weight": "3.026937",
+      "Sector": "-",
+      "Shares Held": "66793",
       "Local Currency": "USD"
     },
     {
@@ -179,19 +179,9 @@
       "Ticker": "TDS",
       "Identifier": "879433829",
       "SEDOL": "B6YR5K3",
-      "Weight": "3.025061",
+      "Weight": "3.009867",
       "Sector": "-",
       "Shares Held": "312632",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "AT+T INC",
-      "Ticker": "T",
-      "Identifier": "00206R102",
-      "SEDOL": "2831811",
-      "Weight": "3.011559",
-      "Sector": "-",
-      "Shares Held": "471002",
       "Local Currency": "USD"
     },
     {
@@ -199,9 +189,19 @@
       "Ticker": "HLIT",
       "Identifier": "413160102",
       "SEDOL": "2510659",
-      "Weight": "2.851165",
+      "Weight": "2.927986",
       "Sector": "-",
       "Shares Held": "982390",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "AT+T INC",
+      "Ticker": "T",
+      "Identifier": "00206R102",
+      "SEDOL": "2831811",
+      "Weight": "2.921439",
+      "Sector": "-",
+      "Shares Held": "471002",
       "Local Currency": "USD"
     },
     {
@@ -209,19 +209,9 @@
       "Ticker": "DGII",
       "Identifier": "253798102",
       "SEDOL": "2269661",
-      "Weight": "2.766683",
+      "Weight": "2.777459",
       "Sector": "-",
       "Shares Held": "171895",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "BANDWIDTH INC CLASS A",
-      "Ticker": "BAND",
-      "Identifier": "05988J103",
-      "SEDOL": "BD3FZ18",
-      "Weight": "2.7431",
-      "Sector": "-",
-      "Shares Held": "242593",
       "Local Currency": "USD"
     },
     {
@@ -229,9 +219,19 @@
       "Ticker": "VIAV",
       "Identifier": "925550105",
       "SEDOL": "BYXB201",
-      "Weight": "2.675501",
+      "Weight": "2.726032",
       "Sector": "-",
       "Shares Held": "302341",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "BANDWIDTH INC CLASS A",
+      "Ticker": "BAND",
+      "Identifier": "05988J103",
+      "SEDOL": "BD3FZ18",
+      "Weight": "2.665079",
+      "Sector": "-",
+      "Shares Held": "242593",
       "Local Currency": "USD"
     },
     {
@@ -239,19 +239,19 @@
       "Ticker": "CIEN",
       "Identifier": "171779309",
       "SEDOL": "B1FLZ21",
-      "Weight": "2.582109",
+      "Weight": "2.572622",
       "Sector": "-",
       "Shares Held": "35049",
       "Local Currency": "USD"
     },
     {
-      "Name": "IDT CORP CLASS B",
-      "Ticker": "IDT",
-      "Identifier": "448947507",
-      "SEDOL": "2757304",
-      "Weight": "2.140833",
+      "Name": "LUMEN TECHNOLOGIES INC",
+      "Ticker": "LUMN",
+      "Identifier": "550241103",
+      "SEDOL": "BMDH249",
+      "Weight": "2.251558",
       "Sector": "-",
-      "Shares Held": "95801",
+      "Shares Held": "1739450",
       "Local Currency": "USD"
     },
     {
@@ -259,7 +259,7 @@
       "Ticker": "GLIBK",
       "Identifier": "36164V800",
       "SEDOL": "BRJW0G1",
-      "Weight": "2.129119",
+      "Weight": "2.153583",
       "Sector": "-",
       "Shares Held": "284727",
       "Local Currency": "USD"
@@ -269,29 +269,19 @@
       "Ticker": "VISN",
       "Identifier": "20337X109",
       "SEDOL": "BFRBX34",
-      "Weight": "2.076771",
+      "Weight": "2.111383",
       "Sector": "-",
       "Shares Held": "1849438",
       "Local Currency": "USD"
     },
     {
-      "Name": "LUMEN TECHNOLOGIES INC",
-      "Ticker": "LUMN",
-      "Identifier": "550241103",
-      "SEDOL": "BMDH249",
-      "Weight": "2.074735",
+      "Name": "IDT CORP CLASS B",
+      "Ticker": "IDT",
+      "Identifier": "448947507",
+      "SEDOL": "2757304",
+      "Weight": "2.098249",
       "Sector": "-",
-      "Shares Held": "1739450",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "LIBERTY LATIN AMERIC CL C",
-      "Ticker": "LILAK",
-      "Identifier": "G9001E128",
-      "SEDOL": "BD9Q3Q6",
-      "Weight": "1.893339",
-      "Sector": "-",
-      "Shares Held": "661920",
+      "Shares Held": "95801",
       "Local Currency": "USD"
     },
     {
@@ -299,9 +289,19 @@
       "Ticker": "LITE",
       "Identifier": "55024U109",
       "SEDOL": "BYM9ZP2",
-      "Weight": "1.863911",
+      "Weight": "1.937966",
       "Sector": "-",
       "Shares Held": "11975",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "LIBERTY LATIN AMERIC CL C",
+      "Ticker": "LILAK",
+      "Identifier": "G9001E128",
+      "SEDOL": "BD9Q3Q6",
+      "Weight": "1.913998",
+      "Sector": "-",
+      "Shares Held": "661920",
       "Local Currency": "USD"
     },
     {
@@ -309,7 +309,7 @@
       "Ticker": "ONDS",
       "Identifier": "68236H204",
       "SEDOL": "BMD2S79",
-      "Weight": "1.79288",
+      "Weight": "1.859575",
       "Sector": "-",
       "Shares Held": "1624917",
       "Local Currency": "USD"
@@ -319,9 +319,19 @@
       "Ticker": "ASTS",
       "Identifier": "00217D100",
       "SEDOL": "BNLZ3X8",
-      "Weight": "1.440818",
+      "Weight": "1.419048",
       "Sector": "-",
       "Shares Held": "189774",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "ADTRAN HOLDINGS INC",
+      "Ticker": "ADTN",
+      "Identifier": "00486H105",
+      "SEDOL": "BPLJ828",
+      "Weight": "1.323603",
+      "Sector": "-",
+      "Shares Held": "783734",
       "Local Currency": "USD"
     },
     {
@@ -329,7 +339,7 @@
       "Ticker": "UNIT",
       "Identifier": "912932100",
       "SEDOL": "BSNMCG8",
-      "Weight": "1.314987",
+      "Weight": "1.301073",
       "Sector": "-",
       "Shares Held": "1179847",
       "Local Currency": "USD"
@@ -339,29 +349,9 @@
       "Ticker": "NTGR",
       "Identifier": "64111Q104",
       "SEDOL": "2688363",
-      "Weight": "1.25944",
+      "Weight": "1.248733",
       "Sector": "-",
       "Shares Held": "219510",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "ADTRAN HOLDINGS INC",
-      "Ticker": "ADTN",
-      "Identifier": "00486H105",
-      "SEDOL": "BPLJ828",
-      "Weight": "1.232537",
-      "Sector": "-",
-      "Shares Held": "783734",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "ARRAY DIGITAL INFRASTRUCTURE",
-      "Ticker": "AD",
-      "Identifier": "911684108",
-      "SEDOL": "2918996",
-      "Weight": "1.115082",
-      "Sector": "-",
-      "Shares Held": "117272",
       "Local Currency": "USD"
     },
     {
@@ -369,9 +359,19 @@
       "Ticker": "AAOI",
       "Identifier": "03823U102",
       "SEDOL": "BDW0D09",
-      "Weight": "1.079946",
+      "Weight": "1.128626",
       "Sector": "-",
       "Shares Held": "109756",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "ARRAY DIGITAL INFRASTRUCTURE",
+      "Ticker": "AD",
+      "Identifier": "911684108",
+      "SEDOL": "2918996",
+      "Weight": "1.127083",
+      "Sector": "-",
+      "Shares Held": "117272",
       "Local Currency": "USD"
     },
     {
@@ -379,7 +379,7 @@
       "Ticker": "CLFD",
       "Identifier": "18482P103",
       "SEDOL": "2002059",
-      "Weight": "0.786018",
+      "Weight": "0.832575",
       "Sector": "-",
       "Shares Held": "103643",
       "Local Currency": "USD"
@@ -389,7 +389,7 @@
       "Ticker": "SHEN",
       "Identifier": "82312B106",
       "SEDOL": "2676692",
-      "Weight": "0.740816",
+      "Weight": "0.730681",
       "Sector": "-",
       "Shares Held": "269521",
       "Local Currency": "USD"
@@ -399,7 +399,7 @@
       "Ticker": "CCOI",
       "Identifier": "19239V302",
       "SEDOL": "B06RWD1",
-      "Weight": "0.310454",
+      "Weight": "0.337302",
       "Sector": "-",
       "Shares Held": "411634",
       "Local Currency": "USD"
@@ -409,9 +409,19 @@
       "Ticker": "-",
       "Identifier": "924QSGII3",
       "SEDOL": "-",
-      "Weight": "0.086621",
+      "Weight": "0.086136",
       "Sector": "-",
       "Shares Held": "310098.57",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "US DOLLAR",
+      "Ticker": "-",
+      "Identifier": "999USDZ92",
+      "SEDOL": "-",
+      "Weight": "0.031477",
+      "Sector": "-",
+      "Shares Held": "113319.88",
       "Local Currency": "USD"
     }
   ]
