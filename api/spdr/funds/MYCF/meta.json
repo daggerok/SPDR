@@ -39,8 +39,8 @@
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$25.00",
-    "premiumDiscount": "-0.10%"
+    "closePrice": null,
+    "premiumDiscount": null
   },
   "inceptionDate": "Sep 23 2024",
   "returns": {
@@ -346,13 +346,13 @@
     ]
   },
   "holdings": {
-    "totalRows": 24,
+    "totalRows": 21,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "09-Dec-2026",
+    "asOfDate": "10-Dec-2026",
     "status": "ok"
   },
   "history": {
