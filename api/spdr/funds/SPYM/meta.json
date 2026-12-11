@@ -97,9 +97,9 @@
     "dividendYield": 1.07,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 1.12,
-    "secYield": 1.1,
-    "secYieldUnsubsidized": 1.1,
+    "indicatedDividendYield": 1.48,
+    "secYield": 1.11,
+    "secYieldUnsubsidized": 1.11,
     "tr1yText": "8.44%",
     "tr3yText": "66.86%",
     "tr5yText": "72.41%",
@@ -108,10 +108,10 @@
     "cagr5yText": "11.51%",
     "cagr10yText": "14.64%",
     "siAnnText": "10.99%",
-    "indicatedDividendYieldText": "1.12%",
+    "indicatedDividendYieldText": "1.48%",
     "dividendYieldText": "1.07%",
-    "secYieldText": "1.10%",
-    "secYieldUnsubsidizedText": "1.10%",
+    "secYieldText": "1.11%",
+    "secYieldUnsubsidizedText": "1.11%",
     "ytdText": "8.38%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-11-30"
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/11/2026",
+        "12/11/2026",
+        "12/15/2026",
+        "0.316142",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "09/11/2026",
         "09/11/2026",
@@ -790,7 +798,7 @@
     "status": "ok"
   },
   "history": {
-    "totalRows": 5302,
+    "totalRows": 5303,
     "pageSize": 1000,
     "pageCount": 6,
     "pages": [

@@ -2,7 +2,7 @@
   "ticker": "CWI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5014,
+  "totalRows": 5015,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "10-Dec-2026",
+      "NAV": "37.109726",
+      "Shares Outstanding": "75899982",
+      "Total Net Assets": "2816627511.19"
+    },
     {
       "Date": "09-Dec-2026",
       "NAV": "37.615291",
@@ -6003,12 +6009,6 @@
       "NAV": "24.520348",
       "Shares Outstanding": "62899982",
       "Total Net Assets": "1542329457.21"
-    },
-    {
-      "Date": "14-Dec-2022",
-      "NAV": "25.085826",
-      "Shares Outstanding": "62899982",
-      "Total Net Assets": "1577898033.87"
     }
   ]
 }

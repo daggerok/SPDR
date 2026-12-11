@@ -2,7 +2,7 @@
   "ticker": "EBND",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 3976,
+  "totalRows": 3977,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "10-Dec-2026",
+      "NAV": "20.091965",
+      "Shares Outstanding": "110500000",
+      "Total Net Assets": "2220162160.55"
+    },
     {
       "Date": "09-Dec-2026",
       "NAV": "20.207809",
@@ -6003,12 +6009,6 @@
       "NAV": "20.479474",
       "Shares Outstanding": "104500000",
       "Total Net Assets": "2140104997.13"
-    },
-    {
-      "Date": "14-Dec-2022",
-      "NAV": "20.559823",
-      "Shares Outstanding": "104500000",
-      "Total Net Assets": "2148501531.58"
     }
   ]
 }
