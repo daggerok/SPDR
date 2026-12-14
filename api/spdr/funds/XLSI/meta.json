@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$24.12",
-    "value": 24.12,
-    "asOfDate": "Dec 07 2026"
+    "display": "$23.59",
+    "value": 23.59,
+    "asOfDate": "Dec 10 2026"
   },
   "aum": {
-    "display": "$32.80 M",
-    "value": 32799999.999999996,
-    "asOfDate": "Dec 07 2026"
+    "display": "$34.45 M",
+    "value": 34450000,
+    "asOfDate": "Dec 10 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$24.09",
-    "premiumDiscount": "-0.07%"
+    "closePrice": "$23.60",
+    "premiumDiscount": "0.07%"
   },
   "inceptionDate": "Jul 29 2025",
   "returns": {
@@ -94,12 +94,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 8.69,
-    "dividendYield": 12.61,
+    "dividendYield": 12.89,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 13.45,
-    "secYield": 2.18,
-    "secYieldUnsubsidized": 2.18,
+    "indicatedDividendYield": 13.75,
+    "secYield": 2.22,
+    "secYieldUnsubsidized": 2.22,
     "tr1yText": "12.90%",
     "tr3yText": null,
     "tr5yText": null,
@@ -108,10 +108,10 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": "8.69%",
-    "indicatedDividendYieldText": "13.45%",
-    "dividendYieldText": "12.61%",
-    "secYieldText": "2.18%",
-    "secYieldUnsubsidizedText": "2.18%",
+    "indicatedDividendYieldText": "13.75%",
+    "dividendYieldText": "12.89%",
+    "secYieldText": "2.22%",
+    "secYieldUnsubsidizedText": "2.22%",
     "ytdText": "13.28%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-11-30"
@@ -258,17 +258,17 @@
     ]
   },
   "holdings": {
-    "totalRows": 6,
+    "totalRows": 9,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "07-Dec-2026",
+    "asOfDate": "10-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 344,
+    "totalRows": 346,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -276,12 +276,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 343,
+    "totalRows": 347,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "07-Dec-2026"
+    "asOfDate": "11-Dec-2026"
   }
 }
