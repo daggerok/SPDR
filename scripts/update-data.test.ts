@@ -622,13 +622,13 @@ describe('pipeline', () => {
     const lines: string[] = [];
     await runMain({}, lines);
     const text = lines.join('\n');
-    expect(text).toContain('[ catalog  ] 3 SPDR ETFs (ssga.com fund finder)');
+    expect(text).toContain('[ catalog   ] 3 SPDR ETFs (ssga.com fund finder)');
     expect(text).toContain('              TICKERS=all');
     expect(text).not.toContain('\n\n');
-    expect(lines.at(-2)).toMatch(/^\[ done     \] 3 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 1 failed in \d+\.\ds$/);
-    expect(lines.at(-1)).toBe('[ done     ] counts: 3 funds / 1 holdings rows / 600 history rows');
-    expect(text).toMatch(/SPY   updated   history=300 holdings=1 divs=3 /);
-    expect(text).toContain('XLK   failed    reason=XLK navhist: 500'); // the [fetch  ] label is not repeated
+    expect(lines.at(-2)).toMatch(/^\[ done      \] 3 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 1 failed in \d+\.\ds$/);
+    expect(lines.at(-1)).toBe('[ done      ] counts: 3 funds / 1 holdings rows / 600 history rows');
+    expect(text).toMatch(/SPY    updated   history=300 holdings=1 divs=3 /);
+    expect(text).toContain('XLK    failed    reason=XLK navhist: 500'); // the [fetch  ] label is not repeated
   });
 
   test('a fund that never got a meta.json is listed with dataFile null and a full metrics object', async () => {
