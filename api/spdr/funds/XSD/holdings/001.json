@@ -2,7 +2,7 @@
   "ticker": "XSD",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 48,
+  "totalRows": 47,
   "headers": [
     "Name",
     "Ticker",
@@ -15,23 +15,23 @@
   ],
   "rows": [
     {
-      "Name": "SYNAPTICS INC",
-      "Ticker": "SYNA",
-      "Identifier": "87157D109",
-      "SEDOL": "2839268",
-      "Weight": "3.931369",
-      "Sector": "-",
-      "Shares Held": "881093",
-      "Local Currency": "USD"
-    },
-    {
       "Name": "LATTICE SEMICONDUCTOR CORP",
       "Ticker": "LSCC",
       "Identifier": "518415104",
       "SEDOL": "2506658",
-      "Weight": "3.787426",
+      "Weight": "4.017938",
       "Sector": "-",
       "Shares Held": "716868",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "SYNAPTICS INC",
+      "Ticker": "SYNA",
+      "Identifier": "87157D109",
+      "SEDOL": "2839268",
+      "Weight": "3.861114",
+      "Sector": "-",
+      "Shares Held": "881093",
       "Local Currency": "USD"
     },
     {
@@ -39,19 +39,9 @@
       "Ticker": "PI",
       "Identifier": "453204109",
       "SEDOL": "BYYGJZ9",
-      "Weight": "3.685624",
+      "Weight": "3.626127",
       "Sector": "-",
       "Shares Held": "502511",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "NXP SEMICONDUCTORS NV",
-      "Ticker": "NXPI",
-      "Identifier": "N6596X109",
-      "SEDOL": "B505PN7",
-      "Weight": "3.597382",
-      "Sector": "-",
-      "Shares Held": "370583",
       "Local Currency": "USD"
     },
     {
@@ -59,9 +49,19 @@
       "Ticker": "MPWR",
       "Identifier": "609839105",
       "SEDOL": "B01Z7J1",
-      "Weight": "3.426526",
+      "Weight": "3.521146",
       "Sector": "-",
       "Shares Held": "68781",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "NXP SEMICONDUCTORS NV",
+      "Ticker": "NXPI",
+      "Identifier": "N6596X109",
+      "SEDOL": "B505PN7",
+      "Weight": "3.512177",
+      "Sector": "-",
+      "Shares Held": "370583",
       "Local Currency": "USD"
     },
     {
@@ -69,7 +69,7 @@
       "Ticker": "TXN",
       "Identifier": "882508104",
       "SEDOL": "2885409",
-      "Weight": "3.297982",
+      "Weight": "3.282525",
       "Sector": "-",
       "Shares Held": "316406",
       "Local Currency": "USD"
@@ -79,7 +79,7 @@
       "Ticker": "SLAB",
       "Identifier": "826919102",
       "SEDOL": "2568131",
-      "Weight": "3.275648",
+      "Weight": "3.182442",
       "Sector": "-",
       "Shares Held": "376488",
       "Local Currency": "USD"
@@ -89,7 +89,7 @@
       "Ticker": "SWKS",
       "Identifier": "83088M102",
       "SEDOL": "2961053",
-      "Weight": "3.150371",
+      "Weight": "3.18059",
       "Sector": "-",
       "Shares Held": "1081322",
       "Local Currency": "USD"
@@ -99,9 +99,29 @@
       "Ticker": "CRUS",
       "Identifier": "172755100",
       "SEDOL": "2197308",
-      "Weight": "2.975284",
+      "Weight": "2.997212",
       "Sector": "-",
       "Shares Held": "747531",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "BROADCOM INC",
+      "Ticker": "AVGO",
+      "Identifier": "11135F101",
+      "SEDOL": "BDZ78H9",
+      "Weight": "2.996689",
+      "Sector": "-",
+      "Shares Held": "227139",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "RAMBUS INC",
+      "Ticker": "RMBS",
+      "Identifier": "750917106",
+      "SEDOL": "2721967",
+      "Weight": "2.937122",
+      "Sector": "-",
+      "Shares Held": "944221",
       "Local Currency": "USD"
     },
     {
@@ -109,7 +129,7 @@
       "Ticker": "OLED",
       "Identifier": "91347P105",
       "SEDOL": "2277880",
-      "Weight": "2.898934",
+      "Weight": "2.931412",
       "Sector": "-",
       "Shares Held": "1035672",
       "Local Currency": "USD"
@@ -119,29 +139,9 @@
       "Ticker": "ADI",
       "Identifier": "032654105",
       "SEDOL": "2032067",
-      "Weight": "2.871555",
+      "Weight": "2.886699",
       "Sector": "-",
       "Shares Held": "226679",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "RAMBUS INC",
-      "Ticker": "RMBS",
-      "Identifier": "750917106",
-      "SEDOL": "2721967",
-      "Weight": "2.84104",
-      "Sector": "-",
-      "Shares Held": "944221",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "BROADCOM INC",
-      "Ticker": "AVGO",
-      "Identifier": "11135F101",
-      "SEDOL": "BDZ78H9",
-      "Weight": "2.831487",
-      "Sector": "-",
-      "Shares Held": "227139",
       "Local Currency": "USD"
     },
     {
@@ -149,7 +149,7 @@
       "Ticker": "ON",
       "Identifier": "682189105",
       "SEDOL": "2583576",
-      "Weight": "2.778105",
+      "Weight": "2.796429",
       "Sector": "-",
       "Shares Held": "1165996",
       "Local Currency": "USD"
@@ -159,7 +159,7 @@
       "Ticker": "QCOM",
       "Identifier": "747525103",
       "SEDOL": "2714923",
-      "Weight": "2.754541",
+      "Weight": "2.746514",
       "Sector": "-",
       "Shares Held": "469183",
       "Local Currency": "USD"
@@ -169,7 +169,7 @@
       "Ticker": "DIOD",
       "Identifier": "254543101",
       "SEDOL": "2270500",
-      "Weight": "2.680693",
+      "Weight": "2.691073",
       "Sector": "-",
       "Shares Held": "918893",
       "Local Currency": "USD"
@@ -179,19 +179,9 @@
       "Ticker": "ALGM",
       "Identifier": "01749D105",
       "SEDOL": "BN4LSB6",
-      "Weight": "2.590389",
+      "Weight": "2.590652",
       "Sector": "-",
       "Shares Held": "2309221",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "IONQ INC",
-      "Ticker": "IONQ",
-      "Identifier": "46222L108",
-      "SEDOL": "BP484B3",
-      "Weight": "2.516777",
-      "Sector": "-",
-      "Shares Held": "2169983",
       "Local Currency": "USD"
     },
     {
@@ -199,19 +189,9 @@
       "Ticker": "MCHP",
       "Identifier": "595017104",
       "SEDOL": "2592174",
-      "Weight": "2.505133",
+      "Weight": "2.536673",
       "Sector": "-",
       "Shares Held": "1133593",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "ADVANCED MICRO DEVICES",
-      "Ticker": "AMD",
-      "Identifier": "007903107",
-      "SEDOL": "2007849",
-      "Weight": "2.500067",
-      "Sector": "-",
-      "Shares Held": "158818",
       "Local Currency": "USD"
     },
     {
@@ -219,9 +199,19 @@
       "Ticker": "POWI",
       "Identifier": "739276103",
       "SEDOL": "2133045",
-      "Weight": "2.490017",
+      "Weight": "2.527846",
       "Sector": "-",
       "Shares Held": "1664951",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "ADVANCED MICRO DEVICES",
+      "Ticker": "AMD",
+      "Identifier": "007903107",
+      "SEDOL": "2007849",
+      "Weight": "2.510319",
+      "Sector": "-",
+      "Shares Held": "158818",
       "Local Currency": "USD"
     },
     {
@@ -229,39 +219,19 @@
       "Ticker": "MTSI",
       "Identifier": "55405Y100",
       "SEDOL": "B5B15Y5",
-      "Weight": "2.429095",
+      "Weight": "2.485111",
       "Sector": "-",
       "Shares Held": "289206",
       "Local Currency": "USD"
     },
     {
-      "Name": "PENGUIN SOLUTIONS INC",
-      "Ticker": "PENG",
-      "Identifier": "706915105",
-      "SEDOL": "BRJHSZ1",
-      "Weight": "2.238316",
+      "Name": "IONQ INC",
+      "Ticker": "IONQ",
+      "Identifier": "46222L108",
+      "SEDOL": "BP484B3",
+      "Weight": "2.366708",
       "Sector": "-",
-      "Shares Held": "1485141",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "RIGETTI COMPUTING INC",
-      "Ticker": "RGTI",
-      "Identifier": "76655K103",
-      "SEDOL": "BN45WL6",
-      "Weight": "2.236595",
-      "Sector": "-",
-      "Shares Held": "5430659",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "FIRST SOLAR INC",
-      "Ticker": "FSLR",
-      "Identifier": "336433107",
-      "SEDOL": "B1HMF22",
-      "Weight": "2.215804",
-      "Sector": "-",
-      "Shares Held": "407508",
+      "Shares Held": "2169983",
       "Local Currency": "USD"
     },
     {
@@ -269,7 +239,7 @@
       "Ticker": "SITM",
       "Identifier": "82982T106",
       "SEDOL": "BKS48R6",
-      "Weight": "2.210007",
+      "Weight": "2.338109",
       "Sector": "-",
       "Shares Held": "420886",
       "Local Currency": "USD"
@@ -279,19 +249,39 @@
       "Ticker": "MU",
       "Identifier": "595112103",
       "SEDOL": "2588184",
-      "Weight": "2.207781",
+      "Weight": "2.291413",
       "Sector": "-",
       "Shares Held": "80512",
       "Local Currency": "USD"
     },
     {
-      "Name": "MARVELL TECHNOLOGY INC",
-      "Ticker": "MRVL",
-      "Identifier": "573874104",
-      "SEDOL": "BNKJSM5",
-      "Weight": "1.975473",
+      "Name": "FIRST SOLAR INC",
+      "Ticker": "FSLR",
+      "Identifier": "336433107",
+      "SEDOL": "B1HMF22",
+      "Weight": "2.215515",
       "Sector": "-",
-      "Shares Held": "352222",
+      "Shares Held": "407508",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "RIGETTI COMPUTING INC",
+      "Ticker": "RGTI",
+      "Identifier": "76655K103",
+      "SEDOL": "BN45WL6",
+      "Weight": "2.097555",
+      "Sector": "-",
+      "Shares Held": "5430659",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "PENGUIN SOLUTIONS INC",
+      "Ticker": "PENG",
+      "Identifier": "706915105",
+      "SEDOL": "BRJHSZ1",
+      "Weight": "2.002942",
+      "Sector": "-",
+      "Shares Held": "1485141",
       "Local Currency": "USD"
     },
     {
@@ -299,9 +289,19 @@
       "Ticker": "SMTC",
       "Identifier": "816850101",
       "SEDOL": "2795542",
-      "Weight": "1.938269",
+      "Weight": "1.978315",
       "Sector": "-",
       "Shares Held": "504821",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "MARVELL TECHNOLOGY INC",
+      "Ticker": "MRVL",
+      "Identifier": "573874104",
+      "SEDOL": "BNKJSM5",
+      "Weight": "1.9719",
+      "Sector": "-",
+      "Shares Held": "352222",
       "Local Currency": "USD"
     },
     {
@@ -309,19 +309,9 @@
       "Ticker": "ALAB",
       "Identifier": "04626A103",
       "SEDOL": "BMTQ7V2",
-      "Weight": "1.909866",
+      "Weight": "1.937561",
       "Sector": "-",
       "Shares Held": "275398",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "NAVITAS SEMICONDUCTOR CORP",
-      "Ticker": "NVTS",
-      "Identifier": "63942X106",
-      "SEDOL": "BMGMH68",
-      "Weight": "1.901984",
-      "Sector": "-",
-      "Shares Held": "7134772",
       "Local Currency": "USD"
     },
     {
@@ -329,9 +319,19 @@
       "Ticker": "MXL",
       "Identifier": "57776J100",
       "SEDOL": "B3RDWC8",
-      "Weight": "1.896804",
+      "Weight": "1.897802",
       "Sector": "-",
       "Shares Held": "1157375",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "NAVITAS SEMICONDUCTOR CORP",
+      "Ticker": "NVTS",
+      "Identifier": "63942X106",
+      "SEDOL": "BMGMH68",
+      "Weight": "1.867582",
+      "Sector": "-",
+      "Shares Held": "7134772",
       "Local Currency": "USD"
     },
     {
@@ -339,19 +339,9 @@
       "Ticker": "NVDA",
       "Identifier": "67066G104",
       "SEDOL": "2379504",
-      "Weight": "1.794843",
+      "Weight": "1.774458",
       "Sector": "-",
       "Shares Held": "369967",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "CREDO TECHNOLOGY GROUP HOLDI",
-      "Ticker": "CRDO",
-      "Identifier": "G25457105",
-      "SEDOL": "BLD13F2",
-      "Weight": "1.652479",
-      "Sector": "-",
-      "Shares Held": "492877",
       "Local Currency": "USD"
     },
     {
@@ -359,9 +349,19 @@
       "Ticker": "CBRS",
       "Identifier": "15675D103",
       "SEDOL": "BQ732F2",
-      "Weight": "1.641238",
+      "Weight": "1.670965",
       "Sector": "-",
       "Shares Held": "421898",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "CREDO TECHNOLOGY GROUP HOLDI",
+      "Ticker": "CRDO",
+      "Identifier": "G25457105",
+      "SEDOL": "BLD13F2",
+      "Weight": "1.638446",
+      "Sector": "-",
+      "Shares Held": "492877",
       "Local Currency": "USD"
     },
     {
@@ -369,7 +369,7 @@
       "Ticker": "INTC",
       "Identifier": "458140100",
       "SEDOL": "2463247",
-      "Weight": "1.603462",
+      "Weight": "1.601022",
       "Sector": "-",
       "Shares Held": "778963",
       "Local Currency": "USD"
@@ -379,7 +379,7 @@
       "Ticker": "AMBA",
       "Identifier": "G037AX101",
       "SEDOL": "B7KH3G6",
-      "Weight": "1.432814",
+      "Weight": "1.401556",
       "Sector": "-",
       "Shares Held": "1202925",
       "Local Currency": "USD"
@@ -389,7 +389,7 @@
       "Ticker": "AMBQ",
       "Identifier": "023193105",
       "SEDOL": "BV2D081",
-      "Weight": "0.985295",
+      "Weight": "0.954113",
       "Sector": "-",
       "Shares Held": "606777",
       "Local Currency": "USD"
@@ -399,7 +399,7 @@
       "Ticker": "CEVA",
       "Identifier": "157210105",
       "SEDOL": "2986937",
-      "Weight": "0.802838",
+      "Weight": "0.783365",
       "Sector": "-",
       "Shares Held": "817154",
       "Local Currency": "USD"
@@ -409,7 +409,7 @@
       "Ticker": "WOLF",
       "Identifier": "97785W106",
       "SEDOL": "BVBFJH0",
-      "Weight": "0.75333",
+      "Weight": "0.707152",
       "Sector": "-",
       "Shares Held": "1054559",
       "Local Currency": "USD"
@@ -419,7 +419,7 @@
       "Ticker": "AOSL",
       "Identifier": "G6331P104",
       "SEDOL": "B5Q3KZ2",
-      "Weight": "0.673758",
+      "Weight": "0.661579",
       "Sector": "-",
       "Shares Held": "723018",
       "Local Currency": "USD"
@@ -429,7 +429,7 @@
       "Ticker": "KOPN",
       "Identifier": "500600101",
       "SEDOL": "2492412",
-      "Weight": "0.627382",
+      "Weight": "0.586558",
       "Sector": "-",
       "Shares Held": "5841302",
       "Local Currency": "USD"
@@ -439,7 +439,7 @@
       "Ticker": "INDI",
       "Identifier": "45569U101",
       "SEDOL": "BP4W0C8",
-      "Weight": "0.48594",
+      "Weight": "0.473037",
       "Sector": "-",
       "Shares Held": "7442487",
       "Local Currency": "USD"
@@ -449,7 +449,7 @@
       "Ticker": "NVEC",
       "Identifier": "629445206",
       "SEDOL": "2072126",
-      "Weight": "0.431797",
+      "Weight": "0.42743",
       "Sector": "-",
       "Shares Held": "147446",
       "Local Currency": "USD"
@@ -459,7 +459,7 @@
       "Ticker": "MRAM",
       "Identifier": "30041T104",
       "SEDOL": "BDBBW73",
-      "Weight": "0.264785",
+      "Weight": "0.257299",
       "Sector": "-",
       "Shares Held": "606510",
       "Local Currency": "USD"
@@ -469,7 +469,7 @@
       "Ticker": "TE",
       "Identifier": "35834F104",
       "SEDOL": "BSKPBK7",
-      "Weight": "0.257717",
+      "Weight": "0.237435",
       "Sector": "-",
       "Shares Held": "5955909",
       "Local Currency": "USD"
@@ -479,19 +479,9 @@
       "Ticker": "-",
       "Identifier": "924QSGII3",
       "SEDOL": "-",
-      "Weight": "0.031962",
+      "Weight": "0.030341",
       "Sector": "-",
-      "Shares Held": "827285.4",
-      "Local Currency": "USD"
-    },
-    {
-      "Name": "US DOLLAR",
-      "Ticker": "-",
-      "Identifier": "999USDZ92",
-      "SEDOL": "-",
-      "Weight": "-0.000793",
-      "Sector": "-",
-      "Shares Held": "-20537.14",
+      "Shares Held": "806748.26",
       "Local Currency": "USD"
     }
   ]
