@@ -47,6 +47,7 @@ import {
   withListedTickers,
   HOLDINGS_GUARD_RELAX,
   holdingsWeightCount,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -183,6 +184,7 @@ describe('controls', () => {
     for (const b of [{ CONCURRENCY: 'abc' }, { MAX_FETCHES: 'x' }, { MAX_RETRIES: '0' }, { STORE_RAW_DOWNLOADS: 'maybe' }]) expect(() => loadConfig(b)).toThrow();
     expect(loadConfig({ STORE_RAW_DOWNLOADS: 'off' }).storeRawDownloads).toBe(false);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
