@@ -15,16 +15,6 @@
   ],
   "rows": [
     {
-      "Name": "WILLIS TOWERS WATSON PLC",
-      "Ticker": "WTW",
-      "Identifier": "G96629103",
-      "SEDOL": "BDB6Q21",
-      "Weight": "0.092594",
-      "Sector": "-",
-      "Shares Held": "449",
-      "Local Currency": "USD"
-    },
-    {
       "Name": "CENTENE CORP",
       "Ticker": "CNC",
       "Identifier": "15135B101",
@@ -35,11 +25,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "KIOXIA HOLDINGS CORP",
+      "Ticker": "-",
+      "Identifier": "BMGYJ0900",
+      "SEDOL": "BMGYJ02",
+      "Weight": "0.092257",
+      "Sector": "-",
+      "Shares Held": "2900",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "ENGIE",
       "Ticker": "-",
       "Identifier": "B0C2CQ902",
       "SEDOL": "B0C2CQ3",
-      "Weight": "0.092161",
+      "Weight": "0.091786",
       "Sector": "-",
       "Shares Held": "5595",
       "Local Currency": "EUR"
@@ -105,16 +105,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "SIEMENS AG REG",
-      "Ticker": "-",
-      "Identifier": "572797900",
-      "SEDOL": "5727973",
-      "Weight": "0.089024",
-      "Sector": "-",
-      "Shares Held": "539",
-      "Local Currency": "EUR"
-    },
-    {
       "Name": "KINDER MORGAN INC",
       "Ticker": "KMI",
       "Identifier": "49456B101",
@@ -123,6 +113,16 @@
       "Sector": "-",
       "Shares Held": "4854",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "SIEMENS AG REG",
+      "Ticker": "-",
+      "Identifier": "572797900",
+      "SEDOL": "5727973",
+      "Weight": "0.088661",
+      "Sector": "-",
+      "Shares Held": "539",
+      "Local Currency": "EUR"
     },
     {
       "Name": "AMEREN CORPORATION",
@@ -189,7 +189,7 @@
       "Ticker": "-",
       "Identifier": "B0F9V2906",
       "SEDOL": "B0F9V20",
-      "Weight": "0.085236",
+      "Weight": "0.085072",
       "Sector": "-",
       "Shares Held": "7571",
       "Local Currency": "SGD"
@@ -209,7 +209,7 @@
       "Ticker": "-",
       "Identifier": "B4T3BW902",
       "SEDOL": "B4T3BW6",
-      "Weight": "0.082704",
+      "Weight": "0.082282",
       "Sector": "-",
       "Shares Held": "22918",
       "Local Currency": "GBP"
@@ -219,7 +219,7 @@
       "Ticker": "-",
       "Identifier": "633243902",
       "SEDOL": "6332439",
-      "Weight": "0.082434",
+      "Weight": "0.082098",
       "Sector": "-",
       "Shares Held": "300",
       "Local Currency": "JPY"
@@ -245,26 +245,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "ING GROEP NV",
-      "Ticker": "-",
-      "Identifier": "BZ5739900",
-      "SEDOL": "BZ57390",
-      "Weight": "0.081441",
-      "Sector": "-",
-      "Shares Held": "4790",
-      "Local Currency": "EUR"
-    },
-    {
-      "Name": "BARRICK MINING CORP",
-      "Ticker": "-",
-      "Identifier": "06849F959",
-      "SEDOL": "BNM23Q1",
-      "Weight": "0.081402",
-      "Sector": "-",
-      "Shares Held": "3921",
-      "Local Currency": "CAD"
-    },
-    {
       "Name": "UNITED THERAPEUTICS CORP",
       "Ticker": "UTHR",
       "Identifier": "91307C102",
@@ -275,11 +255,31 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "ING GROEP NV",
+      "Ticker": "-",
+      "Identifier": "BZ5739900",
+      "SEDOL": "BZ57390",
+      "Weight": "0.081109",
+      "Sector": "-",
+      "Shares Held": "4790",
+      "Local Currency": "EUR"
+    },
+    {
+      "Name": "BARRICK MINING CORP",
+      "Ticker": "-",
+      "Identifier": "06849F959",
+      "SEDOL": "BNM23Q1",
+      "Weight": "0.080974",
+      "Sector": "-",
+      "Shares Held": "3921",
+      "Local Currency": "CAD"
+    },
+    {
       "Name": "AIB GROUP PLC",
       "Ticker": "-",
       "Identifier": "BF0L35906",
       "SEDOL": "BF0L353",
-      "Weight": "0.080488",
+      "Weight": "0.080159",
       "Sector": "-",
       "Shares Held": "12170",
       "Local Currency": "EUR"
@@ -299,7 +299,7 @@
       "Ticker": "-",
       "Identifier": "BMD8KX906",
       "SEDOL": "BMD8KX7",
-      "Weight": "0.079941",
+      "Weight": "0.079615",
       "Sector": "-",
       "Shares Held": "40518",
       "Local Currency": "EUR"
@@ -315,16 +315,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "CSL LTD",
-      "Ticker": "-",
-      "Identifier": "618549901",
-      "SEDOL": "6185495",
-      "Weight": "0.079305",
-      "Sector": "-",
-      "Shares Held": "1065",
-      "Local Currency": "AUD"
-    },
-    {
       "Name": "PAYPAL HOLDINGS INC",
       "Ticker": "PYPL",
       "Identifier": "70450Y103",
@@ -335,14 +325,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "INTESA SANPAOLO",
+      "Name": "CSL LTD",
       "Ticker": "-",
-      "Identifier": "407683002",
-      "SEDOL": "4076836",
-      "Weight": "0.078637",
+      "Identifier": "618549901",
+      "SEDOL": "6185495",
+      "Weight": "0.078606",
       "Sector": "-",
-      "Shares Held": "22078",
-      "Local Currency": "EUR"
+      "Shares Held": "1065",
+      "Local Currency": "AUD"
     },
     {
       "Name": "CLOUDFLARE INC   CLASS A",
@@ -355,14 +345,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "COMMONWEALTH BANK OF AUSTRAL",
+      "Name": "INTESA SANPAOLO",
       "Ticker": "-",
-      "Identifier": "621503002",
-      "SEDOL": "6215035",
-      "Weight": "0.07814",
+      "Identifier": "407683002",
+      "SEDOL": "4076836",
+      "Weight": "0.078316",
       "Sector": "-",
-      "Shares Held": "1217",
-      "Local Currency": "AUD"
+      "Shares Held": "22078",
+      "Local Currency": "EUR"
     },
     {
       "Name": "KEYSIGHT TECHNOLOGIES IN",
@@ -379,50 +369,30 @@
       "Ticker": "-",
       "Identifier": "643532005",
       "SEDOL": "6435327",
-      "Weight": "0.077854",
+      "Weight": "0.077819",
       "Sector": "-",
       "Shares Held": "15500",
       "Local Currency": "HKD"
+    },
+    {
+      "Name": "COMMONWEALTH BANK OF AUSTRAL",
+      "Ticker": "-",
+      "Identifier": "621503002",
+      "SEDOL": "6215035",
+      "Weight": "0.077451",
+      "Sector": "-",
+      "Shares Held": "1217",
+      "Local Currency": "AUD"
     },
     {
       "Name": "RECKITT BENCKISER GROUP PLC",
       "Ticker": "-",
       "Identifier": "BSZBP5908",
       "SEDOL": "BSZBP53",
-      "Weight": "0.077757",
+      "Weight": "0.07736",
       "Sector": "-",
       "Shares Held": "1843",
       "Local Currency": "GBP"
-    },
-    {
-      "Name": "NATWEST GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "BM8PJY904",
-      "SEDOL": "BM8PJY7",
-      "Weight": "0.077296",
-      "Sector": "-",
-      "Shares Held": "17452",
-      "Local Currency": "GBP"
-    },
-    {
-      "Name": "OSAKA GAS CO LTD",
-      "Ticker": "-",
-      "Identifier": "666176003",
-      "SEDOL": "6661768",
-      "Weight": "0.077199",
-      "Sector": "-",
-      "Shares Held": "3500",
-      "Local Currency": "JPY"
-    },
-    {
-      "Name": "HONG KONG EXCHANGES + CLEAR",
-      "Ticker": "-",
-      "Identifier": "626735906",
-      "SEDOL": "6267359",
-      "Weight": "0.077068",
-      "Sector": "-",
-      "Shares Held": "2871",
-      "Local Currency": "HKD"
     },
     {
       "Name": "ZOOM COMMUNICATIONS INC",
@@ -435,11 +405,41 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "HONG KONG EXCHANGES + CLEAR",
+      "Ticker": "-",
+      "Identifier": "626735906",
+      "SEDOL": "6267359",
+      "Weight": "0.077034",
+      "Sector": "-",
+      "Shares Held": "2871",
+      "Local Currency": "HKD"
+    },
+    {
+      "Name": "NATWEST GROUP PLC",
+      "Ticker": "-",
+      "Identifier": "BM8PJY904",
+      "SEDOL": "BM8PJY7",
+      "Weight": "0.076902",
+      "Sector": "-",
+      "Shares Held": "17452",
+      "Local Currency": "GBP"
+    },
+    {
+      "Name": "OSAKA GAS CO LTD",
+      "Ticker": "-",
+      "Identifier": "666176003",
+      "SEDOL": "6661768",
+      "Weight": "0.076885",
+      "Sector": "-",
+      "Shares Held": "3500",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "APA GROUP",
       "Ticker": "-",
       "Identifier": "624730909",
       "SEDOL": "6247306",
-      "Weight": "0.076572",
+      "Weight": "0.075897",
       "Sector": "-",
       "Shares Held": "17338",
       "Local Currency": "AUD"
@@ -449,7 +449,7 @@
       "Ticker": "-",
       "Identifier": "659101901",
       "SEDOL": "6591014",
-      "Weight": "0.076172",
+      "Weight": "0.075861",
       "Sector": "-",
       "Shares Held": "2840",
       "Local Currency": "JPY"
@@ -459,7 +459,7 @@
       "Ticker": "-",
       "Identifier": "B62G7K908",
       "SEDOL": "B62G7K6",
-      "Weight": "0.075462",
+      "Weight": "0.075155",
       "Sector": "-",
       "Shares Held": "2900",
       "Local Currency": "JPY"
@@ -469,19 +469,9 @@
       "Ticker": "-",
       "Identifier": "045449907",
       "SEDOL": "0454492",
-      "Weight": "0.075243",
+      "Weight": "0.074858",
       "Sector": "-",
       "Shares Held": "2697",
-      "Local Currency": "GBP"
-    },
-    {
-      "Name": "BRITISH AMERICAN TOBACCO PLC",
-      "Ticker": "-",
-      "Identifier": "028758902",
-      "SEDOL": "0287580",
-      "Weight": "0.074687",
-      "Sector": "-",
-      "Shares Held": "2179",
       "Local Currency": "GBP"
     },
     {
@@ -493,6 +483,16 @@
       "Sector": "-",
       "Shares Held": "1827",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "BRITISH AMERICAN TOBACCO PLC",
+      "Ticker": "-",
+      "Identifier": "028758902",
+      "SEDOL": "0287580",
+      "Weight": "0.074306",
+      "Sector": "-",
+      "Shares Held": "2179",
+      "Local Currency": "GBP"
     },
     {
       "Name": "ROLLINS INC",
@@ -509,30 +509,10 @@
       "Ticker": "-",
       "Identifier": "136375961",
       "SEDOL": "2180632",
-      "Weight": "0.074169",
+      "Weight": "0.073779",
       "Sector": "-",
       "Shares Held": "1032",
       "Local Currency": "CAD"
-    },
-    {
-      "Name": "WESFARMERS LTD",
-      "Ticker": "-",
-      "Identifier": "694883000",
-      "SEDOL": "6948836",
-      "Weight": "0.074121",
-      "Sector": "-",
-      "Shares Held": "2632",
-      "Local Currency": "AUD"
-    },
-    {
-      "Name": "3I GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "B1YW44908",
-      "SEDOL": "B1YW440",
-      "Weight": "0.074009",
-      "Sector": "-",
-      "Shares Held": "3702",
-      "Local Currency": "GBP"
     },
     {
       "Name": "US BANCORP",
@@ -545,11 +525,31 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "3I GROUP PLC",
+      "Ticker": "-",
+      "Identifier": "B1YW44908",
+      "SEDOL": "B1YW440",
+      "Weight": "0.073631",
+      "Sector": "-",
+      "Shares Held": "3702",
+      "Local Currency": "GBP"
+    },
+    {
+      "Name": "WESFARMERS LTD",
+      "Ticker": "-",
+      "Identifier": "694883000",
+      "SEDOL": "6948836",
+      "Weight": "0.073468",
+      "Sector": "-",
+      "Shares Held": "2632",
+      "Local Currency": "AUD"
+    },
+    {
       "Name": "NINTENDO CO LTD",
       "Ticker": "-",
       "Identifier": "663955003",
       "SEDOL": "6639550",
-      "Weight": "0.073578",
+      "Weight": "0.073278",
       "Sector": "-",
       "Shares Held": "2300",
       "Local Currency": "JPY"
@@ -559,27 +559,17 @@
       "Ticker": "-",
       "Identifier": "BFM0SV904",
       "SEDOL": "BFM0SV9",
-      "Weight": "0.073483",
+      "Weight": "0.073183",
       "Sector": "-",
       "Shares Held": "7324",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "TELSTRA GROUP LTD",
-      "Ticker": "-",
-      "Identifier": "608728903",
-      "SEDOL": "6087289",
-      "Weight": "0.073206",
-      "Sector": "-",
-      "Shares Held": "36378",
-      "Local Currency": "AUD"
     },
     {
       "Name": "LLOYDS BANKING GROUP PLC",
       "Ticker": "-",
       "Identifier": "087061008",
       "SEDOL": "0870612",
-      "Weight": "0.073081",
+      "Weight": "0.072708",
       "Sector": "-",
       "Shares Held": "104541",
       "Local Currency": "GBP"
@@ -593,6 +583,16 @@
       "Sector": "-",
       "Shares Held": "625",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "TELSTRA GROUP LTD",
+      "Ticker": "-",
+      "Identifier": "608728903",
+      "SEDOL": "6087289",
+      "Weight": "0.07256",
+      "Sector": "-",
+      "Shares Held": "36378",
+      "Local Currency": "AUD"
     },
     {
       "Name": "FIRSTENERGY CORP",
@@ -629,7 +629,7 @@
       "Ticker": "-",
       "Identifier": "644150005",
       "SEDOL": "6441506",
-      "Weight": "0.071917",
+      "Weight": "0.071624",
       "Sector": "-",
       "Shares Held": "800",
       "Local Currency": "JPY"
@@ -639,7 +639,7 @@
       "Ticker": "-",
       "Identifier": "604321901",
       "SEDOL": "6043214",
-      "Weight": "0.071593",
+      "Weight": "0.071455",
       "Sector": "-",
       "Shares Held": "17700",
       "Local Currency": "SGD"
@@ -649,7 +649,7 @@
       "Ticker": "-",
       "Identifier": "575602909",
       "SEDOL": "5756029",
-      "Weight": "0.07104",
+      "Weight": "0.07075",
       "Sector": "-",
       "Shares Held": "1949",
       "Local Currency": "EUR"
@@ -659,7 +659,7 @@
       "Ticker": "-",
       "Identifier": "494290901",
       "SEDOL": "4942904",
-      "Weight": "0.070269",
+      "Weight": "0.069983",
       "Sector": "-",
       "Shares Held": "5750",
       "Local Currency": "EUR"
@@ -669,7 +669,7 @@
       "Ticker": "-",
       "Identifier": "708842901",
       "SEDOL": "7088429",
-      "Weight": "0.070182",
+      "Weight": "0.069895",
       "Sector": "-",
       "Shares Held": "2385",
       "Local Currency": "EUR"
@@ -679,7 +679,7 @@
       "Ticker": "-",
       "Identifier": "575035902",
       "SEDOL": "5750355",
-      "Weight": "0.070005",
+      "Weight": "0.06972",
       "Sector": "-",
       "Shares Held": "3732",
       "Local Currency": "EUR"
@@ -689,9 +689,19 @@
       "Ticker": "-",
       "Identifier": "659678007",
       "SEDOL": "6596785",
-      "Weight": "0.069549",
+      "Weight": "0.069265",
       "Sector": "-",
       "Shares Held": "3700",
+      "Local Currency": "JPY"
+    },
+    {
+      "Name": "JAPANESE YEN",
+      "Ticker": "-",
+      "Identifier": "999JPYZ94",
+      "SEDOL": "-",
+      "Weight": "0.068685",
+      "Sector": "-",
+      "Shares Held": "18891659",
       "Local Currency": "JPY"
     },
     {
@@ -735,21 +745,11 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "JAPANESE YEN",
-      "Ticker": "-",
-      "Identifier": "999JPYZ94",
-      "SEDOL": "-",
-      "Weight": "0.067195",
-      "Sector": "-",
-      "Shares Held": "18406559",
-      "Local Currency": "JPY"
-    },
-    {
       "Name": "SOCIETE GENERALE SA",
       "Ticker": "-",
       "Identifier": "596651901",
       "SEDOL": "5966516",
-      "Weight": "0.067141",
+      "Weight": "0.066867",
       "Sector": "-",
       "Shares Held": "1602",
       "Local Currency": "EUR"
@@ -759,7 +759,7 @@
       "Ticker": "-",
       "Identifier": "406141903",
       "SEDOL": "4061412",
-      "Weight": "0.066277",
+      "Weight": "0.066007",
       "Sector": "-",
       "Shares Held": "269",
       "Local Currency": "EUR"
@@ -779,20 +779,10 @@
       "Ticker": "-",
       "Identifier": "590294906",
       "SEDOL": "5902941",
-      "Weight": "0.065128",
+      "Weight": "0.064863",
       "Sector": "-",
       "Shares Held": "14581",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "WHEATON PRECIOUS METALS CORP",
-      "Ticker": "-",
-      "Identifier": "962879953",
-      "SEDOL": "BF13KN5",
-      "Weight": "0.064362",
-      "Sector": "-",
-      "Shares Held": "818",
-      "Local Currency": "CAD"
     },
     {
       "Name": "PUBLIC STORAGE",
@@ -805,11 +795,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "WHEATON PRECIOUS METALS CORP",
+      "Ticker": "-",
+      "Identifier": "962879953",
+      "SEDOL": "BF13KN5",
+      "Weight": "0.064024",
+      "Sector": "-",
+      "Shares Held": "818",
+      "Local Currency": "CAD"
+    },
+    {
       "Name": "BANK OF NOVA SCOTIA",
       "Ticker": "-",
       "Identifier": "064149958",
       "SEDOL": "2076281",
-      "Weight": "0.063717",
+      "Weight": "0.063381",
       "Sector": "-",
       "Shares Held": "1357",
       "Local Currency": "CAD"
@@ -819,7 +819,7 @@
       "Ticker": "-",
       "Identifier": "680468006",
       "SEDOL": "6804682",
-      "Weight": "0.06348",
+      "Weight": "0.063221",
       "Sector": "-",
       "Shares Held": "5200",
       "Local Currency": "JPY"
@@ -829,7 +829,7 @@
       "Ticker": "-",
       "Identifier": "448811950",
       "SEDOL": "BYYXJY9",
-      "Weight": "0.06328",
+      "Weight": "0.062947",
       "Sector": "-",
       "Shares Held": "2646",
       "Local Currency": "CAD"
@@ -839,19 +839,9 @@
       "Ticker": "-",
       "Identifier": "606558005",
       "SEDOL": "6065586",
-      "Weight": "0.062483",
+      "Weight": "0.061933",
       "Sector": "-",
       "Shares Held": "4202",
-      "Local Currency": "AUD"
-    },
-    {
-      "Name": "WESTPAC BANKING CORP",
-      "Ticker": "-",
-      "Identifier": "607614005",
-      "SEDOL": "6076146",
-      "Weight": "0.061916",
-      "Sector": "-",
-      "Shares Held": "4530",
       "Local Currency": "AUD"
     },
     {
@@ -875,11 +865,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "WESTPAC BANKING CORP",
+      "Ticker": "-",
+      "Identifier": "607614005",
+      "SEDOL": "6076146",
+      "Weight": "0.06137",
+      "Sector": "-",
+      "Shares Held": "4530",
+      "Local Currency": "AUD"
+    },
+    {
       "Name": "BRIDGESTONE CORP",
       "Ticker": "-",
       "Identifier": "613210004",
       "SEDOL": "6132101",
-      "Weight": "0.061292",
+      "Weight": "0.061042",
       "Sector": "-",
       "Shares Held": "3900",
       "Local Currency": "JPY"
@@ -909,20 +909,10 @@
       "Ticker": "-",
       "Identifier": "063671952",
       "SEDOL": "2076009",
-      "Weight": "0.060343",
+      "Weight": "0.060025",
       "Sector": "-",
       "Shares Held": "682",
       "Local Currency": "CAD"
-    },
-    {
-      "Name": "HITACHI LTD",
-      "Ticker": "-",
-      "Identifier": "642910004",
-      "SEDOL": "6429104",
-      "Weight": "0.060047",
-      "Sector": "-",
-      "Shares Held": "3100",
-      "Local Currency": "JPY"
     },
     {
       "Name": "HARTFORD INSURANCE GROUP INC",
@@ -939,10 +929,20 @@
       "Ticker": "-",
       "Identifier": "643655004",
       "SEDOL": "6436557",
-      "Weight": "0.059951",
+      "Weight": "0.059924",
       "Sector": "-",
       "Shares Held": "111277",
       "Local Currency": "HKD"
+    },
+    {
+      "Name": "HITACHI LTD",
+      "Ticker": "-",
+      "Identifier": "642910004",
+      "SEDOL": "6429104",
+      "Weight": "0.059803",
+      "Sector": "-",
+      "Shares Held": "3100",
+      "Local Currency": "JPY"
     },
     {
       "Name": "TARGET CORP",
@@ -959,7 +959,7 @@
       "Ticker": "-",
       "Identifier": "BLDBN4902",
       "SEDOL": "BLDBN41",
-      "Weight": "0.059735",
+      "Weight": "0.059267",
       "Sector": "-",
       "Shares Held": "5620",
       "Local Currency": "SEK"
@@ -969,7 +969,7 @@
       "Ticker": "-",
       "Identifier": "622010007",
       "SEDOL": "6220103",
-      "Weight": "0.059695",
+      "Weight": "0.059169",
       "Sector": "-",
       "Shares Held": "1058",
       "Local Currency": "AUD"
@@ -979,37 +979,37 @@
       "Ticker": "-",
       "Identifier": "525397907",
       "SEDOL": "5253973",
-      "Weight": "0.059361",
+      "Weight": "0.059118",
       "Sector": "-",
       "Shares Held": "76",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "SCHINDLER HOLDING AG REG",
-      "Ticker": "-",
-      "Identifier": "B11WWH904",
-      "SEDOL": "B11WWH2",
-      "Weight": "0.05921",
-      "Sector": "-",
-      "Shares Held": "298",
-      "Local Currency": "CHF"
     },
     {
       "Name": "BROOKFIELD CORP LTD CL A",
       "Ticker": "-",
       "Identifier": "G16237904",
       "SEDOL": "C08B8M1",
-      "Weight": "0.059087",
+      "Weight": "0.058776",
       "Sector": "-",
       "Shares Held": "2412",
       "Local Currency": "CAD"
+    },
+    {
+      "Name": "SCHINDLER HOLDING AG REG",
+      "Ticker": "-",
+      "Identifier": "B11WWH904",
+      "SEDOL": "B11WWH2",
+      "Weight": "0.058742",
+      "Sector": "-",
+      "Shares Held": "298",
+      "Local Currency": "CHF"
     },
     {
       "Name": "CHOCOLADEFABRIKEN LINDT REG",
       "Ticker": "-",
       "Identifier": "596230904",
       "SEDOL": "5962309",
-      "Weight": "0.059026",
+      "Weight": "0.05856",
       "Sector": "-",
       "Shares Held": "1",
       "Local Currency": "CHF"
@@ -1025,31 +1025,31 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "NATIONAL AUSTRALIA BANK LTD",
-      "Ticker": "-",
-      "Identifier": "662460005",
-      "SEDOL": "6624608",
-      "Weight": "0.058283",
-      "Sector": "-",
-      "Shares Held": "4133",
-      "Local Currency": "AUD"
-    },
-    {
       "Name": "MITSUI + CO LTD",
       "Ticker": "-",
       "Identifier": "659730006",
       "SEDOL": "6597302",
-      "Weight": "0.05811",
+      "Weight": "0.057874",
       "Sector": "-",
       "Shares Held": "3500",
       "Local Currency": "JPY"
+    },
+    {
+      "Name": "NATIONAL AUSTRALIA BANK LTD",
+      "Ticker": "-",
+      "Identifier": "662460005",
+      "SEDOL": "6624608",
+      "Weight": "0.057769",
+      "Sector": "-",
+      "Shares Held": "4133",
+      "Local Currency": "AUD"
     },
     {
       "Name": "NIPPON STEEL CORP",
       "Ticker": "-",
       "Identifier": "664256005",
       "SEDOL": "6642569",
-      "Weight": "0.057723",
+      "Weight": "0.057488",
       "Sector": "-",
       "Shares Held": "23600",
       "Local Currency": "JPY"
@@ -1069,20 +1069,10 @@
       "Ticker": "-",
       "Identifier": "B1XH02900",
       "SEDOL": "B1XH026",
-      "Weight": "0.057361",
+      "Weight": "0.057127",
       "Sector": "-",
       "Shares Held": "761",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "SOFTBANK GROUP CORP",
-      "Ticker": "-",
-      "Identifier": "677062903",
-      "SEDOL": "6770620",
-      "Weight": "0.05693",
-      "Sector": "-",
-      "Shares Held": "4700",
-      "Local Currency": "JPY"
     },
     {
       "Name": "COMFORT SYSTEMS USA INC",
@@ -1115,34 +1105,24 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "SOFTBANK GROUP CORP",
+      "Ticker": "-",
+      "Identifier": "677062903",
+      "SEDOL": "6770620",
+      "Weight": "0.056698",
+      "Sector": "-",
+      "Shares Held": "4700",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "INVESTOR AB B SHS",
       "Ticker": "-",
       "Identifier": "BMV7PQ908",
       "SEDOL": "BMV7PQ4",
-      "Weight": "0.056648",
+      "Weight": "0.056204",
       "Sector": "-",
       "Shares Held": "2474",
       "Local Currency": "SEK"
-    },
-    {
-      "Name": "ENEL SPA",
-      "Ticker": "-",
-      "Identifier": "714456902",
-      "SEDOL": "7144569",
-      "Weight": "0.056139",
-      "Sector": "-",
-      "Shares Held": "8939",
-      "Local Currency": "EUR"
-    },
-    {
-      "Name": "KIRIN HOLDINGS CO LTD",
-      "Ticker": "-",
-      "Identifier": "649374006",
-      "SEDOL": "6493745",
-      "Weight": "0.056043",
-      "Sector": "-",
-      "Shares Held": "4900",
-      "Local Currency": "JPY"
     },
     {
       "Name": "P G + E CORP",
@@ -1153,6 +1133,26 @@
       "Sector": "-",
       "Shares Held": "6991",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "ENEL SPA",
+      "Ticker": "-",
+      "Identifier": "714456902",
+      "SEDOL": "7144569",
+      "Weight": "0.05591",
+      "Sector": "-",
+      "Shares Held": "8939",
+      "Local Currency": "EUR"
+    },
+    {
+      "Name": "KIRIN HOLDINGS CO LTD",
+      "Ticker": "-",
+      "Identifier": "649374006",
+      "SEDOL": "6493745",
+      "Weight": "0.055815",
+      "Sector": "-",
+      "Shares Held": "4900",
+      "Local Currency": "JPY"
     },
     {
       "Name": "GARMIN LTD",
@@ -1169,7 +1169,7 @@
       "Ticker": "-",
       "Identifier": "506921907",
       "SEDOL": "5069211",
-      "Weight": "0.055705",
+      "Weight": "0.055478",
       "Sector": "-",
       "Shares Held": "1644",
       "Local Currency": "EUR"
@@ -1179,7 +1179,7 @@
       "Ticker": "-",
       "Identifier": "626705909",
       "SEDOL": "6267058",
-      "Weight": "0.055434",
+      "Weight": "0.055208",
       "Sector": "-",
       "Shares Held": "3700",
       "Local Currency": "JPY"
@@ -1193,16 +1193,6 @@
       "Sector": "-",
       "Shares Held": "532",
       "Local Currency": "USD"
-    },
-    {
-      "Name": "NESTE OYJ",
-      "Ticker": "-",
-      "Identifier": "B06YV4907",
-      "SEDOL": "B06YV46",
-      "Weight": "0.055004",
-      "Sector": "-",
-      "Shares Held": "4082",
-      "Local Currency": "EUR"
     },
     {
       "Name": "THERMO FISHER SCIENTIFIC INC",
@@ -1225,14 +1215,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "TOKIO MARINE HOLDINGS INC",
+      "Name": "NESTE OYJ",
       "Ticker": "-",
-      "Identifier": "651312902",
-      "SEDOL": "6513126",
-      "Weight": "0.054754",
+      "Identifier": "B06YV4907",
+      "SEDOL": "B06YV46",
+      "Weight": "0.05478",
       "Sector": "-",
-      "Shares Held": "25700",
-      "Local Currency": "JPY"
+      "Shares Held": "4082",
+      "Local Currency": "EUR"
     },
     {
       "Name": "AMETEK INC",
@@ -1243,6 +1233,16 @@
       "Sector": "-",
       "Shares Held": "406",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "TOKIO MARINE HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "651312902",
+      "SEDOL": "6513126",
+      "Weight": "0.054531",
+      "Sector": "-",
+      "Shares Held": "25700",
+      "Local Currency": "JPY"
     },
     {
       "Name": "WORKDAY INC CLASS A",
@@ -1259,7 +1259,7 @@
       "Ticker": "-",
       "Identifier": "BYT816903",
       "SEDOL": "BYT8165",
-      "Weight": "0.053982",
+      "Weight": "0.053762",
       "Sector": "-",
       "Shares Held": "5300",
       "Local Currency": "JPY"
@@ -1269,7 +1269,7 @@
       "Ticker": "-",
       "Identifier": "B09M9D905",
       "SEDOL": "B09M9D2",
-      "Weight": "0.053922",
+      "Weight": "0.053703",
       "Sector": "-",
       "Shares Held": "1383",
       "Local Currency": "EUR"
@@ -1285,16 +1285,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "RHEINMETALL AG",
-      "Ticker": "-",
-      "Identifier": "533458907",
-      "SEDOL": "5334588",
-      "Weight": "0.053559",
-      "Sector": "-",
-      "Shares Held": "104",
-      "Local Currency": "EUR"
-    },
-    {
       "Name": "ZOETIS INC",
       "Ticker": "ZTS",
       "Identifier": "98978V103",
@@ -1305,14 +1295,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "YOKOGAWA ELECTRIC CORP",
+      "Name": "RHEINMETALL AG",
       "Ticker": "-",
-      "Identifier": "698642006",
-      "SEDOL": "6986427",
-      "Weight": "0.053296",
+      "Identifier": "533458907",
+      "SEDOL": "5334588",
+      "Weight": "0.053341",
       "Sector": "-",
-      "Shares Held": "3300",
-      "Local Currency": "JPY"
+      "Shares Held": "104",
+      "Local Currency": "EUR"
     },
     {
       "Name": "OCCIDENTAL PETROLEUM CORP",
@@ -1323,6 +1313,16 @@
       "Sector": "-",
       "Shares Held": "1800",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "YOKOGAWA ELECTRIC CORP",
+      "Ticker": "-",
+      "Identifier": "698642006",
+      "SEDOL": "6986427",
+      "Weight": "0.053079",
+      "Sector": "-",
+      "Shares Held": "3300",
+      "Local Currency": "JPY"
     },
     {
       "Name": "PAYCHEX INC",
@@ -1339,40 +1339,10 @@
       "Ticker": "-",
       "Identifier": "597838903",
       "SEDOL": "5978384",
-      "Weight": "0.052734",
+      "Weight": "0.052321",
       "Sector": "-",
       "Shares Held": "18578",
       "Local Currency": "SEK"
-    },
-    {
-      "Name": "ENBRIDGE INC",
-      "Ticker": "-",
-      "Identifier": "29250N956",
-      "SEDOL": "2466149",
-      "Weight": "0.052569",
-      "Sector": "-",
-      "Shares Held": "1909",
-      "Local Currency": "CAD"
-    },
-    {
-      "Name": "GIVAUDAN REG",
-      "Ticker": "-",
-      "Identifier": "598061901",
-      "SEDOL": "5980613",
-      "Weight": "0.052545",
-      "Sector": "-",
-      "Shares Held": "18",
-      "Local Currency": "CHF"
-    },
-    {
-      "Name": "NATIONAL GRID PLC",
-      "Ticker": "-",
-      "Identifier": "BDR05C901",
-      "SEDOL": "BDR05C0",
-      "Weight": "0.052356",
-      "Sector": "-",
-      "Shares Held": "5471",
-      "Local Currency": "GBP"
     },
     {
       "Name": "SCHWAB (CHARLES) CORP",
@@ -1385,24 +1355,44 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "ENBRIDGE INC",
+      "Ticker": "-",
+      "Identifier": "29250N956",
+      "SEDOL": "2466149",
+      "Weight": "0.052292",
+      "Sector": "-",
+      "Shares Held": "1909",
+      "Local Currency": "CAD"
+    },
+    {
+      "Name": "GIVAUDAN REG",
+      "Ticker": "-",
+      "Identifier": "598061901",
+      "SEDOL": "5980613",
+      "Weight": "0.05213",
+      "Sector": "-",
+      "Shares Held": "18",
+      "Local Currency": "CHF"
+    },
+    {
+      "Name": "NATIONAL GRID PLC",
+      "Ticker": "-",
+      "Identifier": "BDR05C901",
+      "SEDOL": "BDR05C0",
+      "Weight": "0.052088",
+      "Sector": "-",
+      "Shares Held": "5471",
+      "Local Currency": "GBP"
+    },
+    {
       "Name": "TELEFONICA SA",
       "Ticker": "-",
       "Identifier": "573252905",
       "SEDOL": "5732524",
-      "Weight": "0.052116",
+      "Weight": "0.051904",
       "Sector": "-",
       "Shares Held": "23645",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "ITOCHU CORP",
-      "Ticker": "-",
-      "Identifier": "646780007",
-      "SEDOL": "6467803",
-      "Weight": "0.051621",
-      "Sector": "-",
-      "Shares Held": "6300",
-      "Local Currency": "JPY"
     },
     {
       "Name": "MEDTRONIC PLC",
@@ -1413,6 +1403,16 @@
       "Sector": "-",
       "Shares Held": "957",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "ITOCHU CORP",
+      "Ticker": "-",
+      "Identifier": "646780007",
+      "SEDOL": "6467803",
+      "Weight": "0.051411",
+      "Sector": "-",
+      "Shares Held": "6300",
+      "Local Currency": "JPY"
     },
     {
       "Name": "DOLLAR GENERAL CORP",
@@ -1445,16 +1445,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "LOGITECH INTERNATIONAL REG",
-      "Ticker": "-",
-      "Identifier": "B18ZRK909",
-      "SEDOL": "B18ZRK2",
-      "Weight": "0.050962",
-      "Sector": "-",
-      "Shares Held": "914",
-      "Local Currency": "CHF"
-    },
-    {
       "Name": "TRUIST FINANCIAL CORP",
       "Ticker": "TFC",
       "Identifier": "89832Q109",
@@ -1469,29 +1459,9 @@
       "Ticker": "-",
       "Identifier": "447621905",
       "SEDOL": "4476210",
-      "Weight": "0.050874",
+      "Weight": "0.050666",
       "Sector": "-",
       "Shares Held": "1189",
-      "Local Currency": "EUR"
-    },
-    {
-      "Name": "SUNCOR ENERGY INC",
-      "Ticker": "-",
-      "Identifier": "867224958",
-      "SEDOL": "B3NB1P2",
-      "Weight": "0.050767",
-      "Sector": "-",
-      "Shares Held": "1342",
-      "Local Currency": "CAD"
-    },
-    {
-      "Name": "BASF SE",
-      "Ticker": "-",
-      "Identifier": "ACI0054Q2",
-      "SEDOL": "5086577",
-      "Weight": "0.05069",
-      "Sector": "-",
-      "Shares Held": "1620",
       "Local Currency": "EUR"
     },
     {
@@ -1505,11 +1475,41 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "LOGITECH INTERNATIONAL REG",
+      "Ticker": "-",
+      "Identifier": "B18ZRK909",
+      "SEDOL": "B18ZRK2",
+      "Weight": "0.050559",
+      "Sector": "-",
+      "Shares Held": "914",
+      "Local Currency": "CHF"
+    },
+    {
+      "Name": "SUNCOR ENERGY INC",
+      "Ticker": "-",
+      "Identifier": "867224958",
+      "SEDOL": "B3NB1P2",
+      "Weight": "0.0505",
+      "Sector": "-",
+      "Shares Held": "1342",
+      "Local Currency": "CAD"
+    },
+    {
+      "Name": "BASF SE",
+      "Ticker": "-",
+      "Identifier": "ACI0054Q2",
+      "SEDOL": "5086577",
+      "Weight": "0.050483",
+      "Sector": "-",
+      "Shares Held": "1620",
+      "Local Currency": "EUR"
+    },
+    {
       "Name": "CANADIAN NATURAL RESOURCES",
       "Ticker": "-",
       "Identifier": "136385952",
       "SEDOL": "2171573",
-      "Weight": "0.05035",
+      "Weight": "0.050085",
       "Sector": "-",
       "Shares Held": "1931",
       "Local Currency": "CAD"
@@ -1519,7 +1519,7 @@
       "Ticker": "-",
       "Identifier": "629005901",
       "SEDOL": "6290054",
-      "Weight": "0.050042",
+      "Weight": "0.05002",
       "Sector": "-",
       "Shares Held": "21538",
       "Local Currency": "HKD"
@@ -1529,7 +1529,7 @@
       "Ticker": "-",
       "Identifier": "647453901",
       "SEDOL": "6474535",
-      "Weight": "0.048871",
+      "Weight": "0.048672",
       "Sector": "-",
       "Shares Held": "2200",
       "Local Currency": "JPY"
@@ -1549,7 +1549,7 @@
       "Ticker": "-",
       "Identifier": "070995006",
       "SEDOL": "0709954",
-      "Weight": "0.048593",
+      "Weight": "0.048344",
       "Sector": "-",
       "Shares Held": "6939",
       "Local Currency": "GBP"
@@ -1559,7 +1559,7 @@
       "Ticker": "-",
       "Identifier": "461785909",
       "SEDOL": "4617859",
-      "Weight": "0.048408",
+      "Weight": "0.048211",
       "Sector": "-",
       "Shares Held": "1313",
       "Local Currency": "EUR"
@@ -1569,19 +1569,9 @@
       "Ticker": "-",
       "Identifier": "B19NLV907",
       "SEDOL": "B19NLV4",
-      "Weight": "0.048294",
+      "Weight": "0.048047",
       "Sector": "-",
       "Shares Held": "2000",
-      "Local Currency": "GBP"
-    },
-    {
-      "Name": "ADMIRAL GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "B02J63904",
-      "SEDOL": "B02J639",
-      "Weight": "0.047726",
-      "Sector": "-",
-      "Shares Held": "1571",
       "Local Currency": "GBP"
     },
     {
@@ -1595,14 +1585,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "QBE INSURANCE GROUP LTD",
+      "Name": "ADMIRAL GROUP PLC",
       "Ticker": "-",
-      "Identifier": "671574002",
-      "SEDOL": "6715740",
-      "Weight": "0.04756",
+      "Identifier": "B02J63904",
+      "SEDOL": "B02J639",
+      "Weight": "0.047482",
       "Sector": "-",
-      "Shares Held": "4376",
-      "Local Currency": "AUD"
+      "Shares Held": "1571",
+      "Local Currency": "GBP"
     },
     {
       "Name": "ALTRIA GROUP INC",
@@ -1615,11 +1605,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "QBE INSURANCE GROUP LTD",
+      "Ticker": "-",
+      "Identifier": "671574002",
+      "SEDOL": "6715740",
+      "Weight": "0.04714",
+      "Sector": "-",
+      "Shares Held": "4376",
+      "Local Currency": "AUD"
+    },
+    {
       "Name": "REPSOL SA",
       "Ticker": "-",
       "Identifier": "566935904",
       "SEDOL": "5669354",
-      "Weight": "0.046133",
+      "Weight": "0.045945",
       "Sector": "-",
       "Shares Held": "2755",
       "Local Currency": "EUR"
@@ -1635,16 +1635,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "TESCO PLC",
-      "Ticker": "-",
-      "Identifier": "BLGZ98903",
-      "SEDOL": "BLGZ986",
-      "Weight": "0.044785",
-      "Sector": "-",
-      "Shares Held": "10810",
-      "Local Currency": "GBP"
-    },
-    {
       "Name": "BROWN + BROWN INC",
       "Ticker": "BRO",
       "Identifier": "115236101",
@@ -1655,11 +1645,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "TESCO PLC",
+      "Ticker": "-",
+      "Identifier": "BLGZ98903",
+      "SEDOL": "BLGZ986",
+      "Weight": "0.044556",
+      "Sector": "-",
+      "Shares Held": "10810",
+      "Local Currency": "GBP"
+    },
+    {
       "Name": "AIA GROUP LTD",
       "Ticker": "-",
       "Identifier": "B4TX8S909",
       "SEDOL": "B4TX8S1",
-      "Weight": "0.044424",
+      "Weight": "0.044404",
       "Sector": "-",
       "Shares Held": "8200",
       "Local Currency": "HKD"
@@ -1669,7 +1669,7 @@
       "Ticker": "-",
       "Identifier": "B4TXDZ907",
       "SEDOL": "B4TXDZ3",
-      "Weight": "0.044126",
+      "Weight": "0.044107",
       "Sector": "-",
       "Shares Held": "48540",
       "Local Currency": "HKD"
@@ -1679,20 +1679,10 @@
       "Ticker": "-",
       "Identifier": "689544005",
       "SEDOL": "6895448",
-      "Weight": "0.043864",
+      "Weight": "0.043686",
       "Sector": "-",
       "Shares Held": "1700",
       "Local Currency": "JPY"
-    },
-    {
-      "Name": "SANDVIK AB",
-      "Ticker": "-",
-      "Identifier": "B1VQ25903",
-      "SEDOL": "B1VQ252",
-      "Weight": "0.043708",
-      "Sector": "-",
-      "Shares Held": "2285",
-      "Local Currency": "SEK"
     },
     {
       "Name": "DEXCOM INC",
@@ -1715,14 +1705,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "STANDARD CHARTERED PLC",
+      "Name": "SANDVIK AB",
       "Ticker": "-",
-      "Identifier": "040828907",
-      "SEDOL": "0408284",
-      "Weight": "0.043043",
+      "Identifier": "B1VQ25903",
+      "SEDOL": "B1VQ252",
+      "Weight": "0.043365",
       "Sector": "-",
-      "Shares Held": "2995",
-      "Local Currency": "GBP"
+      "Shares Held": "2285",
+      "Local Currency": "SEK"
     },
     {
       "Name": "VEEVA SYSTEMS INC CLASS A",
@@ -1743,6 +1733,16 @@
       "Sector": "-",
       "Shares Held": "587",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "STANDARD CHARTERED PLC",
+      "Ticker": "-",
+      "Identifier": "040828907",
+      "SEDOL": "0408284",
+      "Weight": "0.042823",
+      "Sector": "-",
+      "Shares Held": "2995",
+      "Local Currency": "GBP"
     },
     {
       "Name": "BEST BUY CO INC",
@@ -1785,16 +1785,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "GETLINK SE",
-      "Ticker": "-",
-      "Identifier": "B292JQ905",
-      "SEDOL": "B292JQ9",
-      "Weight": "0.042235",
-      "Sector": "-",
-      "Shares Held": "3235",
-      "Local Currency": "EUR"
-    },
-    {
       "Name": "FIRST SOLAR INC",
       "Ticker": "FSLR",
       "Identifier": "336433107",
@@ -1805,13 +1795,13 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "RWE AG",
+      "Name": "GETLINK SE",
       "Ticker": "-",
-      "Identifier": "476896907",
-      "SEDOL": "4768962",
-      "Weight": "0.042025",
+      "Identifier": "B292JQ905",
+      "SEDOL": "B292JQ9",
+      "Weight": "0.042063",
       "Sector": "-",
-      "Shares Held": "1134",
+      "Shares Held": "3235",
       "Local Currency": "EUR"
     },
     {
@@ -1825,14 +1815,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "WOODSIDE ENERGY GROUP LTD",
+      "Name": "RWE AG",
       "Ticker": "-",
-      "Identifier": "ACI25YKM1",
-      "SEDOL": "BMGT167",
-      "Weight": "0.041884",
+      "Identifier": "476896907",
+      "SEDOL": "4768962",
+      "Weight": "0.041854",
       "Sector": "-",
-      "Shares Held": "3283",
-      "Local Currency": "AUD"
+      "Shares Held": "1134",
+      "Local Currency": "EUR"
     },
     {
       "Name": "NXP SEMICONDUCTORS NV",
@@ -1845,24 +1835,24 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "WOODSIDE ENERGY GROUP LTD",
+      "Ticker": "-",
+      "Identifier": "ACI25YKM1",
+      "SEDOL": "BMGT167",
+      "Weight": "0.041514",
+      "Sector": "-",
+      "Shares Held": "3283",
+      "Local Currency": "AUD"
+    },
+    {
       "Name": "NEXT PLC",
       "Ticker": "-",
       "Identifier": "320898901",
       "SEDOL": "3208986",
-      "Weight": "0.041683",
+      "Weight": "0.04147",
       "Sector": "-",
       "Shares Held": "351",
       "Local Currency": "GBP"
-    },
-    {
-      "Name": "PANASONIC HOLDINGS CORP",
-      "Ticker": "-",
-      "Identifier": "657270005",
-      "SEDOL": "6572707",
-      "Weight": "0.041466",
-      "Sector": "-",
-      "Shares Held": "3900",
-      "Local Currency": "JPY"
     },
     {
       "Name": "PROLOGIS INC",
@@ -1875,16 +1865,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "COMPAGNIE DE SAINT GOBAIN",
-      "Ticker": "-",
-      "Identifier": "738048909",
-      "SEDOL": "7380482",
-      "Weight": "0.041381",
-      "Sector": "-",
-      "Shares Held": "874",
-      "Local Currency": "EUR"
-    },
-    {
       "Name": "OLD DOMINION FREIGHT LINE",
       "Ticker": "ODFL",
       "Identifier": "679580100",
@@ -1893,6 +1873,26 @@
       "Sector": "-",
       "Shares Held": "415",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "PANASONIC HOLDINGS CORP",
+      "Ticker": "-",
+      "Identifier": "657270005",
+      "SEDOL": "6572707",
+      "Weight": "0.041297",
+      "Sector": "-",
+      "Shares Held": "3900",
+      "Local Currency": "JPY"
+    },
+    {
+      "Name": "COMPAGNIE DE SAINT GOBAIN",
+      "Ticker": "-",
+      "Identifier": "738048909",
+      "SEDOL": "7380482",
+      "Weight": "0.041212",
+      "Sector": "-",
+      "Shares Held": "874",
+      "Local Currency": "EUR"
     },
     {
       "Name": "AMERICAN INTERNATIONAL GROUP",
@@ -1915,16 +1915,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "ASTELLAS PHARMA INC",
-      "Ticker": "-",
-      "Identifier": "698538006",
-      "SEDOL": "6985383",
-      "Weight": "0.040734",
-      "Sector": "-",
-      "Shares Held": "4000",
-      "Local Currency": "JPY"
-    },
-    {
       "Name": "HONEYWELL INTERNATIONAL INC",
       "Ticker": "HON",
       "Identifier": "438516205",
@@ -1935,11 +1925,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "ASTELLAS PHARMA INC",
+      "Ticker": "-",
+      "Identifier": "698538006",
+      "SEDOL": "6985383",
+      "Weight": "0.040568",
+      "Sector": "-",
+      "Shares Held": "4000",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "DAIICHI SANKYO CO LTD",
       "Ticker": "-",
       "Identifier": "B0J7D9901",
       "SEDOL": "B0J7D91",
-      "Weight": "0.040507",
+      "Weight": "0.040342",
       "Sector": "-",
       "Shares Held": "3800",
       "Local Currency": "JPY"
@@ -1959,20 +1959,10 @@
       "Ticker": "-",
       "Identifier": "465145001",
       "SEDOL": "4651459",
-      "Weight": "0.04015",
+      "Weight": "0.039987",
       "Sector": "-",
       "Shares Held": "958",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "MS+AD INSURANCE GROUP HOLDIN",
-      "Ticker": "-",
-      "Identifier": "B2Q4CS905",
-      "SEDOL": "B2Q4CS1",
-      "Weight": "0.040018",
-      "Sector": "-",
-      "Shares Held": "2100",
-      "Local Currency": "JPY"
     },
     {
       "Name": "PPL CORP",
@@ -1985,34 +1975,24 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "MS+AD INSURANCE GROUP HOLDIN",
+      "Ticker": "-",
+      "Identifier": "B2Q4CS905",
+      "SEDOL": "B2Q4CS1",
+      "Weight": "0.039855",
+      "Sector": "-",
+      "Shares Held": "2100",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "PUBLICIS GROUPE",
       "Ticker": "-",
       "Identifier": "438042905",
       "SEDOL": "4380429",
-      "Weight": "0.039899",
+      "Weight": "0.039736",
       "Sector": "-",
       "Shares Held": "595",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "MANULIFE FINANCIAL CORP",
-      "Ticker": "-",
-      "Identifier": "56501R957",
-      "SEDOL": "2492519",
-      "Weight": "0.039865",
-      "Sector": "-",
-      "Shares Held": "1713",
-      "Local Currency": "CAD"
-    },
-    {
-      "Name": "LASERTEC CORP",
-      "Ticker": "-",
-      "Identifier": "650626906",
-      "SEDOL": "6506267",
-      "Weight": "0.039821",
-      "Sector": "-",
-      "Shares Held": "300",
-      "Local Currency": "JPY"
     },
     {
       "Name": "ATMOS ENERGY CORP",
@@ -2045,14 +2025,24 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "CHUGAI PHARMACEUTICAL CO LTD",
+      "Name": "LASERTEC CORP",
       "Ticker": "-",
-      "Identifier": "619640006",
-      "SEDOL": "6196408",
-      "Weight": "0.039503",
+      "Identifier": "650626906",
+      "SEDOL": "6506267",
+      "Weight": "0.039659",
       "Sector": "-",
-      "Shares Held": "1500",
+      "Shares Held": "300",
       "Local Currency": "JPY"
+    },
+    {
+      "Name": "MANULIFE FINANCIAL CORP",
+      "Ticker": "-",
+      "Identifier": "56501R957",
+      "SEDOL": "2492519",
+      "Weight": "0.039655",
+      "Sector": "-",
+      "Shares Held": "1713",
+      "Local Currency": "CAD"
     },
     {
       "Name": "SLB LTD",
@@ -2065,11 +2055,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "CHUGAI PHARMACEUTICAL CO LTD",
+      "Ticker": "-",
+      "Identifier": "619640006",
+      "SEDOL": "6196408",
+      "Weight": "0.039342",
+      "Sector": "-",
+      "Shares Held": "1500",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "CK HUTCHISON HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BW9P81905",
       "SEDOL": "BW9P816",
-      "Weight": "0.03925",
+      "Weight": "0.039233",
       "Sector": "-",
       "Shares Held": "8000",
       "Local Currency": "HKD"
@@ -2099,7 +2099,7 @@
       "Ticker": "-",
       "Identifier": "710891904",
       "SEDOL": "7108918",
-      "Weight": "0.038704",
+      "Weight": "0.038398",
       "Sector": "-",
       "Shares Held": "140",
       "Local Currency": "CHF"
@@ -2139,7 +2139,7 @@
       "Ticker": "-",
       "Identifier": "516529906",
       "SEDOL": "5165294",
-      "Weight": "0.037968",
+      "Weight": "0.037813",
       "Sector": "-",
       "Shares Held": "97",
       "Local Currency": "EUR"
@@ -2149,7 +2149,7 @@
       "Ticker": "-",
       "Identifier": "BXDZ97902",
       "SEDOL": "BXDZ972",
-      "Weight": "0.037923",
+      "Weight": "0.037767",
       "Sector": "-",
       "Shares Held": "2629",
       "Local Currency": "DKK"
@@ -2159,7 +2159,7 @@
       "Ticker": "-",
       "Identifier": "BYT16L900",
       "SEDOL": "BYT16L4",
-      "Weight": "0.037885",
+      "Weight": "0.037729",
       "Sector": "-",
       "Shares Held": "2932",
       "Local Currency": "DKK"
@@ -2169,7 +2169,7 @@
       "Ticker": "-",
       "Identifier": "ACI0PX3F9",
       "SEDOL": "BYYHL23",
-      "Weight": "0.03766",
+      "Weight": "0.037507",
       "Sector": "-",
       "Shares Held": "826",
       "Local Currency": "EUR"
@@ -2179,20 +2179,10 @@
       "Ticker": "-",
       "Identifier": "B1QH83908",
       "SEDOL": "B1QH830",
-      "Weight": "0.037572",
+      "Weight": "0.037277",
       "Sector": "-",
       "Shares Held": "1955",
       "Local Currency": "SEK"
-    },
-    {
-      "Name": "GENMAB A/S",
-      "Ticker": "-",
-      "Identifier": "459573903",
-      "SEDOL": "4595739",
-      "Weight": "0.037371",
-      "Sector": "-",
-      "Shares Held": "113",
-      "Local Currency": "DKK"
     },
     {
       "Name": "EMCOR GROUP INC",
@@ -2203,6 +2193,16 @@
       "Sector": "-",
       "Shares Held": "99",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "GENMAB A/S",
+      "Ticker": "-",
+      "Identifier": "459573903",
+      "SEDOL": "4595739",
+      "Weight": "0.037217",
+      "Sector": "-",
+      "Shares Held": "113",
+      "Local Currency": "DKK"
     },
     {
       "Name": "CROWDSTRIKE HOLDINGS INC   A",
@@ -2219,30 +2219,10 @@
       "Ticker": "-",
       "Identifier": "691670004",
       "SEDOL": "6916703",
-      "Weight": "0.036929",
+      "Weight": "0.036791",
       "Sector": "-",
       "Shares Held": "977",
       "Local Currency": "ILS"
-    },
-    {
-      "Name": "KINROSS GOLD CORP",
-      "Ticker": "-",
-      "Identifier": "496902958",
-      "SEDOL": "B03Z841",
-      "Weight": "0.036843",
-      "Sector": "-",
-      "Shares Held": "3264",
-      "Local Currency": "CAD"
-    },
-    {
-      "Name": "PAN PACIFIC INTERNATIONAL HO",
-      "Ticker": "-",
-      "Identifier": "626986905",
-      "SEDOL": "6269861",
-      "Weight": "0.036692",
-      "Sector": "-",
-      "Shares Held": "13300",
-      "Local Currency": "JPY"
     },
     {
       "Name": "DEVON ENERGY CORP",
@@ -2255,21 +2235,31 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "GEBERIT AG REG",
+      "Name": "KINROSS GOLD CORP",
       "Ticker": "-",
-      "Identifier": "B1WGG9901",
-      "SEDOL": "B1WGG93",
-      "Weight": "0.03666",
+      "Identifier": "496902958",
+      "SEDOL": "B03Z841",
+      "Weight": "0.03665",
       "Sector": "-",
-      "Shares Held": "92",
-      "Local Currency": "CHF"
+      "Shares Held": "3264",
+      "Local Currency": "CAD"
+    },
+    {
+      "Name": "PAN PACIFIC INTERNATIONAL HO",
+      "Ticker": "-",
+      "Identifier": "626986905",
+      "SEDOL": "6269861",
+      "Weight": "0.036542",
+      "Sector": "-",
+      "Shares Held": "13300",
+      "Local Currency": "JPY"
     },
     {
       "Name": "THALES SA",
       "Ticker": "-",
       "Identifier": "416279008",
       "SEDOL": "4162791",
-      "Weight": "0.036645",
+      "Weight": "0.036496",
       "Sector": "-",
       "Shares Held": "211",
       "Local Currency": "EUR"
@@ -2285,14 +2275,14 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "UNITED OVERSEAS BANK LTD",
+      "Name": "GEBERIT AG REG",
       "Ticker": "-",
-      "Identifier": "691678007",
-      "SEDOL": "6916781",
-      "Weight": "0.035905",
+      "Identifier": "B1WGG9901",
+      "SEDOL": "B1WGG93",
+      "Weight": "0.03637",
       "Sector": "-",
-      "Shares Held": "2340",
-      "Local Currency": "SGD"
+      "Shares Held": "92",
+      "Local Currency": "CHF"
     },
     {
       "Name": "SYSCO CORP",
@@ -2303,6 +2293,16 @@
       "Sector": "-",
       "Shares Held": "779",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "UNITED OVERSEAS BANK LTD",
+      "Ticker": "-",
+      "Identifier": "691678007",
+      "SEDOL": "6916781",
+      "Weight": "0.035836",
+      "Sector": "-",
+      "Shares Held": "2340",
+      "Local Currency": "SGD"
     },
     {
       "Name": "T ROWE PRICE GROUP INC",
@@ -2319,20 +2319,10 @@
       "Ticker": "-",
       "Identifier": "B627LW906",
       "SEDOL": "B627LW9",
-      "Weight": "0.035664",
+      "Weight": "0.035518",
       "Sector": "-",
       "Shares Held": "8400",
       "Local Currency": "JPY"
-    },
-    {
-      "Name": "CIE FINANCIERE RICHEMO A REG",
-      "Ticker": "-",
-      "Identifier": "ACI06R7K8",
-      "SEDOL": "BCRWZ18",
-      "Weight": "0.035081",
-      "Sector": "-",
-      "Shares Held": "301",
-      "Local Currency": "CHF"
     },
     {
       "Name": "CDW CORP/DE",
@@ -2343,6 +2333,16 @@
       "Sector": "-",
       "Shares Held": "353",
       "Local Currency": "USD"
+    },
+    {
+      "Name": "CIE FINANCIERE RICHEMO A REG",
+      "Ticker": "-",
+      "Identifier": "ACI06R7K8",
+      "SEDOL": "BCRWZ18",
+      "Weight": "0.034804",
+      "Sector": "-",
+      "Shares Held": "301",
+      "Local Currency": "CHF"
     },
     {
       "Name": "DR HORTON INC",
@@ -2369,7 +2369,7 @@
       "Ticker": "-",
       "Identifier": "026349902",
       "SEDOL": "0263494",
-      "Weight": "0.034153",
+      "Weight": "0.033979",
       "Sector": "-",
       "Shares Held": "2107",
       "Local Currency": "GBP"
@@ -2395,16 +2395,6 @@
       "Local Currency": "USD"
     },
     {
-      "Name": "SUMITOMO CORP",
-      "Ticker": "-",
-      "Identifier": "685894008",
-      "SEDOL": "6858946",
-      "Weight": "0.033348",
-      "Sector": "-",
-      "Shares Held": "5800",
-      "Local Currency": "JPY"
-    },
-    {
       "Name": "BROADRIDGE FINANCIAL SOLUTIO",
       "Ticker": "BR",
       "Identifier": "11133T103",
@@ -2415,11 +2405,21 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "SUMITOMO CORP",
+      "Ticker": "-",
+      "Identifier": "685894008",
+      "SEDOL": "6858946",
+      "Weight": "0.033212",
+      "Sector": "-",
+      "Shares Held": "5800",
+      "Local Currency": "JPY"
+    },
+    {
       "Name": "DAIICHI LIFE GROUP INC",
       "Ticker": "-",
       "Identifier": "B601QS905",
       "SEDOL": "B601QS4",
-      "Weight": "0.032898",
+      "Weight": "0.032764",
       "Sector": "-",
       "Shares Held": "5200",
       "Local Currency": "JPY"
@@ -2429,40 +2429,30 @@
       "Ticker": "-",
       "Identifier": "BYTBXV906",
       "SEDOL": "BYTBXV3",
-      "Weight": "0.03239",
+      "Weight": "0.032258",
       "Sector": "-",
       "Shares Held": "1865",
       "Local Currency": "EUR"
-    },
-    {
-      "Name": "IMPERIAL OIL LTD",
-      "Ticker": "-",
-      "Identifier": "453038960",
-      "SEDOL": "2454241",
-      "Weight": "0.032318",
-      "Sector": "-",
-      "Shares Held": "481",
-      "Local Currency": "CAD"
     },
     {
       "Name": "TECHTRONIC INDUSTRIES CO LTD",
       "Ticker": "-",
       "Identifier": "B0190C903",
       "SEDOL": "B0190C7",
-      "Weight": "0.032266",
+      "Weight": "0.032252",
       "Sector": "-",
       "Shares Held": "3200",
       "Local Currency": "HKD"
     },
     {
-      "Name": "ATLAS COPCO AB B SHS",
+      "Name": "IMPERIAL OIL LTD",
       "Ticker": "-",
-      "Identifier": "BLDBN5909",
-      "SEDOL": "BLDBN52",
-      "Weight": "0.032161",
+      "Identifier": "453038960",
+      "SEDOL": "2454241",
+      "Weight": "0.032148",
       "Sector": "-",
-      "Shares Held": "3448",
-      "Local Currency": "SEK"
+      "Shares Held": "481",
+      "Local Currency": "CAD"
     },
     {
       "Name": "PACCAR INC",
@@ -2485,11 +2475,31 @@
       "Local Currency": "USD"
     },
     {
+      "Name": "ONEOK INC",
+      "Ticker": "OKE",
+      "Identifier": "30609A109",
+      "SEDOL": "BWJJFW8",
+      "Weight": "0.031997",
+      "Sector": "-",
+      "Shares Held": "623",
+      "Local Currency": "USD"
+    },
+    {
+      "Name": "ATLAS COPCO AB B SHS",
+      "Ticker": "-",
+      "Identifier": "BLDBN5909",
+      "SEDOL": "BLDBN52",
+      "Weight": "0.031909",
+      "Sector": "-",
+      "Shares Held": "3448",
+      "Local Currency": "SEK"
+    },
+    {
       "Name": "CARREFOUR SA",
       "Ticker": "-",
       "Identifier": "564156909",
       "SEDOL": "5641567",
-      "Weight": "0.032034",
+      "Weight": "0.031903",
       "Sector": "-",
       "Shares Held": "3723",
       "Local Currency": "EUR"
@@ -2499,20 +2509,10 @@
       "Ticker": "-",
       "Identifier": "595937905",
       "SEDOL": "5959378",
-      "Weight": "0.032024",
+      "Weight": "0.031773",
       "Sector": "-",
       "Shares Held": "5385",
       "Local Currency": "SEK"
-    },
-    {
-      "Name": "ONEOK INC",
-      "Ticker": "OKE",
-      "Identifier": "30609A109",
-      "SEDOL": "BWJJFW8",
-      "Weight": "0.031997",
-      "Sector": "-",
-      "Shares Held": "623",
-      "Local Currency": "USD"
     }
   ]
 }

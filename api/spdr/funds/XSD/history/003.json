@@ -2,7 +2,7 @@
   "ticker": "XSD",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 5250,
+  "totalRows": 5251,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "28-Dec-2018",
+      "NAV": "64.331221",
+      "Shares Outstanding": "3650000",
+      "Total Net Assets": "234808955.06"
+    },
     {
       "Date": "27-Dec-2018",
       "NAV": "64.113454",
@@ -6003,12 +6009,6 @@
       "NAV": "79.843159",
       "Shares Outstanding": "2000000",
       "Total Net Assets": "159686317.29"
-    },
-    {
-      "Date": "08-Jan-2015",
-      "NAV": "79.613667",
-      "Shares Outstanding": "2200000",
-      "Total Net Assets": "175150067.58"
     }
   ]
 }
