@@ -2,7 +2,7 @@
   "ticker": "SPAB",
   "page": 35,
   "pageSize": 250,
-  "totalRows": 8886,
+  "totalRows": 8885,
   "headers": [
     "Name",
     "Identifier",
@@ -16,24 +16,24 @@
   ],
   "rows": [
     {
-      "Name": "FNMA POOL AS2959 FN 07/44 FIXED 4",
-      "Identifier": "US3138WCJD60",
+      "Name": "FNMA POOL AS5355 FN 07/30 FIXED 2.5",
+      "Identifier": "US3138WE5R68",
       "SEDOL": "-",
       "Weight": "0.000382",
-      "Coupon": "4",
-      "Par Value": "44266",
-      "Market Value": "41186.08",
+      "Coupon": "2.5",
+      "Par Value": "42703.67",
+      "Market Value": "41216.89",
       "Local Currency": "USD",
-      "Maturity": "07/01/2044"
+      "Maturity": "07/01/2030"
     },
     {
       "Name": "GNMA POOL 783276 GN 03/41 FIXED 4.5",
       "Identifier": "US36241LT971",
       "SEDOL": "-",
-      "Weight": "0.000381",
+      "Weight": "0.00038",
       "Coupon": "4.5",
       "Par Value": "42351.16",
-      "Market Value": "41021.48",
+      "Market Value": "41024.99",
       "Local Currency": "USD",
       "Maturity": "03/15/2041"
     },
@@ -44,7 +44,7 @@
       "Weight": "0.00038",
       "Coupon": "4.5",
       "Par Value": "43123.9",
-      "Market Value": "40948.86",
+      "Market Value": "40974.95",
       "Local Currency": "USD",
       "Maturity": "01/01/2049"
     },
@@ -55,7 +55,7 @@
       "Weight": "0.000379",
       "Coupon": "2.782",
       "Par Value": "45000",
-      "Market Value": "40857.3",
+      "Market Value": "40885.2",
       "Local Currency": "USD",
       "Maturity": "10/01/2030"
     },
@@ -63,10 +63,10 @@
       "Name": "FNMA POOL AZ2947 FN 09/45 FIXED 4",
       "Identifier": "US3138YUHZ70",
       "SEDOL": "-",
-      "Weight": "0.000378",
+      "Weight": "0.000379",
       "Coupon": "4",
       "Par Value": "43693.25",
-      "Market Value": "40791.95",
+      "Market Value": "40826.46",
       "Local Currency": "USD",
       "Maturity": "09/01/2045"
     },
@@ -77,7 +77,7 @@
       "Weight": "0.000372",
       "Coupon": "4.5",
       "Par Value": "41662.09",
-      "Market Value": "40146.23",
+      "Market Value": "40171.25",
       "Local Currency": "USD",
       "Maturity": "12/20/2044"
     },
@@ -88,7 +88,7 @@
       "Weight": "0.00037",
       "Coupon": "3.5",
       "Par Value": "43064.82",
-      "Market Value": "39832.7",
+      "Market Value": "39877.37",
       "Local Currency": "USD",
       "Maturity": "10/20/2042"
     },
@@ -99,7 +99,7 @@
       "Weight": "0.000367",
       "Coupon": "3",
       "Par Value": "44117.28",
-      "Market Value": "39590.33",
+      "Market Value": "39601.01",
       "Local Currency": "USD",
       "Maturity": "03/15/2043"
     },
@@ -107,10 +107,10 @@
       "Name": "GNMA II POOL MA3803 G2 07/46 FIXED 3.5",
       "Identifier": "US36179SGL51",
       "SEDOL": "BKC5Y44",
-      "Weight": "0.000366",
+      "Weight": "0.000367",
       "Coupon": "3.5",
       "Par Value": "43674.15",
-      "Market Value": "39495.87",
+      "Market Value": "39540.39",
       "Local Currency": "USD",
       "Maturity": "07/20/2046"
     },
@@ -121,20 +121,9 @@
       "Weight": "0.000365",
       "Coupon": "3.5",
       "Par Value": "40027.14",
-      "Market Value": "39357.86",
+      "Market Value": "39367.87",
       "Local Currency": "USD",
       "Maturity": "11/01/2029"
-    },
-    {
-      "Name": "SCE RECOVERY FUNDING LLC SR SECURED 06/42 4.697",
-      "Identifier": "US78433LAG14",
-      "SEDOL": "BMWGF82",
-      "Weight": "0.000365",
-      "Coupon": "4.697",
-      "Par Value": "41707.31",
-      "Market Value": "39342.92",
-      "Local Currency": "USD",
-      "Maturity": "06/15/2042"
     },
     {
       "Name": "GNMA II POOL MA5467 G2 09/48 FIXED 4.5",
@@ -143,9 +132,20 @@
       "Weight": "0.000365",
       "Coupon": "4.5",
       "Par Value": "41407.67",
-      "Market Value": "39307.78",
+      "Market Value": "39336.12",
       "Local Currency": "USD",
       "Maturity": "09/20/2048"
+    },
+    {
+      "Name": "SCE RECOVERY FUNDING LLC SR SECURED 06/42 4.697",
+      "Identifier": "US78433LAG14",
+      "SEDOL": "BMWGF82",
+      "Weight": "0.000364",
+      "Coupon": "4.697",
+      "Par Value": "41707.31",
+      "Market Value": "39282.86",
+      "Local Currency": "USD",
+      "Maturity": "06/15/2042"
     },
     {
       "Name": "GNMA POOL AC3737 GN 12/42 FIXED 3",
@@ -154,7 +154,7 @@
       "Weight": "0.000363",
       "Coupon": "3",
       "Par Value": "43711.91",
-      "Market Value": "39164.75",
+      "Market Value": "39175.73",
       "Local Currency": "USD",
       "Maturity": "12/15/2042"
     },
@@ -165,9 +165,20 @@
       "Weight": "0.000361",
       "Coupon": "4.5",
       "Par Value": "39958.99",
-      "Market Value": "38920.09",
+      "Market Value": "38941.77",
       "Local Currency": "USD",
       "Maturity": "09/20/2041"
+    },
+    {
+      "Name": "FED HM LN PC POOL Q28607 FG 09/44 FIXED 3.5",
+      "Identifier": "US3132M9GQ11",
+      "SEDOL": "-",
+      "Weight": "0.000361",
+      "Coupon": "3.5",
+      "Par Value": "42430.23",
+      "Market Value": "38939.08",
+      "Local Currency": "USD",
+      "Maturity": "09/01/2044"
     },
     {
       "Name": "AMERICAN HONDA FINANCE SR UNSECURED 04/33 5.2",
@@ -176,20 +187,9 @@
       "Weight": "0.00036",
       "Coupon": "5.2",
       "Par Value": "40000",
-      "Market Value": "38820.4",
+      "Market Value": "38830.8",
       "Local Currency": "USD",
       "Maturity": "04/08/2033"
-    },
-    {
-      "Name": "FED HM LN PC POOL Q28607 FG 09/44 FIXED 3.5",
-      "Identifier": "US3132M9GQ11",
-      "SEDOL": "-",
-      "Weight": "0.00036",
-      "Coupon": "3.5",
-      "Par Value": "42430.23",
-      "Market Value": "38791.13",
-      "Local Currency": "USD",
-      "Maturity": "09/01/2044"
     },
     {
       "Name": "FNMA POOL AS6675 FN 02/46 FIXED 4",
@@ -198,20 +198,9 @@
       "Weight": "0.000359",
       "Coupon": "4",
       "Par Value": "41489.55",
-      "Market Value": "38736.13",
+      "Market Value": "38768.88",
       "Local Currency": "USD",
       "Maturity": "02/01/2046"
-    },
-    {
-      "Name": "FED HM LN PC POOL G06085 FG 09/38 FIXED 6.5",
-      "Identifier": "US3128M8CW24",
-      "SEDOL": "-",
-      "Weight": "0.000359",
-      "Coupon": "6.5",
-      "Par Value": "37171.62",
-      "Market Value": "38664.4",
-      "Local Currency": "USD",
-      "Maturity": "09/01/2038"
     },
     {
       "Name": "FNMA POOL AL9107 FN 03/46 FIXED VAR",
@@ -220,9 +209,20 @@
       "Weight": "0.000359",
       "Coupon": "4.5",
       "Par Value": "40202.38",
-      "Market Value": "38664.55",
+      "Market Value": "38689.21",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
+    },
+    {
+      "Name": "FED HM LN PC POOL G06085 FG 09/38 FIXED 6.5",
+      "Identifier": "US3128M8CW24",
+      "SEDOL": "-",
+      "Weight": "0.000358",
+      "Coupon": "6.5",
+      "Par Value": "37171.62",
+      "Market Value": "38662.96",
+      "Local Currency": "USD",
+      "Maturity": "09/01/2038"
     },
     {
       "Name": "FED HM LN PC POOL G05484 FG 06/39 FIXED 4.5",
@@ -231,7 +231,7 @@
       "Weight": "0.000357",
       "Coupon": "4.5",
       "Par Value": "39459.4",
-      "Market Value": "38459.97",
+      "Market Value": "38485.25",
       "Local Currency": "USD",
       "Maturity": "06/01/2039"
     },
@@ -239,10 +239,10 @@
       "Name": "FNMA POOL AT4145 FN 06/43 FIXED 3",
       "Identifier": "US3138WRTB63",
       "SEDOL": "-",
-      "Weight": "0.000355",
+      "Weight": "0.000356",
       "Coupon": "3",
       "Par Value": "42762.03",
-      "Market Value": "38305.88",
+      "Market Value": "38347.4",
       "Local Currency": "USD",
       "Maturity": "06/01/2043"
     },
@@ -253,7 +253,7 @@
       "Weight": "0.000352",
       "Coupon": "4",
       "Par Value": "41445.36",
-      "Market Value": "37973.51",
+      "Market Value": "38021.52",
       "Local Currency": "USD",
       "Maturity": "05/01/2048"
     },
@@ -264,7 +264,7 @@
       "Weight": "0.000352",
       "Coupon": "3.5",
       "Par Value": "41493.63",
-      "Market Value": "37972.01",
+      "Market Value": "37998.69",
       "Local Currency": "USD",
       "Maturity": "12/01/2043"
     },
@@ -272,10 +272,10 @@
       "Name": "FED HM LN PC POOL G03854 FG 02/38 FIXED 5",
       "Identifier": "US3128M5TK63",
       "SEDOL": "B8P3SQ1",
-      "Weight": "0.000351",
+      "Weight": "0.00035",
       "Coupon": "5",
       "Par Value": "37761.7",
-      "Market Value": "37812.74",
+      "Market Value": "37798.47",
       "Local Currency": "USD",
       "Maturity": "02/01/2038"
     },
@@ -286,7 +286,7 @@
       "Weight": "0.000349",
       "Coupon": "3.5",
       "Par Value": "40661.78",
-      "Market Value": "37566.01",
+      "Market Value": "37595.9",
       "Local Currency": "USD",
       "Maturity": "11/01/2041"
     },
@@ -297,7 +297,7 @@
       "Weight": "0.000348",
       "Coupon": "3",
       "Par Value": "41916.02",
-      "Market Value": "37548.03",
+      "Market Value": "37588.73",
       "Local Currency": "USD",
       "Maturity": "08/01/2043"
     },
@@ -308,7 +308,7 @@
       "Weight": "0.00034",
       "Coupon": "4",
       "Par Value": "38530.26",
-      "Market Value": "36691.14",
+      "Market Value": "36720",
       "Local Currency": "USD",
       "Maturity": "08/01/2039"
     },
@@ -319,20 +319,9 @@
       "Weight": "0.00034",
       "Coupon": "4.5",
       "Par Value": "38760.85",
-      "Market Value": "36690.2",
+      "Market Value": "36717.53",
       "Local Currency": "USD",
       "Maturity": "09/01/2049"
-    },
-    {
-      "Name": "AT+T INC SR UNSECURED 03/49 4.55",
-      "Identifier": "US00206RDK59",
-      "SEDOL": "BD3HCX5",
-      "Weight": "0.000339",
-      "Coupon": "4.55",
-      "Par Value": "50000",
-      "Market Value": "36564.5",
-      "Local Currency": "USD",
-      "Maturity": "03/09/2049"
     },
     {
       "Name": "FNMA POOL MA1273 FN 12/42 FIXED 3.5",
@@ -341,9 +330,20 @@
       "Weight": "0.000339",
       "Coupon": "3.5",
       "Par Value": "39683.03",
-      "Market Value": "36485.96",
+      "Market Value": "36515.49",
       "Local Currency": "USD",
       "Maturity": "12/01/2042"
+    },
+    {
+      "Name": "AT+T INC SR UNSECURED 03/49 4.55",
+      "Identifier": "US00206RDK59",
+      "SEDOL": "BD3HCX5",
+      "Weight": "0.000337",
+      "Coupon": "4.55",
+      "Par Value": "50000",
+      "Market Value": "36297",
+      "Local Currency": "USD",
+      "Maturity": "03/09/2049"
     },
     {
       "Name": "FNMA POOL 890756 FN 12/35 FIXED VAR",
@@ -352,7 +352,7 @@
       "Weight": "0.000336",
       "Coupon": "3",
       "Par Value": "38654.79",
-      "Market Value": "36173.1",
+      "Market Value": "36211.29",
       "Local Currency": "USD",
       "Maturity": "12/01/2035"
     },
@@ -363,7 +363,7 @@
       "Weight": "0.000334",
       "Coupon": "4.5",
       "Par Value": "37223.98",
-      "Market Value": "35982.46",
+      "Market Value": "35987.58",
       "Local Currency": "USD",
       "Maturity": "06/15/2041"
     },
@@ -371,10 +371,10 @@
       "Name": "GNMA POOL 782483 GN 12/38 FIXED 5",
       "Identifier": "US36241KXL78",
       "SEDOL": "-",
-      "Weight": "0.000334",
+      "Weight": "0.000333",
       "Coupon": "5",
       "Par Value": "36290.66",
-      "Market Value": "35956.87",
+      "Market Value": "35961.34",
       "Local Currency": "USD",
       "Maturity": "12/15/2038"
     },
@@ -382,10 +382,10 @@
       "Name": "TUCSON ELECTRIC POWER CO SR UNSECURED 05/51 3.25",
       "Identifier": "US898813AT76",
       "SEDOL": "BLCW7M1",
-      "Weight": "0.00033",
+      "Weight": "0.000329",
       "Coupon": "3.25",
       "Par Value": "56000",
-      "Market Value": "35557.76",
+      "Market Value": "35509.6",
       "Local Currency": "USD",
       "Maturity": "05/01/2051"
     },
@@ -393,10 +393,10 @@
       "Name": "FNMA POOL AS5183 FN 06/45 FIXED 3.5",
       "Identifier": "US3138WEXM69",
       "SEDOL": "-",
-      "Weight": "0.000329",
+      "Weight": "0.000328",
       "Coupon": "3.5",
       "Par Value": "39229.29",
-      "Market Value": "35416.53",
+      "Market Value": "35429.77",
       "Local Currency": "USD",
       "Maturity": "06/01/2045"
     },
@@ -407,7 +407,7 @@
       "Weight": "0.000327",
       "Coupon": "3.5",
       "Par Value": "39838.23",
-      "Market Value": "35263.4",
+      "Market Value": "35292.11",
       "Local Currency": "USD",
       "Maturity": "08/01/2049"
     },
@@ -418,7 +418,7 @@
       "Weight": "0.000327",
       "Coupon": "3.5",
       "Par Value": "37990.81",
-      "Market Value": "35248.66",
+      "Market Value": "35274.82",
       "Local Currency": "USD",
       "Maturity": "06/01/2041"
     },
@@ -429,7 +429,7 @@
       "Weight": "0.000324",
       "Coupon": "6",
       "Par Value": "34049.09",
-      "Market Value": "34924.12",
+      "Market Value": "34925.29",
       "Local Currency": "USD",
       "Maturity": "11/01/2037"
     },
@@ -440,7 +440,7 @@
       "Weight": "0.00032",
       "Coupon": "4.0746",
       "Par Value": "35338.32",
-      "Market Value": "34468.24",
+      "Market Value": "34489.66",
       "Local Currency": "USD",
       "Maturity": "12/15/2051"
     },
@@ -451,7 +451,7 @@
       "Weight": "0.00032",
       "Coupon": "4",
       "Par Value": "36904.86",
-      "Market Value": "34456.98",
+      "Market Value": "34486.1",
       "Local Currency": "USD",
       "Maturity": "08/01/2045"
     },
@@ -459,10 +459,10 @@
       "Name": "AES CORP/THE SR UNSECURED 07/33 5.75",
       "Identifier": "US00130HCP82",
       "SEDOL": "BXNSKB2",
-      "Weight": "0.000318",
+      "Weight": "0.000317",
       "Coupon": "5.75",
       "Par Value": "35000",
-      "Market Value": "34267.1",
+      "Market Value": "34241.55",
       "Local Currency": "USD",
       "Maturity": "07/15/2033"
     },
@@ -473,7 +473,7 @@
       "Weight": "0.000315",
       "Coupon": "5",
       "Par Value": "34099.4",
-      "Market Value": "33997.15",
+      "Market Value": "34013.43",
       "Local Currency": "USD",
       "Maturity": "03/01/2038"
     },
@@ -484,7 +484,7 @@
       "Weight": "0.00031",
       "Coupon": "3.5",
       "Par Value": "36318.08",
-      "Market Value": "33392.11",
+      "Market Value": "33419.13",
       "Local Currency": "USD",
       "Maturity": "11/01/2042"
     },
@@ -495,20 +495,9 @@
       "Weight": "0.000309",
       "Coupon": "3.5",
       "Par Value": "37338.03",
-      "Market Value": "33276.3",
+      "Market Value": "33308.97",
       "Local Currency": "USD",
       "Maturity": "07/20/2049"
-    },
-    {
-      "Name": "FED HM LN PC POOL A71807 FG 02/38 FIXED 5",
-      "Identifier": "US3128L5AG62",
-      "SEDOL": "-",
-      "Weight": "0.000303",
-      "Coupon": "5",
-      "Par Value": "32731.4",
-      "Market Value": "32633.25",
-      "Local Currency": "USD",
-      "Maturity": "02/01/2038"
     },
     {
       "Name": "FED HM LN PC POOL G08682 FG 12/45 FIXED 4",
@@ -517,9 +506,20 @@
       "Weight": "0.000303",
       "Coupon": "4",
       "Par Value": "34902.69",
-      "Market Value": "32629.3",
+      "Market Value": "32656.89",
       "Local Currency": "USD",
       "Maturity": "12/01/2045"
+    },
+    {
+      "Name": "FED HM LN PC POOL A71807 FG 02/38 FIXED 5",
+      "Identifier": "US3128L5AG62",
+      "SEDOL": "-",
+      "Weight": "0.000303",
+      "Coupon": "5",
+      "Par Value": "32731.4",
+      "Market Value": "32648.88",
+      "Local Currency": "USD",
+      "Maturity": "02/01/2038"
     },
     {
       "Name": "GNMA POOL AN5721 GN 06/45 FIXED 3",
@@ -528,7 +528,7 @@
       "Weight": "0.000302",
       "Coupon": "3",
       "Par Value": "36581.23",
-      "Market Value": "32586.88",
+      "Market Value": "32593.84",
       "Local Currency": "USD",
       "Maturity": "06/15/2045"
     },
@@ -539,7 +539,7 @@
       "Weight": "0.0003",
       "Coupon": "3.5",
       "Par Value": "34915.36",
-      "Market Value": "32359.14",
+      "Market Value": "32367.43",
       "Local Currency": "USD",
       "Maturity": "01/15/2044"
     },
@@ -550,7 +550,7 @@
       "Weight": "0.0003",
       "Coupon": "3.5",
       "Par Value": "35078.81",
-      "Market Value": "32323.47",
+      "Market Value": "32361.21",
       "Local Currency": "USD",
       "Maturity": "12/20/2043"
     },
@@ -561,7 +561,7 @@
       "Weight": "0.000299",
       "Coupon": "3",
       "Par Value": "36245.31",
-      "Market Value": "32244.77",
+      "Market Value": "32274.93",
       "Local Currency": "USD",
       "Maturity": "03/01/2043"
     },
@@ -572,7 +572,7 @@
       "Weight": "0.000299",
       "Coupon": "5.5",
       "Par Value": "31935.64",
-      "Market Value": "32236.43",
+      "Market Value": "32244.6",
       "Local Currency": "USD",
       "Maturity": "04/01/2038"
     },
@@ -583,7 +583,7 @@
       "Weight": "0.000299",
       "Coupon": "2.5",
       "Par Value": "32902.63",
-      "Market Value": "32221.15",
+      "Market Value": "32227.96",
       "Local Currency": "USD",
       "Maturity": "08/01/2028"
     },
@@ -594,7 +594,7 @@
       "Weight": "0.000298",
       "Coupon": "5",
       "Par Value": "32117.75",
-      "Market Value": "32161.17",
+      "Market Value": "32149.03",
       "Local Currency": "USD",
       "Maturity": "02/01/2039"
     },
@@ -602,10 +602,10 @@
       "Name": "GNMA POOL 783701 GN 06/41 FIXED 6",
       "Identifier": "US3622A2DE93",
       "SEDOL": "-",
-      "Weight": "0.000298",
+      "Weight": "0.000297",
       "Coupon": "6",
       "Par Value": "31263",
-      "Market Value": "32076.74",
+      "Market Value": "32081.62",
       "Local Currency": "USD",
       "Maturity": "06/15/2041"
     },
@@ -613,10 +613,10 @@
       "Name": "FED HM LN PC POOL J30583 FG 02/30 FIXED 3.5",
       "Identifier": "US31307LUG12",
       "SEDOL": "-",
-      "Weight": "0.000298",
+      "Weight": "0.000297",
       "Coupon": "3.5",
       "Par Value": "32646.42",
-      "Market Value": "32067.39",
+      "Market Value": "32077.07",
       "Local Currency": "USD",
       "Maturity": "02/01/2030"
     },
@@ -627,7 +627,7 @@
       "Weight": "0.000297",
       "Coupon": "2.5",
       "Par Value": "32729.3",
-      "Market Value": "32050.41",
+      "Market Value": "32057.19",
       "Local Currency": "USD",
       "Maturity": "07/01/2028"
     },
@@ -638,7 +638,7 @@
       "Weight": "0.000297",
       "Coupon": "4",
       "Par Value": "33927.02",
-      "Market Value": "31983.4",
+      "Market Value": "31991.21",
       "Local Currency": "USD",
       "Maturity": "11/15/2041"
     },
@@ -649,7 +649,7 @@
       "Weight": "0.000295",
       "Coupon": "5",
       "Par Value": "31796.17",
-      "Market Value": "31795.18",
+      "Market Value": "31783.15",
       "Local Currency": "USD",
       "Maturity": "12/01/2043"
     },
@@ -660,7 +660,7 @@
       "Weight": "0.000292",
       "Coupon": "5.5",
       "Par Value": "31215.83",
-      "Market Value": "31498.61",
+      "Market Value": "31509.03",
       "Local Currency": "USD",
       "Maturity": "06/01/2037"
     },
@@ -671,7 +671,7 @@
       "Weight": "0.000291",
       "Coupon": "4.5",
       "Par Value": "32538.07",
-      "Market Value": "31354.19",
+      "Market Value": "31373.73",
       "Local Currency": "USD",
       "Maturity": "09/20/2045"
     },
@@ -679,10 +679,10 @@
       "Name": "FED HM LN PC POOL A88297 FG 09/39 FIXED 4.5",
       "Identifier": "US312935GE31",
       "SEDOL": "-",
-      "Weight": "0.000291",
+      "Weight": "0.00029",
       "Coupon": "4.5",
       "Par Value": "32127.33",
-      "Market Value": "31313.61",
+      "Market Value": "31334.19",
       "Local Currency": "USD",
       "Maturity": "09/01/2039"
     },
@@ -693,7 +693,7 @@
       "Weight": "0.00029",
       "Coupon": "4",
       "Par Value": "34013.18",
-      "Market Value": "31263.55",
+      "Market Value": "31278.52",
       "Local Currency": "USD",
       "Maturity": "05/15/2034"
     },
@@ -704,7 +704,7 @@
       "Weight": "0.000288",
       "Coupon": "4",
       "Par Value": "33006.55",
-      "Market Value": "31036.13",
+      "Market Value": "31061.91",
       "Local Currency": "USD",
       "Maturity": "02/01/2042"
     },
@@ -715,7 +715,7 @@
       "Weight": "0.000287",
       "Coupon": "4.5",
       "Par Value": "32474.95",
-      "Market Value": "30883.26",
+      "Market Value": "30902.88",
       "Local Currency": "USD",
       "Maturity": "11/01/2048"
     },
@@ -726,7 +726,7 @@
       "Weight": "0.000286",
       "Coupon": "3.5",
       "Par Value": "34352.52",
-      "Market Value": "30847.67",
+      "Market Value": "30862.91",
       "Local Currency": "USD",
       "Maturity": "10/01/2046"
     },
@@ -737,7 +737,7 @@
       "Weight": "0.000283",
       "Coupon": "3.5",
       "Par Value": "34260.4",
-      "Market Value": "30533.47",
+      "Market Value": "30563.44",
       "Local Currency": "USD",
       "Maturity": "08/20/2049"
     },
@@ -748,7 +748,7 @@
       "Weight": "0.000283",
       "Coupon": "6",
       "Par Value": "29884.41",
-      "Market Value": "30478.92",
+      "Market Value": "30478.47",
       "Local Currency": "USD",
       "Maturity": "03/01/2035"
     },
@@ -759,7 +759,7 @@
       "Weight": "0.000282",
       "Coupon": "3",
       "Par Value": "32098.41",
-      "Market Value": "30440.45",
+      "Market Value": "30469.04",
       "Local Currency": "USD",
       "Maturity": "05/01/2033"
     },
@@ -770,7 +770,7 @@
       "Weight": "0.000282",
       "Coupon": "3.5",
       "Par Value": "33690.7",
-      "Market Value": "30416.25",
+      "Market Value": "30427.61",
       "Local Currency": "USD",
       "Maturity": "12/01/2045"
     },
@@ -781,7 +781,7 @@
       "Weight": "0.000281",
       "Coupon": "3",
       "Par Value": "34042.21",
-      "Market Value": "30283.68",
+      "Market Value": "30312.01",
       "Local Currency": "USD",
       "Maturity": "07/01/2043"
     },
@@ -792,7 +792,7 @@
       "Weight": "0.00028",
       "Coupon": "3.5",
       "Par Value": "33320.12",
-      "Market Value": "30132.41",
+      "Market Value": "30166.37",
       "Local Currency": "USD",
       "Maturity": "08/20/2046"
     },
@@ -803,7 +803,7 @@
       "Weight": "0.000275",
       "Coupon": "3.5",
       "Par Value": "32735.23",
-      "Market Value": "29667.92",
+      "Market Value": "29657.92",
       "Local Currency": "USD",
       "Maturity": "06/20/2046"
     },
@@ -814,7 +814,7 @@
       "Weight": "0.000274",
       "Coupon": "4.7",
       "Par Value": "30000",
-      "Market Value": "29576.4",
+      "Market Value": "29589",
       "Local Currency": "USD",
       "Maturity": "08/20/2029"
     },
@@ -825,7 +825,7 @@
       "Weight": "0.000274",
       "Coupon": "4.5",
       "Par Value": "30993.21",
-      "Market Value": "29500.55",
+      "Market Value": "29522.18",
       "Local Currency": "USD",
       "Maturity": "04/01/2047"
     },
@@ -836,7 +836,7 @@
       "Weight": "0.000269",
       "Coupon": "2.439",
       "Par Value": "50000",
-      "Market Value": "29014.09",
+      "Market Value": "29015.32",
       "Local Currency": "USD",
       "Maturity": "08/15/2049"
     },
@@ -847,7 +847,7 @@
       "Weight": "0.000269",
       "Coupon": "5",
       "Par Value": "29615.04",
-      "Market Value": "28982.73",
+      "Market Value": "28993.05",
       "Local Currency": "USD",
       "Maturity": "07/20/2048"
     },
@@ -858,7 +858,7 @@
       "Weight": "0.000268",
       "Coupon": "3",
       "Par Value": "29723.67",
-      "Market Value": "28933.89",
+      "Market Value": "28939.52",
       "Local Currency": "USD",
       "Maturity": "07/01/2030"
     },
@@ -869,7 +869,7 @@
       "Weight": "0.000268",
       "Coupon": "4.5",
       "Par Value": "29787.72",
-      "Market Value": "28917.28",
+      "Market Value": "28936.33",
       "Local Currency": "USD",
       "Maturity": "10/01/2040"
     },
@@ -880,7 +880,7 @@
       "Weight": "0.000266",
       "Coupon": "4.5",
       "Par Value": "30166.05",
-      "Market Value": "28636.25",
+      "Market Value": "28656.9",
       "Local Currency": "USD",
       "Maturity": "12/20/2048"
     },
@@ -891,20 +891,9 @@
       "Weight": "0.000263",
       "Coupon": "4.5",
       "Par Value": "30000",
-      "Market Value": "28341.3",
+      "Market Value": "28369.2",
       "Local Currency": "USD",
       "Maturity": "03/15/2033"
-    },
-    {
-      "Name": "FNMA POOL AW8351 FN 09/29 FIXED 3",
-      "Identifier": "US3138XYH569",
-      "SEDOL": "-",
-      "Weight": "0.000262",
-      "Coupon": "3",
-      "Par Value": "28906.71",
-      "Market Value": "28249.81",
-      "Local Currency": "USD",
-      "Maturity": "09/01/2029"
     },
     {
       "Name": "FNMA POOL MA3415 FN 07/48 FIXED 4",
@@ -913,9 +902,20 @@
       "Weight": "0.000262",
       "Coupon": "4",
       "Par Value": "30810.62",
-      "Market Value": "28229.63",
+      "Market Value": "28265.33",
       "Local Currency": "USD",
       "Maturity": "07/01/2048"
+    },
+    {
+      "Name": "FNMA POOL AW8351 FN 09/29 FIXED 3",
+      "Identifier": "US3138XYH569",
+      "SEDOL": "-",
+      "Weight": "0.000262",
+      "Coupon": "3",
+      "Par Value": "28906.71",
+      "Market Value": "28256.5",
+      "Local Currency": "USD",
+      "Maturity": "09/01/2029"
     },
     {
       "Name": "FNMA POOL AT2128 FN 04/43 FIXED 3.5",
@@ -924,7 +924,7 @@
       "Weight": "0.000261",
       "Coupon": "3.5",
       "Par Value": "30685.09",
-      "Market Value": "28080.81",
+      "Market Value": "28100.54",
       "Local Currency": "USD",
       "Maturity": "04/01/2043"
     },
@@ -935,7 +935,7 @@
       "Weight": "0.000259",
       "Coupon": "3",
       "Par Value": "28534.01",
-      "Market Value": "27955.21",
+      "Market Value": "27960.81",
       "Local Currency": "USD",
       "Maturity": "07/01/2029"
     },
@@ -946,7 +946,7 @@
       "Weight": "0.000259",
       "Coupon": "4.5",
       "Par Value": "29310.6",
-      "Market Value": "27898.98",
+      "Market Value": "27919.44",
       "Local Currency": "USD",
       "Maturity": "10/01/2047"
     },
@@ -957,7 +957,7 @@
       "Weight": "0.000258",
       "Coupon": "2.5",
       "Par Value": "28406.66",
-      "Market Value": "27790.98",
+      "Market Value": "27797.32",
       "Local Currency": "USD",
       "Maturity": "08/01/2028"
     },
@@ -968,7 +968,7 @@
       "Weight": "0.000257",
       "Coupon": "3",
       "Par Value": "28234.76",
-      "Market Value": "27671.29",
+      "Market Value": "27678.93",
       "Local Currency": "USD",
       "Maturity": "02/01/2029"
     },
@@ -976,10 +976,10 @@
       "Name": "GNMA POOL 783613 GN 01/42 FIXED 4.5",
       "Identifier": "US3622A2AN20",
       "SEDOL": "-",
-      "Weight": "0.000257",
+      "Weight": "0.000256",
       "Coupon": "4.5",
       "Par Value": "28493.4",
-      "Market Value": "27648.27",
+      "Market Value": "27650.19",
       "Local Currency": "USD",
       "Maturity": "01/15/2042"
     },
@@ -990,7 +990,7 @@
       "Weight": "0.00025",
       "Coupon": "4.5",
       "Par Value": "27291.21",
-      "Market Value": "26935.86",
+      "Market Value": "26951.73",
       "Local Currency": "USD",
       "Maturity": "04/01/2031"
     },
@@ -1001,7 +1001,7 @@
       "Weight": "0.000249",
       "Coupon": "4",
       "Par Value": "28715.17",
-      "Market Value": "26836.15",
+      "Market Value": "26864.07",
       "Local Currency": "USD",
       "Maturity": "09/01/2043"
     },
@@ -1012,7 +1012,7 @@
       "Weight": "0.000249",
       "Coupon": "4.5",
       "Par Value": "27626.84",
-      "Market Value": "26797.91",
+      "Market Value": "26815.42",
       "Local Currency": "USD",
       "Maturity": "09/01/2041"
     },
@@ -1020,10 +1020,10 @@
       "Name": "FNMA POOL MA2448 FN 11/30 FIXED 3",
       "Identifier": "US31418BWJ15",
       "SEDOL": "-",
-      "Weight": "0.000249",
+      "Weight": "0.000248",
       "Coupon": "3",
       "Par Value": "27600.67",
-      "Market Value": "26786.6",
+      "Market Value": "26793.16",
       "Local Currency": "USD",
       "Maturity": "11/01/2030"
     },
@@ -1034,7 +1034,7 @@
       "Weight": "0.000247",
       "Coupon": "2.919",
       "Par Value": "40000",
-      "Market Value": "26608.95",
+      "Market Value": "26608.62",
       "Local Currency": "USD",
       "Maturity": "11/01/2050"
     },
@@ -1045,7 +1045,7 @@
       "Weight": "0.000246",
       "Coupon": "4",
       "Par Value": "28921.56",
-      "Market Value": "26536.89",
+      "Market Value": "26570.39",
       "Local Currency": "USD",
       "Maturity": "08/01/2048"
     },
@@ -1056,7 +1056,7 @@
       "Weight": "0.000246",
       "Coupon": "5",
       "Par Value": "26470.77",
-      "Market Value": "26506.55",
+      "Market Value": "26496.55",
       "Local Currency": "USD",
       "Maturity": "11/01/2038"
     },
@@ -1067,7 +1067,7 @@
       "Weight": "0.000244",
       "Coupon": "5.175",
       "Par Value": "30000",
-      "Market Value": "26260.65",
+      "Market Value": "26263.96",
       "Local Currency": "USD",
       "Maturity": "11/15/2049"
     },
@@ -1078,7 +1078,7 @@
       "Weight": "0.000242",
       "Coupon": "4",
       "Par Value": "28424.35",
-      "Market Value": "26043.26",
+      "Market Value": "26076.19",
       "Local Currency": "USD",
       "Maturity": "09/01/2048"
     },
@@ -1089,20 +1089,9 @@
       "Weight": "0.000241",
       "Coupon": "4",
       "Par Value": "27368.56",
-      "Market Value": "25941.02",
+      "Market Value": "25962.7",
       "Local Currency": "USD",
       "Maturity": "12/01/2040"
-    },
-    {
-      "Name": "FED HM LN PC POOL A85727 FG 04/39 FIXED 5.5",
-      "Identifier": "US312932LG92",
-      "SEDOL": "-",
-      "Weight": "0.000239",
-      "Coupon": "5.5",
-      "Par Value": "25434.33",
-      "Market Value": "25714.21",
-      "Local Currency": "USD",
-      "Maturity": "04/01/2039"
     },
     {
       "Name": "FED HM LN PC POOL G30646 FG 05/33 FIXED 3",
@@ -1111,9 +1100,20 @@
       "Weight": "0.000238",
       "Coupon": "3",
       "Par Value": "27091.46",
-      "Market Value": "25700.78",
+      "Market Value": "25724.95",
       "Local Currency": "USD",
       "Maturity": "05/01/2033"
+    },
+    {
+      "Name": "FED HM LN PC POOL A85727 FG 04/39 FIXED 5.5",
+      "Identifier": "US312932LG92",
+      "SEDOL": "-",
+      "Weight": "0.000238",
+      "Coupon": "5.5",
+      "Par Value": "25434.33",
+      "Market Value": "25721.5",
+      "Local Currency": "USD",
+      "Maturity": "04/01/2039"
     },
     {
       "Name": "MICHIGAN ST STRATEGIC FUND LTD MISGEN 09/47 FIXED 3.225",
@@ -1122,7 +1122,7 @@
       "Weight": "0.000236",
       "Coupon": "3.225",
       "Par Value": "35000",
-      "Market Value": "25456.07",
+      "Market Value": "25461.37",
       "Local Currency": "USD",
       "Maturity": "09/01/2047"
     },
@@ -1133,7 +1133,7 @@
       "Weight": "0.000235",
       "Coupon": "4.5",
       "Par Value": "26058.66",
-      "Market Value": "25298.14",
+      "Market Value": "25300.08",
       "Local Currency": "USD",
       "Maturity": "06/15/2039"
     },
@@ -1144,7 +1144,7 @@
       "Weight": "0.000231",
       "Coupon": "3",
       "Par Value": "25474.7",
-      "Market Value": "24908.21",
+      "Market Value": "24913.75",
       "Local Currency": "USD",
       "Maturity": "08/01/2029"
     },
@@ -1155,7 +1155,7 @@
       "Weight": "0.000225",
       "Coupon": "4.5",
       "Par Value": "25256.81",
-      "Market Value": "24290.68",
+      "Market Value": "24306.17",
       "Local Currency": "USD",
       "Maturity": "12/01/2043"
     },
@@ -1166,7 +1166,7 @@
       "Weight": "0.000225",
       "Coupon": "3.5",
       "Par Value": "27092.72",
-      "Market Value": "24257.79",
+      "Market Value": "24273.3",
       "Local Currency": "USD",
       "Maturity": "04/01/2047"
     },
@@ -1174,10 +1174,10 @@
       "Name": "FNMA POOL 735230 FN 02/35 FIXED VAR",
       "Identifier": "US31402QY395",
       "SEDOL": "-",
-      "Weight": "0.000225",
+      "Weight": "0.000224",
       "Coupon": "5.5",
       "Par Value": "24000.26",
-      "Market Value": "24203.79",
+      "Market Value": "24210.12",
       "Local Currency": "USD",
       "Maturity": "02/01/2035"
     },
@@ -1188,7 +1188,7 @@
       "Weight": "0.000224",
       "Coupon": "4",
       "Par Value": "25882.39",
-      "Market Value": "24172.91",
+      "Market Value": "24203.54",
       "Local Currency": "USD",
       "Maturity": "05/20/2046"
     },
@@ -1199,7 +1199,7 @@
       "Weight": "0.000223",
       "Coupon": "4",
       "Par Value": "25400.46",
-      "Market Value": "24042.74",
+      "Market Value": "24062.85",
       "Local Currency": "USD",
       "Maturity": "01/01/2041"
     },
@@ -1210,7 +1210,7 @@
       "Weight": "0.00022",
       "Coupon": "4.5",
       "Par Value": "24372.92",
-      "Market Value": "23722.22",
+      "Market Value": "23737.84",
       "Local Currency": "USD",
       "Maturity": "09/01/2039"
     },
@@ -1221,7 +1221,7 @@
       "Weight": "0.00022",
       "Coupon": "4.95",
       "Par Value": "25000",
-      "Market Value": "23709.5",
+      "Market Value": "23709.75",
       "Local Currency": "USD",
       "Maturity": "03/15/2036"
     },
@@ -1232,7 +1232,7 @@
       "Weight": "0.000219",
       "Coupon": "4",
       "Par Value": "25254.33",
-      "Market Value": "23587.95",
+      "Market Value": "23619.91",
       "Local Currency": "USD",
       "Maturity": "03/20/2044"
     },
@@ -1243,7 +1243,7 @@
       "Weight": "0.000218",
       "Coupon": "3.5",
       "Par Value": "26165.09",
-      "Market Value": "23495.57",
+      "Market Value": "23507.18",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -1254,7 +1254,7 @@
       "Weight": "0.000218",
       "Coupon": "6",
       "Par Value": "22924.94",
-      "Market Value": "23481.4",
+      "Market Value": "23482.18",
       "Local Currency": "USD",
       "Maturity": "06/01/2037"
     },
@@ -1265,7 +1265,7 @@
       "Weight": "0.000215",
       "Coupon": "5",
       "Par Value": "23235.17",
-      "Market Value": "23138.54",
+      "Market Value": "23149.2",
       "Local Currency": "USD",
       "Maturity": "02/01/2040"
     },
@@ -1276,7 +1276,7 @@
       "Weight": "0.000214",
       "Coupon": "4",
       "Par Value": "24372.69",
-      "Market Value": "23069.91",
+      "Market Value": "23089.2",
       "Local Currency": "USD",
       "Maturity": "01/01/2041"
     },
@@ -1284,23 +1284,12 @@
       "Name": "FNMA POOL BE1265 FN 11/46 FIXED 3.5",
       "Identifier": "US3140FLMP00",
       "SEDOL": "-",
-      "Weight": "0.000212",
+      "Weight": "0.000211",
       "Coupon": "3.5",
       "Par Value": "25387.88",
-      "Market Value": "22800.65",
+      "Market Value": "22811.91",
       "Local Currency": "USD",
       "Maturity": "11/01/2046"
-    },
-    {
-      "Name": "FED HM LN PC POOL G16422 FG 11/27 FIXED 3",
-      "Identifier": "US3128MFLB28",
-      "SEDOL": "-",
-      "Weight": "0.000211",
-      "Coupon": "3",
-      "Par Value": "22858.5",
-      "Market Value": "22711.28",
-      "Local Currency": "USD",
-      "Maturity": "11/01/2027"
     },
     {
       "Name": "FED HM LN PC POOL Q04088 FG 10/41 FIXED 3.5",
@@ -1309,9 +1298,20 @@
       "Weight": "0.000211",
       "Coupon": "3.5",
       "Par Value": "24534.7",
-      "Market Value": "22697.49",
+      "Market Value": "22715.53",
       "Local Currency": "USD",
       "Maturity": "10/01/2041"
+    },
+    {
+      "Name": "FED HM LN PC POOL G16422 FG 11/27 FIXED 3",
+      "Identifier": "US3128MFLB28",
+      "SEDOL": "-",
+      "Weight": "0.000211",
+      "Coupon": "3",
+      "Par Value": "22858.5",
+      "Market Value": "22712.59",
+      "Local Currency": "USD",
+      "Maturity": "11/01/2027"
     },
     {
       "Name": "GNMA II POOL MA1377 G2 10/43 FIXED 4.5",
@@ -1320,7 +1320,7 @@
       "Weight": "0.00021",
       "Coupon": "4.5",
       "Par Value": "23487.24",
-      "Market Value": "22630.06",
+      "Market Value": "22644.58",
       "Local Currency": "USD",
       "Maturity": "10/20/2043"
     },
@@ -1331,7 +1331,7 @@
       "Weight": "0.000209",
       "Coupon": "6",
       "Par Value": "22059.89",
-      "Market Value": "22494.4",
+      "Market Value": "22494.06",
       "Local Currency": "USD",
       "Maturity": "06/01/2035"
     },
@@ -1342,7 +1342,7 @@
       "Weight": "0.000208",
       "Coupon": "5.5",
       "Par Value": "22233.52",
-      "Market Value": "22434.93",
+      "Market Value": "22442.35",
       "Local Currency": "USD",
       "Maturity": "04/01/2036"
     },
@@ -1353,7 +1353,7 @@
       "Weight": "0.000206",
       "Coupon": "4.5",
       "Par Value": "22901.7",
-      "Market Value": "22222.77",
+      "Market Value": "22224.27",
       "Local Currency": "USD",
       "Maturity": "07/15/2039"
     },
@@ -1364,7 +1364,7 @@
       "Weight": "0.000206",
       "Coupon": "2.5",
       "Par Value": "22693.06",
-      "Market Value": "22201.24",
+      "Market Value": "22206.31",
       "Local Currency": "USD",
       "Maturity": "08/01/2028"
     },
@@ -1375,7 +1375,7 @@
       "Weight": "0.000204",
       "Coupon": "3.5",
       "Par Value": "24352.32",
-      "Market Value": "21985.48",
+      "Market Value": "21993.69",
       "Local Currency": "USD",
       "Maturity": "05/01/2045"
     },
@@ -1386,7 +1386,7 @@
       "Weight": "0.000203",
       "Coupon": "3.5",
       "Par Value": "24224.68",
-      "Market Value": "21900.54",
+      "Market Value": "21908.72",
       "Local Currency": "USD",
       "Maturity": "01/01/2046"
     },
@@ -1397,7 +1397,7 @@
       "Weight": "0.000201",
       "Coupon": "4",
       "Par Value": "23254.13",
-      "Market Value": "21710.02",
+      "Market Value": "21728.38",
       "Local Currency": "USD",
       "Maturity": "01/01/2046"
     },
@@ -1408,7 +1408,7 @@
       "Weight": "0.000192",
       "Coupon": "2.5",
       "Par Value": "21131.87",
-      "Market Value": "20718.86",
+      "Market Value": "20722.82",
       "Local Currency": "USD",
       "Maturity": "10/01/2028"
     },
@@ -1419,7 +1419,7 @@
       "Weight": "0.00019",
       "Coupon": "3",
       "Par Value": "22997.76",
-      "Market Value": "20487.46",
+      "Market Value": "20506.6",
       "Local Currency": "USD",
       "Maturity": "07/01/2043"
     },
@@ -1430,7 +1430,7 @@
       "Weight": "0.00019",
       "Coupon": "3.5",
       "Par Value": "22646.99",
-      "Market Value": "20475.87",
+      "Market Value": "20494.37",
       "Local Currency": "USD",
       "Maturity": "09/20/2045"
     },
@@ -1441,20 +1441,9 @@
       "Weight": "0.000182",
       "Coupon": "5.5",
       "Par Value": "19439.56",
-      "Market Value": "19615.66",
+      "Market Value": "19622.15",
       "Local Currency": "USD",
       "Maturity": "12/01/2035"
-    },
-    {
-      "Name": "FED HM LN PC POOL G06669 FG 09/39 FIXED 6.5",
-      "Identifier": "US3128M8W672",
-      "SEDOL": "-",
-      "Weight": "0.000181",
-      "Coupon": "6.5",
-      "Par Value": "18824.14",
-      "Market Value": "19529.64",
-      "Local Currency": "USD",
-      "Maturity": "09/01/2039"
     },
     {
       "Name": "FED HM LN PC POOL Q41903 FG 07/46 FIXED 3.5",
@@ -1463,9 +1452,20 @@
       "Weight": "0.000181",
       "Coupon": "3.5",
       "Par Value": "21719.32",
-      "Market Value": "19522.92",
+      "Market Value": "19532.59",
       "Local Currency": "USD",
       "Maturity": "07/01/2046"
+    },
+    {
+      "Name": "FED HM LN PC POOL G06669 FG 09/39 FIXED 6.5",
+      "Identifier": "US3128M8W672",
+      "SEDOL": "-",
+      "Weight": "0.000181",
+      "Coupon": "6.5",
+      "Par Value": "18824.14",
+      "Market Value": "19527.97",
+      "Local Currency": "USD",
+      "Maturity": "09/01/2039"
     },
     {
       "Name": "FNMA POOL AT0859 FN 06/43 FIXED 3",
@@ -1474,7 +1474,7 @@
       "Weight": "0.000177",
       "Coupon": "3",
       "Par Value": "21452.95",
-      "Market Value": "19084.37",
+      "Market Value": "19102.23",
       "Local Currency": "USD",
       "Maturity": "06/01/2043"
     },
@@ -1485,7 +1485,7 @@
       "Weight": "0.000175",
       "Coupon": "6.5",
       "Par Value": "18502.88",
-      "Market Value": "18907.69",
+      "Market Value": "18903.28",
       "Local Currency": "USD",
       "Maturity": "11/01/2053"
     },
@@ -1496,7 +1496,7 @@
       "Weight": "0.000175",
       "Coupon": "4.5",
       "Par Value": "19363.56",
-      "Market Value": "18873.12",
+      "Market Value": "18885.52",
       "Local Currency": "USD",
       "Maturity": "12/01/2039"
     },
@@ -1507,7 +1507,7 @@
       "Weight": "0.000175",
       "Coupon": "4",
       "Par Value": "20176.46",
-      "Market Value": "18854.74",
+      "Market Value": "18874.38",
       "Local Currency": "USD",
       "Maturity": "12/01/2043"
     },
@@ -1518,7 +1518,7 @@
       "Weight": "0.000173",
       "Coupon": "3.5",
       "Par Value": "19045.36",
-      "Market Value": "18691.13",
+      "Market Value": "18696.35",
       "Local Currency": "USD",
       "Maturity": "01/01/2030"
     },
@@ -1529,7 +1529,7 @@
       "Weight": "0.000173",
       "Coupon": "3",
       "Par Value": "21311.24",
-      "Market Value": "18663.51",
+      "Market Value": "18674.89",
       "Local Currency": "USD",
       "Maturity": "06/01/2045"
     },
@@ -1540,7 +1540,7 @@
       "Weight": "0.00017",
       "Coupon": "5",
       "Par Value": "18454.84",
-      "Market Value": "18352.45",
+      "Market Value": "18360.93",
       "Local Currency": "USD",
       "Maturity": "05/01/2041"
     },
@@ -1551,7 +1551,7 @@
       "Weight": "0.00017",
       "Coupon": "5.5",
       "Par Value": "18130.43",
-      "Market Value": "18329.08",
+      "Market Value": "18337.63",
       "Local Currency": "USD",
       "Maturity": "01/01/2038"
     },
@@ -1562,7 +1562,7 @@
       "Weight": "0.000169",
       "Coupon": "3",
       "Par Value": "18878.59",
-      "Market Value": "18250.47",
+      "Market Value": "18253.93",
       "Local Currency": "USD",
       "Maturity": "03/01/2031"
     },
@@ -1573,7 +1573,7 @@
       "Weight": "0.000169",
       "Coupon": "5",
       "Par Value": "18380.47",
-      "Market Value": "18240.68",
+      "Market Value": "18249.67",
       "Local Currency": "USD",
       "Maturity": "12/01/2039"
     },
@@ -1584,7 +1584,7 @@
       "Weight": "0.000166",
       "Coupon": "3.5",
       "Par Value": "19945.73",
-      "Market Value": "17910.81",
+      "Market Value": "17919.66",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -1595,7 +1595,7 @@
       "Weight": "0.000165",
       "Coupon": "5.5",
       "Par Value": "17693.3",
-      "Market Value": "17830.25",
+      "Market Value": "17833.34",
       "Local Currency": "USD",
       "Maturity": "09/01/2036"
     },
@@ -1606,7 +1606,7 @@
       "Weight": "0.000164",
       "Coupon": "2.5",
       "Par Value": "18346.63",
-      "Market Value": "17687.47",
+      "Market Value": "17691.95",
       "Local Currency": "USD",
       "Maturity": "07/01/2030"
     },
@@ -1617,7 +1617,7 @@
       "Weight": "0.000162",
       "Coupon": "5.5",
       "Par Value": "17314.68",
-      "Market Value": "17502.11",
+      "Market Value": "17509.24",
       "Local Currency": "USD",
       "Maturity": "01/01/2037"
     },
@@ -1625,10 +1625,10 @@
       "Name": "FED HM LN PC POOL Q42596 FG 08/46 FIXED 3.5",
       "Identifier": "US3132WF3E73",
       "SEDOL": "-",
-      "Weight": "0.00016",
+      "Weight": "0.000159",
       "Coupon": "3.5",
       "Par Value": "19118.27",
-      "Market Value": "17191.43",
+      "Market Value": "17199.92",
       "Local Currency": "USD",
       "Maturity": "08/01/2046"
     },
@@ -1639,7 +1639,7 @@
       "Weight": "0.000159",
       "Coupon": "4.5",
       "Par Value": "17666.79",
-      "Market Value": "17135.7",
+      "Market Value": "17136.69",
       "Local Currency": "USD",
       "Maturity": "02/15/2040"
     },
@@ -1650,7 +1650,7 @@
       "Weight": "0.000157",
       "Coupon": "3",
       "Par Value": "18875.05",
-      "Market Value": "16929.66",
+      "Market Value": "16948.04",
       "Local Currency": "USD",
       "Maturity": "05/01/2043"
     },
@@ -1661,7 +1661,7 @@
       "Weight": "0.000156",
       "Coupon": "4",
       "Par Value": "18153.21",
-      "Market Value": "16810.95",
+      "Market Value": "16838.45",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -1672,7 +1672,7 @@
       "Weight": "0.000155",
       "Coupon": "3.5",
       "Par Value": "18562.36",
-      "Market Value": "16668.52",
+      "Market Value": "16676.75",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -1683,7 +1683,7 @@
       "Weight": "0.000152",
       "Coupon": "4",
       "Par Value": "17503.75",
-      "Market Value": "16363.64",
+      "Market Value": "16377.48",
       "Local Currency": "USD",
       "Maturity": "08/01/2045"
     },
@@ -1694,7 +1694,7 @@
       "Weight": "0.000151",
       "Coupon": "4",
       "Par Value": "17554.26",
-      "Market Value": "16291.44",
+      "Market Value": "16305.99",
       "Local Currency": "USD",
       "Maturity": "02/20/2047"
     },
@@ -1705,7 +1705,7 @@
       "Weight": "0.00015",
       "Coupon": "3.5",
       "Par Value": "18049.66",
-      "Market Value": "16208.12",
+      "Market Value": "16216.14",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -1716,7 +1716,7 @@
       "Weight": "0.000148",
       "Coupon": "4.5",
       "Par Value": "16401.13",
-      "Market Value": "15928.2",
+      "Market Value": "15931.15",
       "Local Currency": "USD",
       "Maturity": "12/15/2041"
     },
@@ -1727,7 +1727,7 @@
       "Weight": "0.000147",
       "Coupon": "3.5",
       "Par Value": "17582.28",
-      "Market Value": "15810.25",
+      "Market Value": "15818.05",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -1738,7 +1738,7 @@
       "Weight": "0.000147",
       "Coupon": "3.5",
       "Par Value": "17590.56",
-      "Market Value": "15795.86",
+      "Market Value": "15803.67",
       "Local Currency": "USD",
       "Maturity": "05/01/2046"
     },
@@ -1749,7 +1749,7 @@
       "Weight": "0.000145",
       "Coupon": "6",
       "Par Value": "15148.51",
-      "Market Value": "15594.85",
+      "Market Value": "15596.1",
       "Local Currency": "USD",
       "Maturity": "04/15/2038"
     },
@@ -1760,7 +1760,7 @@
       "Weight": "0.000144",
       "Coupon": "3.5",
       "Par Value": "17274.66",
-      "Market Value": "15512.19",
+      "Market Value": "15519.86",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -1771,7 +1771,7 @@
       "Weight": "0.000143",
       "Coupon": "3",
       "Par Value": "15780.69",
-      "Market Value": "15463.04",
+      "Market Value": "15465.62",
       "Local Currency": "USD",
       "Maturity": "06/01/2029"
     },
@@ -1782,7 +1782,7 @@
       "Weight": "0.000143",
       "Coupon": "5",
       "Par Value": "15460.4",
-      "Market Value": "15427.62",
+      "Market Value": "15431.06",
       "Local Currency": "USD",
       "Maturity": "05/01/2034"
     },
@@ -1790,10 +1790,10 @@
       "Name": "GNMA POOL 764992 GN 03/42 FIXED 3.5",
       "Identifier": "US36176FUR71",
       "SEDOL": "-",
-      "Weight": "0.000142",
+      "Weight": "0.000141",
       "Coupon": "3.5",
       "Par Value": "16596.1",
-      "Market Value": "15254.96",
+      "Market Value": "15259.21",
       "Local Currency": "USD",
       "Maturity": "03/15/2042"
     },
@@ -1804,7 +1804,7 @@
       "Weight": "0.00014",
       "Coupon": "2.5",
       "Par Value": "15396",
-      "Market Value": "15138.31",
+      "Market Value": "15140.5",
       "Local Currency": "USD",
       "Maturity": "03/01/2028"
     },
@@ -1815,7 +1815,7 @@
       "Weight": "0.00014",
       "Coupon": "3.5",
       "Par Value": "16392.11",
-      "Market Value": "15071.48",
+      "Market Value": "15083.67",
       "Local Currency": "USD",
       "Maturity": "04/01/2042"
     },
@@ -1826,7 +1826,7 @@
       "Weight": "0.000139",
       "Coupon": "3.5",
       "Par Value": "16614.49",
-      "Market Value": "15020.48",
+      "Market Value": "15026.09",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -1837,7 +1837,7 @@
       "Weight": "0.000139",
       "Coupon": "6",
       "Par Value": "14656.36",
-      "Market Value": "15002.21",
+      "Market Value": "15002.42",
       "Local Currency": "USD",
       "Maturity": "08/01/2036"
     },
@@ -1848,7 +1848,7 @@
       "Weight": "0.000138",
       "Coupon": "5",
       "Par Value": "14891.46",
-      "Market Value": "14911.59",
+      "Market Value": "14905.96",
       "Local Currency": "USD",
       "Maturity": "01/01/2039"
     },
@@ -1859,7 +1859,7 @@
       "Weight": "0.000136",
       "Coupon": "4",
       "Par Value": "15678.16",
-      "Market Value": "14637.1",
+      "Market Value": "14649.49",
       "Local Currency": "USD",
       "Maturity": "08/01/2045"
     },
@@ -1870,7 +1870,7 @@
       "Weight": "0.000135",
       "Coupon": "3",
       "Par Value": "15415.35",
-      "Market Value": "14597.12",
+      "Market Value": "14610.96",
       "Local Currency": "USD",
       "Maturity": "05/01/2033"
     },
@@ -1881,7 +1881,7 @@
       "Weight": "0.000134",
       "Coupon": "3.5",
       "Par Value": "16111",
-      "Market Value": "14487.25",
+      "Market Value": "14494.4",
       "Local Currency": "USD",
       "Maturity": "05/01/2046"
     },
@@ -1892,7 +1892,7 @@
       "Weight": "0.000134",
       "Coupon": "3.5",
       "Par Value": "16099.68",
-      "Market Value": "14477.07",
+      "Market Value": "14484.22",
       "Local Currency": "USD",
       "Maturity": "11/01/2046"
     },
@@ -1903,7 +1903,7 @@
       "Weight": "0.000133",
       "Coupon": "4.5",
       "Par Value": "14702.26",
-      "Market Value": "14292.34",
+      "Market Value": "14301.75",
       "Local Currency": "USD",
       "Maturity": "02/01/2040"
     },
@@ -1914,7 +1914,7 @@
       "Weight": "0.000131",
       "Coupon": "4.5",
       "Par Value": "14310.89",
-      "Market Value": "14124.23",
+      "Market Value": "14128.02",
       "Local Currency": "USD",
       "Maturity": "10/01/2033"
     },
@@ -1925,7 +1925,7 @@
       "Weight": "0.00013",
       "Coupon": "4",
       "Par Value": "15053.06",
-      "Market Value": "14005.39",
+      "Market Value": "14023.02",
       "Local Currency": "USD",
       "Maturity": "10/01/2044"
     },
@@ -1936,7 +1936,7 @@
       "Weight": "0.000129",
       "Coupon": "3.5",
       "Par Value": "14071.36",
-      "Market Value": "13863.76",
+      "Market Value": "13865.65",
       "Local Currency": "USD",
       "Maturity": "05/01/2029"
     },
@@ -1947,7 +1947,7 @@
       "Weight": "0.000128",
       "Coupon": "4",
       "Par Value": "14583.21",
-      "Market Value": "13848.16",
+      "Market Value": "13851.4",
       "Local Currency": "USD",
       "Maturity": "11/15/2040"
     },
@@ -1958,7 +1958,7 @@
       "Weight": "0.000128",
       "Coupon": "4.5",
       "Par Value": "14381.86",
-      "Market Value": "13831.72",
+      "Market Value": "13840.54",
       "Local Currency": "USD",
       "Maturity": "01/01/2044"
     },
@@ -1969,7 +1969,7 @@
       "Weight": "0.000128",
       "Coupon": "4",
       "Par Value": "14880.49",
-      "Market Value": "13780.22",
+      "Market Value": "13802.76",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -1980,7 +1980,7 @@
       "Weight": "0.000124",
       "Coupon": "3.5",
       "Par Value": "14719.43",
-      "Market Value": "13315.01",
+      "Market Value": "13356.35",
       "Local Currency": "USD",
       "Maturity": "09/01/2046"
     },
@@ -1991,7 +1991,7 @@
       "Weight": "0.000121",
       "Coupon": "5.5",
       "Par Value": "12954.27",
-      "Market Value": "13076.55",
+      "Market Value": "13079.87",
       "Local Currency": "USD",
       "Maturity": "06/01/2038"
     },
@@ -2002,7 +2002,7 @@
       "Weight": "0.00012",
       "Coupon": "5.5",
       "Par Value": "12766.99",
-      "Market Value": "12896.45",
+      "Market Value": "12897.69",
       "Local Currency": "USD",
       "Maturity": "02/15/2039"
     },
@@ -2013,7 +2013,7 @@
       "Weight": "0.000113",
       "Coupon": "5",
       "Par Value": "12177.26",
-      "Market Value": "12193.72",
+      "Market Value": "12189.12",
       "Local Currency": "USD",
       "Maturity": "06/01/2038"
     },
@@ -2024,7 +2024,7 @@
       "Weight": "0.000112",
       "Coupon": "4.5",
       "Par Value": "12513.55",
-      "Market Value": "12099.4",
+      "Market Value": "12101.11",
       "Local Currency": "USD",
       "Maturity": "02/15/2041"
     },
@@ -2035,7 +2035,7 @@
       "Weight": "0.000111",
       "Coupon": "3.5",
       "Par Value": "13174.59",
-      "Market Value": "11968.3",
+      "Market Value": "12009.84",
       "Local Currency": "USD",
       "Maturity": "07/01/2045"
     },
@@ -2046,7 +2046,7 @@
       "Weight": "0.00011",
       "Coupon": "4",
       "Par Value": "12814.16",
-      "Market Value": "11892.34",
+      "Market Value": "11902.95",
       "Local Currency": "USD",
       "Maturity": "09/20/2046"
     },
@@ -2057,7 +2057,7 @@
       "Weight": "0.000109",
       "Coupon": "3",
       "Par Value": "12409",
-      "Market Value": "11760.71",
+      "Market Value": "11771.84",
       "Local Currency": "USD",
       "Maturity": "05/01/2033"
     },
@@ -2068,7 +2068,7 @@
       "Weight": "0.000109",
       "Coupon": "3.5",
       "Par Value": "12711.63",
-      "Market Value": "11743.83",
+      "Market Value": "11753.18",
       "Local Currency": "USD",
       "Maturity": "02/01/2042"
     },
@@ -2076,10 +2076,10 @@
       "Name": "FED HM LN PC POOL G18483 FG 09/28 FIXED 2.5",
       "Identifier": "US3128MMRD70",
       "SEDOL": "-",
-      "Weight": "0.000108",
+      "Weight": "0.000107",
       "Coupon": "2.5",
       "Par Value": "11841.05",
-      "Market Value": "11588.28",
+      "Market Value": "11591.11",
       "Local Currency": "USD",
       "Maturity": "09/01/2028"
     },
@@ -2090,7 +2090,7 @@
       "Weight": "0.000106",
       "Coupon": "6.5",
       "Par Value": "11012.59",
-      "Market Value": "11454.85",
+      "Market Value": "11454.42",
       "Local Currency": "USD",
       "Maturity": "11/01/2037"
     },
@@ -2101,7 +2101,7 @@
       "Weight": "0.000106",
       "Coupon": "6.5",
       "Par Value": "11228.4",
-      "Market Value": "11405.19",
+      "Market Value": "11406.97",
       "Local Currency": "USD",
       "Maturity": "07/15/2031"
     },
@@ -2112,7 +2112,7 @@
       "Weight": "0.000104",
       "Coupon": "3.5",
       "Par Value": "12406.06",
-      "Market Value": "11216.71",
+      "Market Value": "11226.85",
       "Local Currency": "USD",
       "Maturity": "09/20/2045"
     },
@@ -2123,7 +2123,7 @@
       "Weight": "0.000103",
       "Coupon": "4",
       "Par Value": "12018.32",
-      "Market Value": "11129.68",
+      "Market Value": "11147.89",
       "Local Currency": "USD",
       "Maturity": "05/01/2046"
     },
@@ -2134,7 +2134,7 @@
       "Weight": "0.000102",
       "Coupon": "4.5",
       "Par Value": "11312.46",
-      "Market Value": "10997.05",
+      "Market Value": "11004.29",
       "Local Currency": "USD",
       "Maturity": "05/01/2042"
     },
@@ -2145,7 +2145,7 @@
       "Weight": "0.000101",
       "Coupon": "3",
       "Par Value": "11187.19",
-      "Market Value": "10859.24",
+      "Market Value": "10861.87",
       "Local Currency": "USD",
       "Maturity": "09/01/2030"
     },
@@ -2156,7 +2156,7 @@
       "Weight": "0.000095",
       "Coupon": "5.5",
       "Par Value": "10190.93",
-      "Market Value": "10287.9",
+      "Market Value": "10292.68",
       "Local Currency": "USD",
       "Maturity": "05/01/2037"
     },
@@ -2167,7 +2167,7 @@
       "Weight": "0.000095",
       "Coupon": "3",
       "Par Value": "10510.28",
-      "Market Value": "10208.46",
+      "Market Value": "10211.09",
       "Local Currency": "USD",
       "Maturity": "12/01/2030"
     },
@@ -2178,7 +2178,7 @@
       "Weight": "0.000092",
       "Coupon": "4.5",
       "Par Value": "10176.64",
-      "Market Value": "9871.04",
+      "Market Value": "9871.78",
       "Local Currency": "USD",
       "Maturity": "06/15/2039"
     },
@@ -2189,7 +2189,7 @@
       "Weight": "0.000091",
       "Coupon": "5.5",
       "Par Value": "9686.17",
-      "Market Value": "9782.53",
+      "Market Value": "9783.55",
       "Local Currency": "USD",
       "Maturity": "08/15/2038"
     },
@@ -2200,7 +2200,7 @@
       "Weight": "0.00009",
       "Coupon": "4.5",
       "Par Value": "10002.22",
-      "Market Value": "9723.34",
+      "Market Value": "9729.74",
       "Local Currency": "USD",
       "Maturity": "03/01/2040"
     },
@@ -2211,7 +2211,7 @@
       "Weight": "0.000089",
       "Coupon": "3",
       "Par Value": "10160.37",
-      "Market Value": "9642.24",
+      "Market Value": "9651.18",
       "Local Currency": "USD",
       "Maturity": "05/01/2033"
     },
@@ -2222,7 +2222,7 @@
       "Weight": "0.000089",
       "Coupon": "3.5",
       "Par Value": "10679.88",
-      "Market Value": "9603.51",
+      "Market Value": "9608.25",
       "Local Currency": "USD",
       "Maturity": "04/01/2046"
     },
@@ -2233,7 +2233,7 @@
       "Weight": "0.000087",
       "Coupon": "5.5",
       "Par Value": "9262.4",
-      "Market Value": "9340.72",
+      "Market Value": "9343.16",
       "Local Currency": "USD",
       "Maturity": "10/01/2034"
     },
@@ -2244,7 +2244,7 @@
       "Weight": "0.000086",
       "Coupon": "6",
       "Par Value": "9074.41",
-      "Market Value": "9254.08",
+      "Market Value": "9253.94",
       "Local Currency": "USD",
       "Maturity": "05/01/2035"
     },
@@ -2255,7 +2255,7 @@
       "Weight": "0.000083",
       "Coupon": "4",
       "Par Value": "9435.93",
-      "Market Value": "8971.53",
+      "Market Value": "8973.71",
       "Local Currency": "USD",
       "Maturity": "06/15/2040"
     },
@@ -2266,7 +2266,7 @@
       "Weight": "0.000083",
       "Coupon": "5",
       "Par Value": "8958.87",
-      "Market Value": "8970.98",
+      "Market Value": "8967.59",
       "Local Currency": "USD",
       "Maturity": "10/01/2039"
     },
@@ -2277,7 +2277,7 @@
       "Weight": "0.000082",
       "Coupon": "3",
       "Par Value": "9233.87",
-      "Market Value": "8874",
+      "Market Value": "8876.6",
       "Local Currency": "USD",
       "Maturity": "02/01/2032"
     },
@@ -2288,7 +2288,7 @@
       "Weight": "0.00008",
       "Coupon": "3",
       "Par Value": "8883.04",
-      "Market Value": "8582.55",
+      "Market Value": "8584.05",
       "Local Currency": "USD",
       "Maturity": "03/01/2031"
     },
@@ -2299,7 +2299,7 @@
       "Weight": "0.000079",
       "Coupon": "4",
       "Par Value": "9190.22",
-      "Market Value": "8529.09",
+      "Market Value": "8536.71",
       "Local Currency": "USD",
       "Maturity": "06/20/2046"
     },
@@ -2310,7 +2310,7 @@
       "Weight": "0.000079",
       "Coupon": "4",
       "Par Value": "8976.47",
-      "Market Value": "8515.8",
+      "Market Value": "8517.75",
       "Local Currency": "USD",
       "Maturity": "10/15/2040"
     },
@@ -2321,7 +2321,7 @@
       "Weight": "0.000078",
       "Coupon": "3",
       "Par Value": "8704.93",
-      "Market Value": "8421.67",
+      "Market Value": "8423.07",
       "Local Currency": "USD",
       "Maturity": "02/01/2031"
     },
@@ -2332,7 +2332,7 @@
       "Weight": "0.000076",
       "Coupon": "6",
       "Par Value": "8032.77",
-      "Market Value": "8190.99",
+      "Market Value": "8190.86",
       "Local Currency": "USD",
       "Maturity": "06/01/2035"
     },
@@ -2343,7 +2343,7 @@
       "Weight": "0.000076",
       "Coupon": "2.5",
       "Par Value": "8323.5",
-      "Market Value": "8144.34",
+      "Market Value": "8146.18",
       "Local Currency": "USD",
       "Maturity": "09/01/2028"
     },
@@ -2351,10 +2351,10 @@
       "Name": "GNMA POOL 698340 GN 05/39 FIXED 5",
       "Identifier": "US36296QZD41",
       "SEDOL": "-",
-      "Weight": "0.000076",
+      "Weight": "0.000075",
       "Coupon": "5",
       "Par Value": "8217.59",
-      "Market Value": "8140.24",
+      "Market Value": "8141.13",
       "Local Currency": "USD",
       "Maturity": "05/15/2039"
     },
@@ -2365,7 +2365,7 @@
       "Weight": "0.000075",
       "Coupon": "3.5",
       "Par Value": "8917.12",
-      "Market Value": "8062.85",
+      "Market Value": "8070.12",
       "Local Currency": "USD",
       "Maturity": "09/20/2045"
     },
@@ -2376,7 +2376,7 @@
       "Weight": "0.000075",
       "Coupon": "3",
       "Par Value": "8425.43",
-      "Market Value": "8055.88",
+      "Market Value": "8058.15",
       "Local Currency": "USD",
       "Maturity": "08/01/2032"
     },
@@ -2387,7 +2387,7 @@
       "Weight": "0.000074",
       "Coupon": "2.5",
       "Par Value": "8143.44",
-      "Market Value": "8007.04",
+      "Market Value": "8008.2",
       "Local Currency": "USD",
       "Maturity": "03/01/2028"
     },
@@ -2398,7 +2398,7 @@
       "Weight": "0.000074",
       "Coupon": "4",
       "Par Value": "8518.52",
-      "Market Value": "7963.43",
+      "Market Value": "7970.16",
       "Local Currency": "USD",
       "Maturity": "12/01/2045"
     },
@@ -2409,7 +2409,7 @@
       "Weight": "0.000073",
       "Coupon": "5",
       "Par Value": "7908.34",
-      "Market Value": "7901.22",
+      "Market Value": "7905.08",
       "Local Currency": "USD",
       "Maturity": "04/01/2036"
     },
@@ -2417,10 +2417,10 @@
       "Name": "GNMA POOL 603786 GN 06/33 FIXED 5.5",
       "Identifier": "US36200KXP73",
       "SEDOL": "-",
-      "Weight": "0.000072",
+      "Weight": "0.000071",
       "Coupon": "5.5",
       "Par Value": "7678.12",
-      "Market Value": "7708.39",
+      "Market Value": "7708.7",
       "Local Currency": "USD",
       "Maturity": "06/15/2033"
     },
@@ -2431,7 +2431,7 @@
       "Weight": "0.00007",
       "Coupon": "3.5",
       "Par Value": "8371.65",
-      "Market Value": "7527.91",
+      "Market Value": "7531.63",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -2442,7 +2442,7 @@
       "Weight": "0.000069",
       "Coupon": "5",
       "Par Value": "7461.21",
-      "Market Value": "7445.39",
+      "Market Value": "7447.06",
       "Local Currency": "USD",
       "Maturity": "02/01/2035"
     },
@@ -2453,7 +2453,7 @@
       "Weight": "0.000069",
       "Coupon": "3.5",
       "Par Value": "7537.03",
-      "Market Value": "7425.81",
+      "Market Value": "7427.53",
       "Local Currency": "USD",
       "Maturity": "01/01/2029"
     },
@@ -2464,7 +2464,7 @@
       "Weight": "0.000068",
       "Coupon": "3",
       "Par Value": "7634.67",
-      "Market Value": "7364.47",
+      "Market Value": "7366.38",
       "Local Currency": "USD",
       "Maturity": "06/01/2031"
     },
@@ -2475,7 +2475,7 @@
       "Weight": "0.000067",
       "Coupon": "4",
       "Par Value": "7696.29",
-      "Market Value": "7267.29",
+      "Market Value": "7273.37",
       "Local Currency": "USD",
       "Maturity": "08/01/2041"
     },
@@ -2486,7 +2486,7 @@
       "Weight": "0.000066",
       "Coupon": "4.5",
       "Par Value": "7291.54",
-      "Market Value": "7072.76",
+      "Market Value": "7077.38",
       "Local Currency": "USD",
       "Maturity": "08/01/2041"
     },
@@ -2497,7 +2497,7 @@
       "Weight": "0.000065",
       "Coupon": "7",
       "Par Value": "7011.67",
-      "Market Value": "7049.95",
+      "Market Value": "7050.39",
       "Local Currency": "USD",
       "Maturity": "07/01/2029"
     },
@@ -2508,7 +2508,7 @@
       "Weight": "0.000065",
       "Coupon": "5.5",
       "Par Value": "6974.29",
-      "Market Value": "7040.12",
+      "Market Value": "7041.91",
       "Local Currency": "USD",
       "Maturity": "09/01/2040"
     },
@@ -2519,7 +2519,7 @@
       "Weight": "0.000064",
       "Coupon": "4",
       "Par Value": "7352.24",
-      "Market Value": "6871.14",
+      "Market Value": "6878.28",
       "Local Currency": "USD",
       "Maturity": "10/01/2044"
     },
@@ -2530,7 +2530,7 @@
       "Weight": "0.000062",
       "Coupon": "3",
       "Par Value": "6926.63",
-      "Market Value": "6724.07",
+      "Market Value": "6725.67",
       "Local Currency": "USD",
       "Maturity": "09/01/2030"
     },
@@ -2541,7 +2541,7 @@
       "Weight": "0.000062",
       "Coupon": "3.5",
       "Par Value": "7442.23",
-      "Market Value": "6718.91",
+      "Market Value": "6721.42",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -2552,7 +2552,7 @@
       "Weight": "0.000061",
       "Coupon": "4",
       "Par Value": "7140.5",
-      "Market Value": "6609.17",
+      "Market Value": "6614.12",
       "Local Currency": "USD",
       "Maturity": "08/01/2046"
     },
@@ -2563,20 +2563,9 @@
       "Weight": "0.000061",
       "Coupon": "6.5",
       "Par Value": "6353.08",
-      "Market Value": "6597.85",
+      "Market Value": "6597.6",
       "Local Currency": "USD",
       "Maturity": "10/01/2037"
-    },
-    {
-      "Name": "GNMA POOL 680678 GN 01/38 FIXED 6",
-      "Identifier": "US36295UFT34",
-      "SEDOL": "-",
-      "Weight": "0.00006",
-      "Coupon": "6",
-      "Par Value": "6342.41",
-      "Market Value": "6457.49",
-      "Local Currency": "USD",
-      "Maturity": "01/15/2038"
     },
     {
       "Name": "FNMA POOL AA4113 FN 07/39 FIXED 4.5",
@@ -2585,9 +2574,20 @@
       "Weight": "0.00006",
       "Coupon": "4.5",
       "Par Value": "6630.97",
-      "Market Value": "6454.34",
+      "Market Value": "6458.58",
       "Local Currency": "USD",
       "Maturity": "07/01/2039"
+    },
+    {
+      "Name": "GNMA POOL 680678 GN 01/38 FIXED 6",
+      "Identifier": "US36295UFT34",
+      "SEDOL": "-",
+      "Weight": "0.00006",
+      "Coupon": "6",
+      "Par Value": "6342.41",
+      "Market Value": "6458.34",
+      "Local Currency": "USD",
+      "Maturity": "01/15/2038"
     },
     {
       "Name": "FED HM LN PC POOL G02629 FG 01/37 FIXED 5.5",
@@ -2596,7 +2596,7 @@
       "Weight": "0.000059",
       "Coupon": "5.5",
       "Par Value": "6290.37",
-      "Market Value": "6358.46",
+      "Market Value": "6361.05",
       "Local Currency": "USD",
       "Maturity": "01/01/2037"
     },
@@ -2607,7 +2607,7 @@
       "Weight": "0.000057",
       "Coupon": "4",
       "Par Value": "6632.14",
-      "Market Value": "6139.41",
+      "Market Value": "6149.5",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -2618,7 +2618,7 @@
       "Weight": "0.000055",
       "Coupon": "3.5",
       "Par Value": "6605.94",
-      "Market Value": "5972.16",
+      "Market Value": "5974.39",
       "Local Currency": "USD",
       "Maturity": "02/01/2046"
     },
@@ -2629,7 +2629,7 @@
       "Weight": "0.000055",
       "Coupon": "4",
       "Par Value": "6441.48",
-      "Market Value": "5957.53",
+      "Market Value": "5967.27",
       "Local Currency": "USD",
       "Maturity": "03/01/2046"
     },
@@ -2640,7 +2640,7 @@
       "Weight": "0.000055",
       "Coupon": "3",
       "Par Value": "6609.97",
-      "Market Value": "5903.9",
+      "Market Value": "5910.34",
       "Local Currency": "USD",
       "Maturity": "02/01/2043"
     },
@@ -2648,10 +2648,10 @@
       "Name": "FNMA POOL AS4874 FN 04/30 FIXED 3",
       "Identifier": "US3138WEMY27",
       "SEDOL": "-",
-      "Weight": "0.000055",
+      "Weight": "0.000054",
       "Coupon": "3",
       "Par Value": "6037.19",
-      "Market Value": "5875.56",
+      "Market Value": "5876.53",
       "Local Currency": "USD",
       "Maturity": "04/01/2030"
     },
@@ -2662,7 +2662,7 @@
       "Weight": "0.000053",
       "Coupon": "3",
       "Par Value": "6494.9",
-      "Market Value": "5687.97",
+      "Market Value": "5691.43",
       "Local Currency": "USD",
       "Maturity": "11/01/2045"
     },
@@ -2673,7 +2673,7 @@
       "Weight": "0.000051",
       "Coupon": "6",
       "Par Value": "5350.48",
-      "Market Value": "5475.97",
+      "Market Value": "5476.76",
       "Local Currency": "USD",
       "Maturity": "08/15/2037"
     },
@@ -2684,7 +2684,7 @@
       "Weight": "0.00005",
       "Coupon": "2.5",
       "Par Value": "5522.38",
-      "Market Value": "5423.17",
+      "Market Value": "5424.18",
       "Local Currency": "USD",
       "Maturity": "07/01/2028"
     },
@@ -2695,7 +2695,7 @@
       "Weight": "0.00005",
       "Coupon": "5",
       "Par Value": "5446.68",
-      "Market Value": "5391.46",
+      "Market Value": "5391.84",
       "Local Currency": "USD",
       "Maturity": "05/15/2039"
     },
@@ -2706,7 +2706,7 @@
       "Weight": "0.000049",
       "Coupon": "4",
       "Par Value": "5675.39",
-      "Market Value": "5305.72",
+      "Market Value": "5310.21",
       "Local Currency": "USD",
       "Maturity": "01/01/2046"
     },
@@ -2717,7 +2717,7 @@
       "Weight": "0.000048",
       "Coupon": "3",
       "Par Value": "5434.4",
-      "Market Value": "5152.98",
+      "Market Value": "5157.84",
       "Local Currency": "USD",
       "Maturity": "05/01/2033"
     },
@@ -2728,7 +2728,7 @@
       "Weight": "0.000048",
       "Coupon": "6",
       "Par Value": "5111.02",
-      "Market Value": "5131.91",
+      "Market Value": "5131.68",
       "Local Currency": "USD",
       "Maturity": "09/15/2034"
     },
@@ -2739,7 +2739,7 @@
       "Weight": "0.000046",
       "Coupon": "3.3",
       "Par Value": "5000",
-      "Market Value": "4964.3",
+      "Market Value": "4966.05",
       "Local Currency": "USD",
       "Maturity": "04/01/2027"
     },
@@ -2750,7 +2750,7 @@
       "Weight": "0.000046",
       "Coupon": "3.5",
       "Par Value": "5064.66",
-      "Market Value": "4963.83",
+      "Market Value": "4964.54",
       "Local Currency": "USD",
       "Maturity": "10/01/2030"
     },
@@ -2761,7 +2761,7 @@
       "Weight": "0.000046",
       "Coupon": "3.5",
       "Par Value": "5470.99",
-      "Market Value": "4919.6",
+      "Market Value": "4922.02",
       "Local Currency": "USD",
       "Maturity": "07/01/2046"
     }

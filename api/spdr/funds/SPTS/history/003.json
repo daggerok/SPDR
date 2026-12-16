@@ -2,7 +2,7 @@
   "ticker": "SPTS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3784,
+  "totalRows": 3785,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "31-Dec-2018",
+      "NAV": "29.583092",
+      "Shares Outstanding": "31000000",
+      "Total Net Assets": "917075840.83"
+    },
     {
       "Date": "28-Dec-2018",
       "NAV": "29.557772",
@@ -6003,12 +6009,6 @@
       "NAV": "30.228522",
       "Shares Outstanding": "600000",
       "Total Net Assets": "18137113.14"
-    },
-    {
-      "Date": "09-Jan-2015",
-      "NAV": "30.194981",
-      "Shares Outstanding": "600000",
-      "Total Net Assets": "18116988.44"
     }
   ]
 }
