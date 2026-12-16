@@ -2,7 +2,7 @@
   "ticker": "MDY",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3996,
+  "totalRows": 3997,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "31-Dec-2018",
+      "NAV": "302.53996",
+      "Shares Outstanding": "55464422",
+      "Total Net Assets": "16780204026.44"
+    },
     {
       "Date": "28-Dec-2018",
       "NAV": "299.473782",
@@ -6003,12 +6009,6 @@
       "NAV": "261.936593",
       "Shares Outstanding": "57705129",
       "Total Net Assets": "15115084864.24"
-    },
-    {
-      "Date": "08-Jan-2015",
-      "NAV": "264.107013",
-      "Shares Outstanding": "58305129",
-      "Total Net Assets": "15398793452.18"
     }
   ]
 }

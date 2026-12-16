@@ -2,7 +2,7 @@
   "ticker": "XLE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5799,
+  "totalRows": 5800,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "15-Dec-2026",
+      "NAV": "56.933115",
+      "Shares Outstanding": "628098400",
+      "Total Net Assets": "35759598522.02"
+    },
     {
       "Date": "14-Dec-2026",
       "NAV": "58.289007",
@@ -6003,12 +6009,6 @@
       "NAV": "84.779442",
       "Shares Outstanding": "461624200",
       "Total Net Assets": "39136241919.32"
-    },
-    {
-      "Date": "19-Dec-2022",
-      "NAV": "83.540581",
-      "Shares Outstanding": "458524200",
-      "Total Net Assets": "38305378272.57"
     }
   ]
 }
