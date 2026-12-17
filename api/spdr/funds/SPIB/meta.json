@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$32.55",
-    "value": 32.55,
-    "asOfDate": "Dec 15 2026"
+    "display": "$32.48",
+    "value": 32.48,
+    "asOfDate": "Dec 16 2026"
   },
   "aum": {
-    "display": "$11,275.39 M",
-    "value": 11275390000,
-    "asOfDate": "Dec 15 2026"
+    "display": "$11,264.95 M",
+    "value": 11264950000,
+    "asOfDate": "Dec 16 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$32.55",
-    "premiumDiscount": "-0.02%"
+    "closePrice": "$32.48",
+    "premiumDiscount": "0.01%"
   },
   "inceptionDate": "Feb 10 2009",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 4.66,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 4.9,
+    "indicatedDividendYield": 4.91,
     "secYield": 5.7,
     "secYieldUnsubsidized": 5.7,
     "tr1yText": "0.23%",
@@ -108,7 +108,7 @@
     "cagr5yText": "1.78%",
     "cagr10yText": "2.86%",
     "siAnnText": "3.81%",
-    "indicatedDividendYieldText": "4.90%",
+    "indicatedDividendYieldText": "4.91%",
     "dividendYieldText": "4.66%",
     "secYieldText": "5.70%",
     "secYieldUnsubsidizedText": "5.70%",
@@ -1842,7 +1842,7 @@
     ]
   },
   "holdings": {
-    "totalRows": 5420,
+    "totalRows": 5427,
     "pageSize": 250,
     "pageCount": 22,
     "pages": [
@@ -1869,11 +1869,11 @@
       "./holdings/021.json",
       "./holdings/022.json"
     ],
-    "asOfDate": "15-Dec-2026",
+    "asOfDate": "16-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 4493,
+    "totalRows": 4494,
     "pageSize": 1000,
     "pageCount": 5,
     "pages": [
@@ -1885,12 +1885,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 490,
+    "totalRows": 491,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "15-Dec-2026"
+    "asOfDate": "16-Dec-2026"
   }
 }
