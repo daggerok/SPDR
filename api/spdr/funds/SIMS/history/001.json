@@ -2,7 +2,7 @@
   "ticker": "SIMS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2256,
+  "totalRows": 2257,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "17-Dec-2026",
+      "NAV": "42.822708",
+      "Shares Outstanding": "180000",
+      "Total Net Assets": "7708087.38"
+    },
     {
       "Date": "16-Dec-2026",
       "NAV": "41.808861",
@@ -6003,12 +6009,6 @@
       "NAV": "32.53124",
       "Shares Outstanding": "770000",
       "Total Net Assets": "25049054.92"
-    },
-    {
-      "Date": "21-Dec-2022",
-      "NAV": "33.255675",
-      "Shares Outstanding": "770000",
-      "Total Net Assets": "25606869.76"
     }
   ]
 }

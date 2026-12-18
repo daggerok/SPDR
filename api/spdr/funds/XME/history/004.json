@@ -2,7 +2,7 @@
   "ticker": "XME",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 5160,
+  "totalRows": 5161,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "13-Jan-2015",
+      "NAV": "28.502228",
+      "Shares Outstanding": "12200230",
+      "Total Net Assets": "347733735.64"
+    },
     {
       "Date": "12-Jan-2015",
       "NAV": "29.272178",
@@ -6003,12 +6009,6 @@
       "NAV": "68.277532",
       "Shares Outstanding": "17450230",
       "Total Net Assets": "1191458633.12"
-    },
-    {
-      "Date": "26-Jan-2011",
-      "NAV": "69.601828",
-      "Shares Outstanding": "17250230",
-      "Total Net Assets": "1200647542.88"
     }
   ]
 }

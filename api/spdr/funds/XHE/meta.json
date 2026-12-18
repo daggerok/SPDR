@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$94.15",
-    "value": 94.15,
-    "asOfDate": "Dec 16 2026"
+    "display": "$94.73",
+    "value": 94.73,
+    "asOfDate": "Dec 17 2026"
   },
   "aum": {
-    "display": "$211.84 M",
-    "value": 211840000,
-    "asOfDate": "Dec 16 2026"
+    "display": "$210.78 M",
+    "value": 210780000,
+    "asOfDate": "Dec 17 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$94.05",
-    "premiumDiscount": "-0.04%"
+    "closePrice": "$94.63",
+    "premiumDiscount": "0.03%"
   },
   "inceptionDate": "Jan 26 2011",
   "returns": {
@@ -640,27 +640,28 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "16-Dec-2026",
+    "asOfDate": "17-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 4000,
+    "totalRows": 4001,
     "pageSize": 1000,
-    "pageCount": 4,
+    "pageCount": 5,
     "pages": [
       "./history/001.json",
       "./history/002.json",
       "./history/003.json",
-      "./history/004.json"
+      "./history/004.json",
+      "./history/005.json"
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 491,
+    "totalRows": 492,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "16-Dec-2026"
+    "asOfDate": "17-Dec-2026"
   }
 }

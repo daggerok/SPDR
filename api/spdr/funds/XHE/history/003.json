@@ -2,7 +2,7 @@
   "ticker": "XHE",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4000,
+  "totalRows": 4001,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "03-Jan-2019",
+      "NAV": "66.675989",
+      "Shares Outstanding": "6950000",
+      "Total Net Assets": "463398126.15"
+    },
     {
       "Date": "02-Jan-2019",
       "NAV": "68.791634",
@@ -6003,12 +6009,6 @@
       "NAV": "88.428714",
       "Shares Outstanding": "450000",
       "Total Net Assets": "39792921.19"
-    },
-    {
-      "Date": "13-Jan-2015",
-      "NAV": "88.516158",
-      "Shares Outstanding": "450000",
-      "Total Net Assets": "39832271.08"
     }
   ]
 }

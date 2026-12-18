@@ -2,7 +2,7 @@
   "ticker": "HYMB",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 2136,
+  "totalRows": 2147,
   "headers": [
     "Name",
     "Identifier",
@@ -19,10 +19,10 @@
       "Name": "US DOLLAR",
       "Identifier": "-",
       "SEDOL": "-",
-      "Weight": "2.66",
+      "Weight": "2.05",
       "Coupon": "0",
-      "Par Value": "103231239.34",
-      "Market Value": "103231239",
+      "Par Value": "79446157.25",
+      "Market Value": "79446157",
       "Local Currency": "USD",
       "Maturity": "-"
     },
@@ -30,10 +30,10 @@
       "Name": "PRCGEN 5.000 07/01/58",
       "Identifier": "US74529JPX71",
       "SEDOL": "BJHMV19",
-      "Weight": "1.97",
+      "Weight": "1.98",
       "Coupon": "5",
-      "Par Value": "83406000",
-      "Market Value": "76313083",
+      "Par Value": "83906000",
+      "Market Value": "76856440",
       "Local Currency": "USD",
       "Maturity": "7/1/2058"
     },
@@ -44,7 +44,7 @@
       "Weight": "1.2",
       "Coupon": "4.78",
       "Par Value": "52413000",
-      "Market Value": "46374826",
+      "Market Value": "46519737",
       "Local Currency": "USD",
       "Maturity": "7/1/2058"
     },
@@ -52,10 +52,10 @@
       "Name": "BUCGEN 5.000 06/01/55",
       "Identifier": "US118217CZ97",
       "SEDOL": "BLP4RX5",
-      "Weight": "1.02",
+      "Weight": "1.01",
       "Coupon": "5",
       "Par Value": "56225000",
-      "Market Value": "39399670",
+      "Market Value": "39168050",
       "Local Currency": "USD",
       "Maturity": "6/1/2055"
     },
@@ -66,9 +66,20 @@
       "Weight": "0.63",
       "Coupon": "4",
       "Par Value": "29452612",
-      "Market Value": "24343642",
+      "Market Value": "24277869",
       "Local Currency": "USD",
       "Maturity": "7/1/2046"
+    },
+    {
+      "Name": "PRCGEN 4.750 07/01/53",
+      "Identifier": "US74529JPW98",
+      "SEDOL": "BJHMV08",
+      "Weight": "0.63",
+      "Coupon": "4.75",
+      "Par Value": "27250000",
+      "Market Value": "24467269",
+      "Local Currency": "USD",
+      "Maturity": "7/1/2053"
     },
     {
       "Name": "PRCGEN 4.329 07/01/40",
@@ -77,20 +88,9 @@
       "Weight": "0.54",
       "Coupon": "4.33",
       "Par Value": "22171000",
-      "Market Value": "21069361",
+      "Market Value": "21061970",
       "Local Currency": "USD",
       "Maturity": "7/1/2040"
-    },
-    {
-      "Name": "PRCGEN 4.750 07/01/53",
-      "Identifier": "US74529JPW98",
-      "SEDOL": "BJHMV08",
-      "Weight": "0.51",
-      "Coupon": "4.75",
-      "Par Value": "22250000",
-      "Market Value": "19943889",
-      "Local Currency": "USD",
-      "Maturity": "7/1/2053"
     },
     {
       "Name": "NYCDEV 5.000 11/15/44",
@@ -99,7 +99,7 @@
       "Weight": "0.47",
       "Coupon": "5",
       "Par Value": "18300000",
-      "Market Value": "18135165",
+      "Market Value": "18090777",
       "Local Currency": "USD",
       "Maturity": "11/15/2044"
     },
@@ -110,7 +110,7 @@
       "Weight": "0.46",
       "Coupon": "4",
       "Par Value": "20107000",
-      "Market Value": "17989408",
+      "Market Value": "17946212",
       "Local Currency": "USD",
       "Maturity": "7/1/2041"
     },
@@ -121,7 +121,7 @@
       "Weight": "0.44",
       "Coupon": "6",
       "Par Value": "17000000",
-      "Market Value": "17062000",
+      "Market Value": "17034647",
       "Local Currency": "USD",
       "Maturity": "12/1/2041"
     },
@@ -132,7 +132,7 @@
       "Weight": "0.4",
       "Coupon": "5",
       "Par Value": "14700000",
-      "Market Value": "15639014",
+      "Market Value": "15624642",
       "Local Currency": "USD",
       "Maturity": "10/1/2032"
     },
@@ -140,10 +140,10 @@
       "Name": "CHI 6.000 01/01/50",
       "Identifier": "US167486U724",
       "SEDOL": "-",
-      "Weight": "0.39",
+      "Weight": "0.38",
       "Coupon": "6",
       "Par Value": "15495000",
-      "Market Value": "14925798",
+      "Market Value": "14891292",
       "Local Currency": "USD",
       "Maturity": "1/1/2050"
     },
@@ -154,7 +154,7 @@
       "Weight": "0.34",
       "Coupon": "5",
       "Par Value": "14618000",
-      "Market Value": "13170355",
+      "Market Value": "13152644",
       "Local Currency": "USD",
       "Maturity": "6/30/2039"
     },
@@ -165,7 +165,7 @@
       "Weight": "0.34",
       "Coupon": "5",
       "Par Value": "13650000",
-      "Market Value": "13237546",
+      "Market Value": "13211945",
       "Local Currency": "USD",
       "Maturity": "10/1/2039"
     },
@@ -176,7 +176,7 @@
       "Weight": "0.33",
       "Coupon": "5.25",
       "Par Value": "12350000",
-      "Market Value": "12695910",
+      "Market Value": "12686115",
       "Local Currency": "USD",
       "Maturity": "1/1/2054"
     },
@@ -187,7 +187,7 @@
       "Weight": "0.32",
       "Coupon": "5.5",
       "Par Value": "13000000",
-      "Market Value": "12474344",
+      "Market Value": "12436204",
       "Local Currency": "USD",
       "Maturity": "2/15/2052"
     },
@@ -198,20 +198,9 @@
       "Weight": "0.29",
       "Coupon": "5.5",
       "Par Value": "10750000",
-      "Market Value": "11082126",
+      "Market Value": "11084184",
       "Local Currency": "USD",
       "Maturity": "11/1/2056"
-    },
-    {
-      "Name": "CASFIN 5.000 12/31/43",
-      "Identifier": "US13048VBY39",
-      "SEDOL": "-",
-      "Weight": "0.26",
-      "Coupon": "5",
-      "Par Value": "10445000",
-      "Market Value": "9908966",
-      "Local Currency": "USD",
-      "Maturity": "12/31/2043"
     },
     {
       "Name": "PRCUTL 5.000 07/01/47",
@@ -220,20 +209,20 @@
       "Weight": "0.26",
       "Coupon": "5",
       "Par Value": "10965000",
-      "Market Value": "10258014",
+      "Market Value": "10238880",
       "Local Currency": "USD",
       "Maturity": "7/1/2047"
     },
     {
-      "Name": "ATRTRN 6.000 01/01/66",
-      "Identifier": "US01065CAE30",
+      "Name": "CASFIN 5.000 12/31/43",
+      "Identifier": "US13048VBY39",
       "SEDOL": "-",
       "Weight": "0.25",
-      "Coupon": "6",
-      "Par Value": "9140000",
-      "Market Value": "9517949",
+      "Coupon": "5",
+      "Par Value": "10445000",
+      "Market Value": "9885259",
       "Local Currency": "USD",
-      "Maturity": "1/1/2066"
+      "Maturity": "12/31/2043"
     },
     {
       "Name": "CHIEDU 5.875 12/01/47",
@@ -242,7 +231,7 @@
       "Weight": "0.25",
       "Coupon": "5.88",
       "Par Value": "10225000",
-      "Market Value": "9565859",
+      "Market Value": "9543106",
       "Local Currency": "USD",
       "Maturity": "12/1/2047"
     },
@@ -253,7 +242,7 @@
       "Weight": "0.25",
       "Coupon": "6.62",
       "Par Value": "9500000",
-      "Market Value": "9799711",
+      "Market Value": "9794898",
       "Local Currency": "USD",
       "Maturity": "1/1/2045"
     },
@@ -264,20 +253,20 @@
       "Weight": "0.25",
       "Coupon": "5",
       "Par Value": "9410000",
-      "Market Value": "9528634",
+      "Market Value": "9520063",
       "Local Currency": "USD",
       "Maturity": "12/15/2032"
     },
     {
-      "Name": "JEFUTL 5.250 10/01/43",
-      "Identifier": "US472682ZN67",
+      "Name": "ATRTRN 6.000 01/01/66",
+      "Identifier": "US01065CAE30",
       "SEDOL": "-",
       "Weight": "0.24",
-      "Coupon": "5.25",
-      "Par Value": "8950000",
-      "Market Value": "9115470",
+      "Coupon": "6",
+      "Par Value": "9140000",
+      "Market Value": "9450017",
       "Local Currency": "USD",
-      "Maturity": "10/1/2043"
+      "Maturity": "1/1/2066"
     },
     {
       "Name": "NCSTRN 5.000 01/01/58",
@@ -286,9 +275,20 @@
       "Weight": "0.24",
       "Coupon": "5",
       "Par Value": "9535000",
-      "Market Value": "9254521",
+      "Market Value": "9224486",
       "Local Currency": "USD",
       "Maturity": "1/1/2058"
+    },
+    {
+      "Name": "JEFUTL 5.250 10/01/43",
+      "Identifier": "US472682ZN67",
+      "SEDOL": "-",
+      "Weight": "0.23",
+      "Coupon": "5.25",
+      "Par Value": "8950000",
+      "Market Value": "9105482",
+      "Local Currency": "USD",
+      "Maturity": "10/1/2043"
     },
     {
       "Name": "TOBGEN 5.000 06/01/46",
@@ -297,7 +297,7 @@
       "Weight": "0.23",
       "Coupon": "5",
       "Par Value": "9280000",
-      "Market Value": "8895491",
+      "Market Value": "8876322",
       "Local Currency": "USD",
       "Maturity": "6/1/2046"
     },
@@ -308,7 +308,7 @@
       "Weight": "0.22",
       "Coupon": "12",
       "Par Value": "11840000",
-      "Market Value": "8370880",
+      "Market Value": "8374827",
       "Local Currency": "USD",
       "Maturity": "1/1/2065"
     },
@@ -319,20 +319,9 @@
       "Weight": "0.22",
       "Coupon": "5.25",
       "Par Value": "8800000",
-      "Market Value": "8498878",
+      "Market Value": "8468175",
       "Local Currency": "USD",
       "Maturity": "12/1/2056"
-    },
-    {
-      "Name": "GLDGEN 0.000 06/01/66",
-      "Identifier": "US38122NB843",
-      "SEDOL": "-",
-      "Weight": "0.22",
-      "Coupon": "0",
-      "Par Value": "101200000",
-      "Market Value": "8362702",
-      "Local Currency": "USD",
-      "Maturity": "6/1/2066"
     },
     {
       "Name": "PRC 5.625 07/01/29",
@@ -341,7 +330,7 @@
       "Weight": "0.22",
       "Coupon": "5.62",
       "Par Value": "8000000",
-      "Market Value": "8439720",
+      "Market Value": "8442323",
       "Local Currency": "USD",
       "Maturity": "7/1/2029"
     },
@@ -352,7 +341,7 @@
       "Weight": "0.22",
       "Coupon": "5.75",
       "Par Value": "8000000",
-      "Market Value": "8652632",
+      "Market Value": "8628164",
       "Local Currency": "USD",
       "Maturity": "7/1/2031"
     },
@@ -363,7 +352,7 @@
       "Weight": "0.21",
       "Coupon": "5.5",
       "Par Value": "8275000",
-      "Market Value": "8313786",
+      "Market Value": "8285455",
       "Local Currency": "USD",
       "Maturity": "1/1/2061"
     },
@@ -374,7 +363,7 @@
       "Weight": "0.21",
       "Coupon": "5",
       "Par Value": "8000000",
-      "Market Value": "8072891",
+      "Market Value": "8065488",
       "Local Currency": "USD",
       "Maturity": "6/1/2055"
     },
@@ -385,7 +374,7 @@
       "Weight": "0.21",
       "Coupon": "4",
       "Par Value": "8180000",
-      "Market Value": "8213141",
+      "Market Value": "8217646",
       "Local Currency": "USD",
       "Maturity": "7/15/2029"
     },
@@ -396,7 +385,7 @@
       "Weight": "0.21",
       "Coupon": "5",
       "Par Value": "8250000",
-      "Market Value": "8084950",
+      "Market Value": "8079769",
       "Local Currency": "USD",
       "Maturity": "12/1/2031"
     },
@@ -407,9 +396,20 @@
       "Weight": "0.21",
       "Coupon": "0",
       "Par Value": "13475000",
-      "Market Value": "8195403",
+      "Market Value": "8184152",
       "Local Currency": "USD",
       "Maturity": "12/1/2033"
+    },
+    {
+      "Name": "GLDGEN 0.000 06/01/66",
+      "Identifier": "US38122NB843",
+      "SEDOL": "-",
+      "Weight": "0.21",
+      "Coupon": "0",
+      "Par Value": "101200000",
+      "Market Value": "8237265",
+      "Local Currency": "USD",
+      "Maturity": "6/1/2066"
     },
     {
       "Name": "MPNFAC 5.000 06/15/50",
@@ -418,7 +418,7 @@
       "Weight": "0.21",
       "Coupon": "5",
       "Par Value": "9000000",
-      "Market Value": "8328922",
+      "Market Value": "8222327",
       "Local Currency": "USD",
       "Maturity": "6/15/2050"
     },
@@ -429,7 +429,7 @@
       "Weight": "0.21",
       "Coupon": "5",
       "Par Value": "9130000",
-      "Market Value": "8196676",
+      "Market Value": "8170222",
       "Local Currency": "USD",
       "Maturity": "6/15/2057"
     },
@@ -440,7 +440,7 @@
       "Weight": "0.21",
       "Coupon": "4",
       "Par Value": "8384000",
-      "Market Value": "8106022",
+      "Market Value": "8094208",
       "Local Currency": "USD",
       "Maturity": "7/1/2035"
     },
@@ -451,7 +451,7 @@
       "Weight": "0.21",
       "Coupon": "5",
       "Par Value": "8375000",
-      "Market Value": "8281393",
+      "Market Value": "8263670",
       "Local Currency": "USD",
       "Maturity": "6/1/2041"
     },
@@ -462,9 +462,20 @@
       "Weight": "0.21",
       "Coupon": "5",
       "Par Value": "8130000",
-      "Market Value": "8105478",
+      "Market Value": "8051420",
       "Local Currency": "USD",
       "Maturity": "12/1/2037"
+    },
+    {
+      "Name": "ARSDEV 5.450 09/01/52",
+      "Identifier": "US04110FAA30",
+      "SEDOL": "-",
+      "Weight": "0.2",
+      "Coupon": "5.45",
+      "Par Value": "8270000",
+      "Market Value": "7849490",
+      "Local Currency": "USD",
+      "Maturity": "9/1/2052"
     },
     {
       "Name": "CASGEN 5.250 12/01/44",
@@ -473,7 +484,7 @@
       "Weight": "0.2",
       "Coupon": "5.25",
       "Par Value": "8045000",
-      "Market Value": "7920431",
+      "Market Value": "7899519",
       "Local Currency": "USD",
       "Maturity": "12/1/2044"
     },
@@ -484,7 +495,7 @@
       "Weight": "0.2",
       "Coupon": "4",
       "Par Value": "9710000",
-      "Market Value": "7646514",
+      "Market Value": "7802306",
       "Local Currency": "USD",
       "Maturity": "10/1/2052"
     },
@@ -495,7 +506,7 @@
       "Weight": "0.2",
       "Coupon": "5",
       "Par Value": "7665000",
-      "Market Value": "7696592",
+      "Market Value": "7686833",
       "Local Currency": "USD",
       "Maturity": "9/1/2035"
     },
@@ -506,7 +517,7 @@
       "Weight": "0.2",
       "Coupon": "4",
       "Par Value": "8287000",
-      "Market Value": "7838091",
+      "Market Value": "7824832",
       "Local Currency": "USD",
       "Maturity": "7/1/2037"
     },
@@ -517,7 +528,7 @@
       "Weight": "0.2",
       "Coupon": "5",
       "Par Value": "7460000",
-      "Market Value": "7685326",
+      "Market Value": "7684215",
       "Local Currency": "USD",
       "Maturity": "7/1/2029"
     },
@@ -528,7 +539,7 @@
       "Weight": "0.2",
       "Coupon": "6.1",
       "Par Value": "7395000",
-      "Market Value": "7818924",
+      "Market Value": "7813951",
       "Local Currency": "USD",
       "Maturity": "12/1/2040"
     },
@@ -539,7 +550,7 @@
       "Weight": "0.19",
       "Coupon": "5",
       "Par Value": "7390000",
-      "Market Value": "7268842",
+      "Market Value": "7251782",
       "Local Currency": "USD",
       "Maturity": "5/1/2042"
     },
@@ -550,7 +561,7 @@
       "Weight": "0.19",
       "Coupon": "0",
       "Par Value": "20709607",
-      "Market Value": "7269151",
+      "Market Value": "7267105",
       "Local Currency": "USD",
       "Maturity": "12/15/2041"
     },
@@ -561,7 +572,7 @@
       "Weight": "0.19",
       "Coupon": "4.33",
       "Par Value": "7741000",
-      "Market Value": "7345704",
+      "Market Value": "7353782",
       "Local Currency": "USD",
       "Maturity": "7/1/2040"
     },
@@ -572,7 +583,7 @@
       "Weight": "0.18",
       "Coupon": "5",
       "Par Value": "7300000",
-      "Market Value": "6898375",
+      "Market Value": "6879933",
       "Local Currency": "USD",
       "Maturity": "1/1/2050"
     },
@@ -583,7 +594,7 @@
       "Weight": "0.18",
       "Coupon": "5",
       "Par Value": "8215000",
-      "Market Value": "6962970",
+      "Market Value": "6940473",
       "Local Currency": "USD",
       "Maturity": "7/1/2061"
     },
@@ -594,9 +605,20 @@
       "Weight": "0.18",
       "Coupon": "5.5",
       "Par Value": "6700000",
-      "Market Value": "6920996",
+      "Market Value": "6908215",
       "Local Currency": "USD",
       "Maturity": "7/15/2037"
+    },
+    {
+      "Name": "MPNFAC 0.000 12/15/33",
+      "Identifier": "US592247K338",
+      "SEDOL": "-",
+      "Weight": "0.18",
+      "Coupon": "0",
+      "Par Value": "9335000",
+      "Market Value": "7023297",
+      "Local Currency": "USD",
+      "Maturity": "12/15/2033"
     },
     {
       "Name": "PUBFIN 7.000 12/01/50",
@@ -616,7 +638,7 @@
       "Weight": "0.18",
       "Coupon": "5.5",
       "Par Value": "6715000",
-      "Market Value": "6919206",
+      "Market Value": "6915024",
       "Local Currency": "USD",
       "Maturity": "10/1/2053"
     },
@@ -627,7 +649,7 @@
       "Weight": "0.18",
       "Coupon": "5",
       "Par Value": "9040000",
-      "Market Value": "7050792",
+      "Market Value": "7036748",
       "Local Currency": "USD",
       "Maturity": "6/1/2047"
     },
@@ -638,7 +660,7 @@
       "Weight": "0.17",
       "Coupon": "6.25",
       "Par Value": "6680000",
-      "Market Value": "6449395",
+      "Market Value": "6433582",
       "Local Currency": "USD",
       "Maturity": "12/1/2050"
     },
@@ -649,7 +671,7 @@
       "Weight": "0.17",
       "Coupon": "0",
       "Par Value": "175000000",
-      "Market Value": "6579860",
+      "Market Value": "6506430",
       "Local Currency": "USD",
       "Maturity": "5/15/2057"
     },
@@ -660,7 +682,7 @@
       "Weight": "0.17",
       "Coupon": "5.25",
       "Par Value": "7500000",
-      "Market Value": "6567966",
+      "Market Value": "6560459",
       "Local Currency": "USD",
       "Maturity": "12/1/2058"
     },
@@ -671,7 +693,7 @@
       "Weight": "0.17",
       "Coupon": "5.5",
       "Par Value": "6200000",
-      "Market Value": "6429638",
+      "Market Value": "6421881",
       "Local Currency": "USD",
       "Maturity": "7/15/2036"
     },
@@ -682,7 +704,7 @@
       "Weight": "0.17",
       "Coupon": "6.25",
       "Par Value": "6425000",
-      "Market Value": "6661101",
+      "Market Value": "6652958",
       "Local Currency": "USD",
       "Maturity": "7/15/2046"
     },
@@ -693,7 +715,7 @@
       "Weight": "0.17",
       "Coupon": "5.25",
       "Par Value": "7000000",
-      "Market Value": "6706501",
+      "Market Value": "6736954",
       "Local Currency": "USD",
       "Maturity": "10/1/2049"
     },
@@ -704,9 +726,20 @@
       "Weight": "0.17",
       "Coupon": "5.25",
       "Par Value": "6510000",
-      "Market Value": "6677217",
+      "Market Value": "6700747",
       "Local Currency": "USD",
       "Maturity": "6/1/2055"
+    },
+    {
+      "Name": "MMVDEV 6.000 06/15/54",
+      "Identifier": "US59561UAD28",
+      "SEDOL": "-",
+      "Weight": "0.17",
+      "Coupon": "6",
+      "Par Value": "6750000",
+      "Market Value": "6524896",
+      "Local Currency": "USD",
+      "Maturity": "6/15/2054"
     },
     {
       "Name": "PRCGEN 0.000 07/01/46",
@@ -715,20 +748,9 @@
       "Weight": "0.17",
       "Coupon": "0",
       "Par Value": "19655000",
-      "Market Value": "6581510",
+      "Market Value": "6553630",
       "Local Currency": "USD",
       "Maturity": "7/1/2046"
-    },
-    {
-      "Name": "TUSDEV 5.250 05/01/44",
-      "Identifier": "US90068FAZ99",
-      "SEDOL": "-",
-      "Weight": "0.17",
-      "Coupon": "5.25",
-      "Par Value": "7045474.51",
-      "Market Value": "6407479",
-      "Local Currency": "USD",
-      "Maturity": "5/1/2044"
     },
     {
       "Name": "BRKDEV 5.000 07/15/42",
@@ -737,7 +759,7 @@
       "Weight": "0.16",
       "Coupon": "5",
       "Par Value": "6250000",
-      "Market Value": "6210527",
+      "Market Value": "6196994",
       "Local Currency": "USD",
       "Maturity": "7/15/2042"
     },
@@ -748,7 +770,7 @@
       "Weight": "0.16",
       "Coupon": "6.5",
       "Par Value": "6930000",
-      "Market Value": "6291738",
+      "Market Value": "6277092",
       "Local Currency": "USD",
       "Maturity": "6/1/2054"
     },
@@ -759,7 +781,7 @@
       "Weight": "0.16",
       "Coupon": "5",
       "Par Value": "6015000",
-      "Market Value": "6052600",
+      "Market Value": "6044690",
       "Local Currency": "USD",
       "Maturity": "3/1/2036"
     },
@@ -770,7 +792,7 @@
       "Weight": "0.16",
       "Coupon": "3.8",
       "Par Value": "6000000",
-      "Market Value": "6098806",
+      "Market Value": "6099270",
       "Local Currency": "USD",
       "Maturity": "12/1/2035"
     },
@@ -781,7 +803,7 @@
       "Weight": "0.16",
       "Coupon": "4.38",
       "Par Value": "6500000",
-      "Market Value": "6312745",
+      "Market Value": "6307302",
       "Local Currency": "USD",
       "Maturity": "10/1/2054"
     },
@@ -792,7 +814,7 @@
       "Weight": "0.16",
       "Coupon": "4.1",
       "Par Value": "5925000",
-      "Market Value": "6028083",
+      "Market Value": "6023211",
       "Local Currency": "USD",
       "Maturity": "6/1/2029"
     },
@@ -803,7 +825,7 @@
       "Weight": "0.16",
       "Coupon": "4",
       "Par Value": "7305000",
-      "Market Value": "6328019",
+      "Market Value": "6313031",
       "Local Currency": "USD",
       "Maturity": "7/1/2042"
     },
@@ -814,9 +836,20 @@
       "Weight": "0.16",
       "Coupon": "5.5",
       "Par Value": "6000000",
-      "Market Value": "6150836",
+      "Market Value": "6147396",
       "Local Currency": "USD",
       "Maturity": "8/1/2052"
+    },
+    {
+      "Name": "TUSDEV 5.250 05/01/44",
+      "Identifier": "US90068FAZ99",
+      "SEDOL": "-",
+      "Weight": "0.16",
+      "Coupon": "5.25",
+      "Par Value": "7045474.51",
+      "Market Value": "6393161",
+      "Local Currency": "USD",
+      "Maturity": "5/1/2044"
     },
     {
       "Name": "WASFAC 5.000 07/01/43",
@@ -825,7 +858,7 @@
       "Weight": "0.16",
       "Coupon": "5",
       "Par Value": "6000000",
-      "Market Value": "6048696",
+      "Market Value": "6035174",
       "Local Currency": "USD",
       "Maturity": "7/1/2043"
     },
@@ -836,20 +869,9 @@
       "Weight": "0.16",
       "Coupon": "3.5",
       "Par Value": "7667615.98",
-      "Market Value": "6377327",
+      "Market Value": "6359858",
       "Local Currency": "USD",
       "Maturity": "12/20/2035"
-    },
-    {
-      "Name": "ARSDEV 5.450 09/01/52",
-      "Identifier": "US04110FAA30",
-      "SEDOL": "-",
-      "Weight": "0.15",
-      "Coupon": "5.45",
-      "Par Value": "6270000",
-      "Market Value": "5987530",
-      "Local Currency": "USD",
-      "Maturity": "9/1/2052"
     },
     {
       "Name": "ARSDEV 7.000 07/01/48",
@@ -858,7 +880,7 @@
       "Weight": "0.15",
       "Coupon": "7",
       "Par Value": "5500000",
-      "Market Value": "5864272",
+      "Market Value": "5851374",
       "Local Currency": "USD",
       "Maturity": "7/1/2048"
     },
@@ -869,7 +891,7 @@
       "Weight": "0.15",
       "Coupon": "5.75",
       "Par Value": "5690000",
-      "Market Value": "5676437",
+      "Market Value": "5712682",
       "Local Currency": "USD",
       "Maturity": "10/1/2049"
     },
@@ -880,7 +902,7 @@
       "Weight": "0.15",
       "Coupon": "6.5",
       "Par Value": "5000000",
-      "Market Value": "5697868",
+      "Market Value": "5687608",
       "Local Currency": "USD",
       "Maturity": "11/1/2039"
     },
@@ -891,7 +913,7 @@
       "Weight": "0.15",
       "Coupon": "5.25",
       "Par Value": "5500000",
-      "Market Value": "5637326",
+      "Market Value": "5631847",
       "Local Currency": "USD",
       "Maturity": "3/1/2055"
     },
@@ -902,7 +924,7 @@
       "Weight": "0.15",
       "Coupon": "5",
       "Par Value": "6270000",
-      "Market Value": "5852601",
+      "Market Value": "5854200",
       "Local Currency": "USD",
       "Maturity": "6/1/2046"
     },
@@ -913,7 +935,7 @@
       "Weight": "0.14",
       "Coupon": "3",
       "Par Value": "8000000",
-      "Market Value": "5357197",
+      "Market Value": "5341449",
       "Local Currency": "USD",
       "Maturity": "6/1/2047"
     },
@@ -924,7 +946,7 @@
       "Weight": "0.14",
       "Coupon": "6",
       "Par Value": "5000000",
-      "Market Value": "5312956",
+      "Market Value": "5307484",
       "Local Currency": "USD",
       "Maturity": "1/1/2046"
     },
@@ -935,7 +957,7 @@
       "Weight": "0.14",
       "Coupon": "6",
       "Par Value": "5600000",
-      "Market Value": "5257535",
+      "Market Value": "5245043",
       "Local Currency": "USD",
       "Maturity": "12/1/2049"
     },
@@ -946,7 +968,7 @@
       "Weight": "0.14",
       "Coupon": "8.5",
       "Par Value": "5000000",
-      "Market Value": "5499297",
+      "Market Value": "5490268",
       "Local Currency": "USD",
       "Maturity": "2/1/2059"
     },
@@ -957,7 +979,7 @@
       "Weight": "0.14",
       "Coupon": "0",
       "Par Value": "25000000",
-      "Market Value": "5367340",
+      "Market Value": "5328435",
       "Local Currency": "USD",
       "Maturity": "6/15/2046"
     },
@@ -968,7 +990,7 @@
       "Weight": "0.14",
       "Coupon": "4.55",
       "Par Value": "5610000",
-      "Market Value": "5342786",
+      "Market Value": "5336826",
       "Local Currency": "USD",
       "Maturity": "6/1/2046"
     },
@@ -979,20 +1001,9 @@
       "Weight": "0.14",
       "Coupon": "5",
       "Par Value": "5415000",
-      "Market Value": "5409182",
+      "Market Value": "5402731",
       "Local Currency": "USD",
       "Maturity": "6/1/2034"
-    },
-    {
-      "Name": "MMVDEV 6.000 06/15/54",
-      "Identifier": "US59561UAD28",
-      "SEDOL": "-",
-      "Weight": "0.14",
-      "Coupon": "6",
-      "Par Value": "5750000",
-      "Market Value": "5571854",
-      "Local Currency": "USD",
-      "Maturity": "6/15/2054"
     },
     {
       "Name": "MTATRN 4.000 11/15/42",
@@ -1001,20 +1012,9 @@
       "Weight": "0.14",
       "Coupon": "4",
       "Par Value": "6120000",
-      "Market Value": "5447715",
+      "Market Value": "5434965",
       "Local Currency": "USD",
       "Maturity": "11/15/2042"
-    },
-    {
-      "Name": "OKSMED 5.500 08/15/57",
-      "Identifier": "US67884XCN57",
-      "SEDOL": "-",
-      "Weight": "0.14",
-      "Coupon": "5.5",
-      "Par Value": "5500000",
-      "Market Value": "5262862",
-      "Local Currency": "USD",
-      "Maturity": "8/15/2057"
     },
     {
       "Name": "PHOEDU 5.000 07/01/41",
@@ -1023,7 +1023,7 @@
       "Weight": "0.14",
       "Coupon": "5",
       "Par Value": "5685000",
-      "Market Value": "5452889",
+      "Market Value": "5441490",
       "Local Currency": "USD",
       "Maturity": "7/1/2041"
     },
@@ -1034,7 +1034,7 @@
       "Weight": "0.14",
       "Coupon": "5",
       "Par Value": "5950000",
-      "Market Value": "5443323",
+      "Market Value": "5431167",
       "Local Currency": "USD",
       "Maturity": "6/1/2048"
     },
@@ -1045,7 +1045,7 @@
       "Weight": "0.14",
       "Coupon": "6.62",
       "Par Value": "5110000",
-      "Market Value": "5330351",
+      "Market Value": "5324648",
       "Local Currency": "USD",
       "Maturity": "9/1/2047"
     },
@@ -1056,7 +1056,7 @@
       "Weight": "0.14",
       "Coupon": "5",
       "Par Value": "6750000",
-      "Market Value": "5482615",
+      "Market Value": "5465605",
       "Local Currency": "USD",
       "Maturity": "6/1/2053"
     },
@@ -1067,7 +1067,7 @@
       "Weight": "0.14",
       "Coupon": "4.62",
       "Par Value": "5515000",
-      "Market Value": "5526185",
+      "Market Value": "5521213",
       "Local Currency": "USD",
       "Maturity": "4/15/2055"
     },
@@ -1078,7 +1078,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5190000",
-      "Market Value": "5076088",
+      "Market Value": "5062786",
       "Local Currency": "USD",
       "Maturity": "9/1/2044"
     },
@@ -1089,7 +1089,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "5000000",
-      "Market Value": "4949876",
+      "Market Value": "4933937",
       "Local Currency": "USD",
       "Maturity": "12/1/2052"
     },
@@ -1100,7 +1100,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "4935894",
+      "Market Value": "4929648",
       "Local Currency": "USD",
       "Maturity": "10/1/2035"
     },
@@ -1111,7 +1111,7 @@
       "Weight": "0.13",
       "Coupon": "5.25",
       "Par Value": "5000000",
-      "Market Value": "4936572",
+      "Market Value": "4910512",
       "Local Currency": "USD",
       "Maturity": "5/1/2056"
     },
@@ -1122,7 +1122,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "4936881",
+      "Market Value": "4924331",
       "Local Currency": "USD",
       "Maturity": "12/1/2041"
     },
@@ -1133,7 +1133,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "6236532.13",
-      "Market Value": "4972379",
+      "Market Value": "4961309",
       "Local Currency": "USD",
       "Maturity": "3/20/2033"
     },
@@ -1144,7 +1144,7 @@
       "Weight": "0.13",
       "Coupon": "6.5",
       "Par Value": "4740000",
-      "Market Value": "4977056",
+      "Market Value": "4971555",
       "Local Currency": "USD",
       "Maturity": "3/1/2045"
     },
@@ -1155,7 +1155,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "5151594",
+      "Market Value": "5147119",
       "Local Currency": "USD",
       "Maturity": "5/1/2054"
     },
@@ -1166,7 +1166,7 @@
       "Weight": "0.13",
       "Coupon": "5.5",
       "Par Value": "5000000",
-      "Market Value": "5155123",
+      "Market Value": "5153992",
       "Local Currency": "USD",
       "Maturity": "5/1/2054"
     },
@@ -1177,7 +1177,7 @@
       "Weight": "0.13",
       "Coupon": "0",
       "Par Value": "5350000",
-      "Market Value": "5130833",
+      "Market Value": "5131413",
       "Local Currency": "USD",
       "Maturity": "12/1/2027"
     },
@@ -1188,7 +1188,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "6750000",
-      "Market Value": "4955552",
+      "Market Value": "4942544",
       "Local Currency": "USD",
       "Maturity": "12/1/2047"
     },
@@ -1199,7 +1199,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5080000",
-      "Market Value": "4868696",
+      "Market Value": "4862633",
       "Local Currency": "USD",
       "Maturity": "12/1/2034"
     },
@@ -1210,7 +1210,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5675000",
-      "Market Value": "4903936",
+      "Market Value": "4894248",
       "Local Currency": "USD",
       "Maturity": "12/1/2042"
     },
@@ -1221,7 +1221,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "5191042",
+      "Market Value": "5182988",
       "Local Currency": "USD",
       "Maturity": "1/1/2042"
     },
@@ -1232,7 +1232,7 @@
       "Weight": "0.13",
       "Coupon": "6.88",
       "Par Value": "4775000",
-      "Market Value": "4986390",
+      "Market Value": "4980144",
       "Local Currency": "USD",
       "Maturity": "2/1/2059"
     },
@@ -1243,7 +1243,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "5023968",
+      "Market Value": "5018804",
       "Local Currency": "USD",
       "Maturity": "9/1/2033"
     },
@@ -1265,7 +1265,7 @@
       "Weight": "0.13",
       "Coupon": "6",
       "Par Value": "5000000",
-      "Market Value": "5051219",
+      "Market Value": "5041392",
       "Local Currency": "USD",
       "Maturity": "7/1/2045"
     },
@@ -1276,7 +1276,7 @@
       "Weight": "0.13",
       "Coupon": "5.25",
       "Par Value": "5565000",
-      "Market Value": "5108231",
+      "Market Value": "5095850",
       "Local Currency": "USD",
       "Maturity": "12/1/2044"
     },
@@ -1287,7 +1287,7 @@
       "Weight": "0.13",
       "Coupon": "4.05",
       "Par Value": "5000000",
-      "Market Value": "4950118",
+      "Market Value": "4944386",
       "Local Currency": "USD",
       "Maturity": "11/1/2050"
     },
@@ -1298,7 +1298,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "5270000",
-      "Market Value": "5045273",
+      "Market Value": "5036508",
       "Local Currency": "USD",
       "Maturity": "3/1/2037"
     },
@@ -1309,7 +1309,7 @@
       "Weight": "0.13",
       "Coupon": "4.5",
       "Par Value": "5100000",
-      "Market Value": "4894681",
+      "Market Value": "4883218",
       "Local Currency": "USD",
       "Maturity": "5/1/2039"
     },
@@ -1320,7 +1320,7 @@
       "Weight": "0.13",
       "Coupon": "5.25",
       "Par Value": "5000000",
-      "Market Value": "5163652",
+      "Market Value": "5156955",
       "Local Currency": "USD",
       "Maturity": "7/15/2034"
     },
@@ -1331,20 +1331,9 @@
       "Weight": "0.13",
       "Coupon": "5.5",
       "Par Value": "4825000",
-      "Market Value": "5032389",
+      "Market Value": "5026231",
       "Local Currency": "USD",
       "Maturity": "7/15/2035"
-    },
-    {
-      "Name": "ILS 4.250 05/01/46",
-      "Identifier": "US452153KD01",
-      "SEDOL": "-",
-      "Weight": "0.13",
-      "Coupon": "4.25",
-      "Par Value": "5750000",
-      "Market Value": "4958630",
-      "Local Currency": "USD",
-      "Maturity": "5/1/2046"
     },
     {
       "Name": "MASDEV 5.000 07/01/44",
@@ -1353,7 +1342,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5150000",
-      "Market Value": "4947568",
+      "Market Value": "4934957",
       "Local Currency": "USD",
       "Maturity": "7/1/2044"
     },
@@ -1364,7 +1353,7 @@
       "Weight": "0.13",
       "Coupon": "5.5",
       "Par Value": "5230000",
-      "Market Value": "5158358",
+      "Market Value": "5143032",
       "Local Currency": "USD",
       "Maturity": "8/15/2050"
     },
@@ -1375,7 +1364,7 @@
       "Weight": "0.13",
       "Coupon": "5.38",
       "Par Value": "5100000",
-      "Market Value": "5158648",
+      "Market Value": "5159705",
       "Local Currency": "USD",
       "Maturity": "7/1/2065"
     },
@@ -1386,7 +1375,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "6000000",
-      "Market Value": "4991421",
+      "Market Value": "4979069",
       "Local Currency": "USD",
       "Maturity": "6/1/2049"
     },
@@ -1397,7 +1386,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "5675000",
-      "Market Value": "5075173",
+      "Market Value": "5063089",
       "Local Currency": "USD",
       "Maturity": "12/1/2040"
     },
@@ -1408,9 +1397,20 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5755000",
-      "Market Value": "5011367",
+      "Market Value": "4999036",
       "Local Currency": "USD",
       "Maturity": "7/1/2049"
+    },
+    {
+      "Name": "OKSMED 5.500 08/15/57",
+      "Identifier": "US67884XCN57",
+      "SEDOL": "-",
+      "Weight": "0.13",
+      "Coupon": "5.5",
+      "Par Value": "5500000",
+      "Market Value": "5230135",
+      "Local Currency": "USD",
+      "Maturity": "8/15/2057"
     },
     {
       "Name": "PALMED 7.000 11/15/56",
@@ -1419,20 +1419,9 @@
       "Weight": "0.13",
       "Coupon": "7",
       "Par Value": "5000000",
-      "Market Value": "4885318",
+      "Market Value": "4873276",
       "Local Currency": "USD",
       "Maturity": "11/15/2056"
-    },
-    {
-      "Name": "PALMED 7.000 11/15/61",
-      "Identifier": "US69650QAR11",
-      "SEDOL": "-",
-      "Weight": "0.13",
-      "Coupon": "7",
-      "Par Value": "5000000",
-      "Market Value": "4848203",
-      "Local Currency": "USD",
-      "Maturity": "11/15/2061"
     },
     {
       "Name": "POWDEV 6.125 09/01/60",
@@ -1441,7 +1430,7 @@
       "Weight": "0.13",
       "Coupon": "6.12",
       "Par Value": "5350000",
-      "Market Value": "5084911",
+      "Market Value": "5069728",
       "Local Currency": "USD",
       "Maturity": "9/1/2060"
     },
@@ -1452,7 +1441,7 @@
       "Weight": "0.13",
       "Coupon": "4",
       "Par Value": "5000000",
-      "Market Value": "4919068",
+      "Market Value": "4913446",
       "Local Currency": "USD",
       "Maturity": "7/1/2033"
     },
@@ -1463,7 +1452,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5035000",
-      "Market Value": "5137427",
+      "Market Value": "5128790",
       "Local Currency": "USD",
       "Maturity": "7/1/2037"
     },
@@ -1474,7 +1463,7 @@
       "Weight": "0.13",
       "Coupon": "6.38",
       "Par Value": "5000000",
-      "Market Value": "5097658",
+      "Market Value": "5089901",
       "Local Currency": "USD",
       "Maturity": "10/1/2056"
     },
@@ -1485,7 +1474,7 @@
       "Weight": "0.13",
       "Coupon": "6.5",
       "Par Value": "5000000",
-      "Market Value": "5125326",
+      "Market Value": "5117523",
       "Local Currency": "USD",
       "Maturity": "10/1/2061"
     },
@@ -1496,7 +1485,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "4947703",
+      "Market Value": "4941388",
       "Local Currency": "USD",
       "Maturity": "11/1/2035"
     },
@@ -1507,7 +1496,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "5115000",
-      "Market Value": "4941222",
+      "Market Value": "4912425",
       "Local Currency": "USD",
       "Maturity": "11/1/2045"
     },
@@ -1518,7 +1507,7 @@
       "Weight": "0.13",
       "Coupon": "5.25",
       "Par Value": "5105000",
-      "Market Value": "4927712",
+      "Market Value": "4917330",
       "Local Currency": "USD",
       "Maturity": "6/1/2046"
     },
@@ -1529,7 +1518,7 @@
       "Weight": "0.13",
       "Coupon": "5",
       "Par Value": "4965000",
-      "Market Value": "4981987",
+      "Market Value": "4982208",
       "Local Currency": "USD",
       "Maturity": "6/1/2035"
     },
@@ -1540,7 +1529,7 @@
       "Weight": "0.13",
       "Coupon": "5.75",
       "Par Value": "5000000",
-      "Market Value": "4964873",
+      "Market Value": "4946610",
       "Local Currency": "USD",
       "Maturity": "7/1/2060"
     },
@@ -1551,7 +1540,7 @@
       "Weight": "0.12",
       "Coupon": "5.7",
       "Par Value": "4910000",
-      "Market Value": "4799495",
+      "Market Value": "4769950",
       "Local Currency": "USD",
       "Maturity": "5/1/2053"
     },
@@ -1562,7 +1551,7 @@
       "Weight": "0.12",
       "Coupon": "5.5",
       "Par Value": "4850000",
-      "Market Value": "4785686",
+      "Market Value": "4777283",
       "Local Currency": "USD",
       "Maturity": "4/1/2039"
     },
@@ -1573,7 +1562,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "4570000",
-      "Market Value": "4598970",
+      "Market Value": "4574696",
       "Local Currency": "USD",
       "Maturity": "11/1/2036"
     },
@@ -1584,7 +1573,7 @@
       "Weight": "0.12",
       "Coupon": "4.3",
       "Par Value": "5000000",
-      "Market Value": "4830440",
+      "Market Value": "4825172",
       "Local Currency": "USD",
       "Maturity": "3/1/2056"
     },
@@ -1595,7 +1584,7 @@
       "Weight": "0.12",
       "Coupon": "7",
       "Par Value": "4750000",
-      "Market Value": "4598376",
+      "Market Value": "4614156",
       "Local Currency": "USD",
       "Maturity": "12/15/2055"
     },
@@ -1606,7 +1595,7 @@
       "Weight": "0.12",
       "Coupon": "5.25",
       "Par Value": "5000000",
-      "Market Value": "4805968",
+      "Market Value": "4790554",
       "Local Currency": "USD",
       "Maturity": "7/1/2054"
     },
@@ -1617,7 +1606,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "4800000",
-      "Market Value": "4559283",
+      "Market Value": "4531507",
       "Local Currency": "USD",
       "Maturity": "3/1/2048"
     },
@@ -1628,7 +1617,7 @@
       "Weight": "0.12",
       "Coupon": "3",
       "Par Value": "7330000",
-      "Market Value": "4627577",
+      "Market Value": "4610119",
       "Local Currency": "USD",
       "Maturity": "12/1/2056"
     },
@@ -1639,7 +1628,7 @@
       "Weight": "0.12",
       "Coupon": "4",
       "Par Value": "7000000",
-      "Market Value": "4779239",
+      "Market Value": "4764133",
       "Local Currency": "USD",
       "Maturity": "9/1/2056"
     },
@@ -1650,20 +1639,9 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "4843328",
+      "Market Value": "4838090",
       "Local Currency": "USD",
       "Maturity": "12/1/2033"
-    },
-    {
-      "Name": "CHIEDU 5.000 12/01/46",
-      "Identifier": "US167505WB81",
-      "SEDOL": "-",
-      "Weight": "0.12",
-      "Coupon": "5",
-      "Par Value": "5450000",
-      "Market Value": "4459658",
-      "Local Currency": "USD",
-      "Maturity": "12/1/2046"
     },
     {
       "Name": "FULMED 4.000 04/01/51",
@@ -1672,20 +1650,20 @@
       "Weight": "0.12",
       "Coupon": "4",
       "Par Value": "6350000",
-      "Market Value": "4802028",
+      "Market Value": "4788937",
       "Local Currency": "USD",
       "Maturity": "4/1/2051"
     },
     {
-      "Name": "HAMMED 5.000 09/15/50",
-      "Identifier": "US407272Y498",
+      "Name": "ILS 4.250 05/01/46",
+      "Identifier": "US452153KD01",
       "SEDOL": "-",
       "Weight": "0.12",
-      "Coupon": "5",
-      "Par Value": "5000000",
-      "Market Value": "4470750",
+      "Coupon": "4.25",
+      "Par Value": "5750000",
+      "Market Value": "4811079",
       "Local Currency": "USD",
-      "Maturity": "9/15/2050"
+      "Maturity": "5/1/2046"
     },
     {
       "Name": "KYSPWR 5.000 05/01/55",
@@ -1694,7 +1672,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "4500000",
-      "Market Value": "4680004",
+      "Market Value": "4649055",
       "Local Currency": "USD",
       "Maturity": "5/1/2055"
     },
@@ -1705,7 +1683,7 @@
       "Weight": "0.12",
       "Coupon": "4",
       "Par Value": "4725000",
-      "Market Value": "4724240",
+      "Market Value": "4714127",
       "Local Currency": "USD",
       "Maturity": "5/1/2052"
     },
@@ -1716,7 +1694,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "4715015",
+      "Market Value": "4703403",
       "Local Currency": "USD",
       "Maturity": "1/1/2047"
     },
@@ -1727,7 +1705,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "5065000",
-      "Market Value": "4545631",
+      "Market Value": "4533526",
       "Local Currency": "USD",
       "Maturity": "7/1/2046"
     },
@@ -1738,7 +1716,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "5110000",
-      "Market Value": "4799047",
+      "Market Value": "4786646",
       "Local Currency": "USD",
       "Maturity": "6/30/2048"
     },
@@ -1749,7 +1727,7 @@
       "Weight": "0.12",
       "Coupon": "3.75",
       "Par Value": "5950000",
-      "Market Value": "4661213",
+      "Market Value": "4651594",
       "Local Currency": "USD",
       "Maturity": "7/1/2045"
     },
@@ -1760,7 +1738,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "5000000",
-      "Market Value": "4783130",
+      "Market Value": "4756876",
       "Local Currency": "USD",
       "Maturity": "12/15/2050"
     },
@@ -1771,9 +1749,20 @@
       "Weight": "0.12",
       "Coupon": "5.75",
       "Par Value": "5000000",
-      "Market Value": "4628979",
+      "Market Value": "4613911",
       "Local Currency": "USD",
       "Maturity": "10/1/2065"
+    },
+    {
+      "Name": "PALMED 7.000 11/15/61",
+      "Identifier": "US69650QAR11",
+      "SEDOL": "-",
+      "Weight": "0.12",
+      "Coupon": "7",
+      "Par Value": "5000000",
+      "Market Value": "4835766",
+      "Local Currency": "USD",
+      "Maturity": "11/15/2061"
     },
     {
       "Name": "PRCUTL 5.000 07/01/33",
@@ -1782,7 +1771,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "4615000",
-      "Market Value": "4751672",
+      "Market Value": "4748040",
       "Local Currency": "USD",
       "Maturity": "7/1/2033"
     },
@@ -1793,7 +1782,7 @@
       "Weight": "0.12",
       "Coupon": "7",
       "Par Value": "5000000",
-      "Market Value": "4713387",
+      "Market Value": "4700893",
       "Local Currency": "USD",
       "Maturity": "12/1/2055"
     },
@@ -1804,7 +1793,7 @@
       "Weight": "0.12",
       "Coupon": "5",
       "Par Value": "4400000",
-      "Market Value": "4475771",
+      "Market Value": "4476311",
       "Local Currency": "USD",
       "Maturity": "2/15/2042"
     },
@@ -1815,20 +1804,9 @@
       "Weight": "0.11",
       "Coupon": "6.5",
       "Par Value": "4250000",
-      "Market Value": "4299618",
+      "Market Value": "4294170",
       "Local Currency": "USD",
       "Maturity": "10/1/2061"
-    },
-    {
-      "Name": "AZSNUR 5.125 01/01/59",
-      "Identifier": "US04052TDC62",
-      "SEDOL": "-",
-      "Weight": "0.11",
-      "Coupon": "5.12",
-      "Par Value": "4555000",
-      "Market Value": "4069260",
-      "Local Currency": "USD",
-      "Maturity": "1/1/2059"
     },
     {
       "Name": "BLDFAC 5.625 12/01/53",
@@ -1837,7 +1815,7 @@
       "Weight": "0.11",
       "Coupon": "5.62",
       "Par Value": "5036347.72",
-      "Market Value": "4303815",
+      "Market Value": "4310836",
       "Local Currency": "USD",
       "Maturity": "12/1/2053"
     },
@@ -1848,7 +1826,7 @@
       "Weight": "0.11",
       "Coupon": "4",
       "Par Value": "5500000",
-      "Market Value": "4226149",
+      "Market Value": "4212185",
       "Local Currency": "USD",
       "Maturity": "2/1/2056"
     },
@@ -1859,20 +1837,31 @@
       "Weight": "0.11",
       "Coupon": "4",
       "Par Value": "6000000",
-      "Market Value": "4205845",
+      "Market Value": "4192176",
       "Local Currency": "USD",
       "Maturity": "10/1/2056"
     },
     {
-      "Name": "FLSFAC 6.875 11/15/64",
-      "Identifier": "US34077UAJ97",
+      "Name": "CHIEDU 5.000 12/01/46",
+      "Identifier": "US167505WB81",
       "SEDOL": "-",
       "Weight": "0.11",
-      "Coupon": "6.88",
-      "Par Value": "4000000",
-      "Market Value": "4076081",
+      "Coupon": "5",
+      "Par Value": "5450000",
+      "Market Value": "4449267",
       "Local Currency": "USD",
-      "Maturity": "11/15/2064"
+      "Maturity": "12/1/2046"
+    },
+    {
+      "Name": "HAMMED 5.000 09/15/50",
+      "Identifier": "US407272Y498",
+      "SEDOL": "-",
+      "Weight": "0.11",
+      "Coupon": "5",
+      "Par Value": "5000000",
+      "Market Value": "4457264",
+      "Local Currency": "USD",
+      "Maturity": "9/15/2050"
     },
     {
       "Name": "HOUAPT 4.000 07/15/41",
@@ -1881,7 +1870,7 @@
       "Weight": "0.11",
       "Coupon": "4",
       "Par Value": "4965000",
-      "Market Value": "4302567",
+      "Market Value": "4292316",
       "Local Currency": "USD",
       "Maturity": "7/15/2041"
     },
@@ -1892,7 +1881,7 @@
       "Weight": "0.11",
       "Coupon": "4",
       "Par Value": "5000000",
-      "Market Value": "4296943",
+      "Market Value": "4247746",
       "Local Currency": "USD",
       "Maturity": "10/1/2043"
     },
@@ -1903,7 +1892,7 @@
       "Weight": "0.11",
       "Coupon": "5.25",
       "Par Value": "4585000",
-      "Market Value": "4328504",
+      "Market Value": "4315597",
       "Local Currency": "USD",
       "Maturity": "11/15/2048"
     },
@@ -1914,20 +1903,9 @@
       "Weight": "0.11",
       "Coupon": "5.12",
       "Par Value": "4565000",
-      "Market Value": "4399220",
+      "Market Value": "4387235",
       "Local Currency": "USD",
       "Maturity": "11/15/2046"
-    },
-    {
-      "Name": "METHGR 5.000 07/01/45",
-      "Identifier": "US592041C472",
-      "SEDOL": "-",
-      "Weight": "0.11",
-      "Coupon": "5",
-      "Par Value": "4000000",
-      "Market Value": "4084162",
-      "Local Currency": "USD",
-      "Maturity": "7/1/2045"
     },
     {
       "Name": "MISDEV 4.750 08/01/46",
@@ -1936,7 +1914,7 @@
       "Weight": "0.11",
       "Coupon": "4.75",
       "Par Value": "4300000",
-      "Market Value": "4221168",
+      "Market Value": "4214440",
       "Local Currency": "USD",
       "Maturity": "8/1/2046"
     },
@@ -1947,7 +1925,7 @@
       "Weight": "0.11",
       "Coupon": "5.25",
       "Par Value": "4205000",
-      "Market Value": "4279034",
+      "Market Value": "4271499",
       "Local Currency": "USD",
       "Maturity": "1/1/2040"
     },
@@ -1958,7 +1936,7 @@
       "Weight": "0.11",
       "Coupon": "5",
       "Par Value": "4235000",
-      "Market Value": "4308860",
+      "Market Value": "4309367",
       "Local Currency": "USD",
       "Maturity": "2/15/2033"
     },
@@ -1969,7 +1947,7 @@
       "Weight": "0.11",
       "Coupon": "5.75",
       "Par Value": "4100000",
-      "Market Value": "4133760",
+      "Market Value": "4127481",
       "Local Currency": "USD",
       "Maturity": "12/1/2055"
     },
@@ -1980,7 +1958,7 @@
       "Weight": "0.11",
       "Coupon": "5.25",
       "Par Value": "4150000",
-      "Market Value": "4213218",
+      "Market Value": "4201528",
       "Local Currency": "USD",
       "Maturity": "1/1/2049"
     },
@@ -1991,7 +1969,7 @@
       "Weight": "0.11",
       "Coupon": "5.15",
       "Par Value": "4145000",
-      "Market Value": "4161614",
+      "Market Value": "4156305",
       "Local Currency": "USD",
       "Maturity": "11/15/2034"
     },
@@ -2002,7 +1980,7 @@
       "Weight": "0.11",
       "Coupon": "4.5",
       "Par Value": "4700000",
-      "Market Value": "4086525",
+      "Market Value": "4075969",
       "Local Currency": "USD",
       "Maturity": "1/15/2048"
     },
@@ -2013,7 +1991,7 @@
       "Weight": "0.11",
       "Coupon": "4",
       "Par Value": "4920000",
-      "Market Value": "4246218",
+      "Market Value": "4237265",
       "Local Currency": "USD",
       "Maturity": "6/1/2041"
     },
@@ -2024,7 +2002,7 @@
       "Weight": "0.11",
       "Coupon": "5.45",
       "Par Value": "4100000",
-      "Market Value": "4191350",
+      "Market Value": "4186234",
       "Local Currency": "USD",
       "Maturity": "1/1/2051"
     },
@@ -2035,7 +2013,7 @@
       "Weight": "0.11",
       "Coupon": "6.88",
       "Par Value": "4000000",
-      "Market Value": "4294937",
+      "Market Value": "4289111",
       "Local Currency": "USD",
       "Maturity": "9/1/2047"
     },
@@ -2046,7 +2024,7 @@
       "Weight": "0.11",
       "Coupon": "4.5",
       "Par Value": "4064000",
-      "Market Value": "4107822",
+      "Market Value": "4106060",
       "Local Currency": "USD",
       "Maturity": "7/1/2034"
     },
@@ -2057,20 +2035,9 @@
       "Weight": "0.11",
       "Coupon": "7",
       "Par Value": "4570000",
-      "Market Value": "4308125",
+      "Market Value": "4297302",
       "Local Currency": "USD",
       "Maturity": "6/1/2061"
-    },
-    {
-      "Name": "SACGEN 5.000 09/01/42",
-      "Identifier": "US786153RT56",
-      "SEDOL": "-",
-      "Weight": "0.11",
-      "Coupon": "5",
-      "Par Value": "4000000",
-      "Market Value": "4070524",
-      "Local Currency": "USD",
-      "Maturity": "9/1/2042"
     },
     {
       "Name": "SHEMED 5.000 09/01/32",
@@ -2079,7 +2046,7 @@
       "Weight": "0.11",
       "Coupon": "5",
       "Par Value": "4000000",
-      "Market Value": "4240759",
+      "Market Value": "4236162",
       "Local Currency": "USD",
       "Maturity": "9/1/2032"
     },
@@ -2090,7 +2057,7 @@
       "Weight": "0.11",
       "Coupon": "6.25",
       "Par Value": "4070000",
-      "Market Value": "4091430",
+      "Market Value": "4087060",
       "Local Currency": "USD",
       "Maturity": "12/1/2054"
     },
@@ -2101,7 +2068,7 @@
       "Weight": "0.11",
       "Coupon": "5.5",
       "Par Value": "4000000",
-      "Market Value": "4216299",
+      "Market Value": "4205578",
       "Local Currency": "USD",
       "Maturity": "1/1/2054"
     },
@@ -2112,7 +2079,7 @@
       "Weight": "0.11",
       "Coupon": "6.25",
       "Par Value": "4100000",
-      "Market Value": "4441845",
+      "Market Value": "4435734",
       "Local Currency": "USD",
       "Maturity": "12/1/2035"
     },
@@ -2123,7 +2090,7 @@
       "Weight": "0.11",
       "Coupon": "5.75",
       "Par Value": "4600000",
-      "Market Value": "4452032",
+      "Market Value": "4442264",
       "Local Currency": "USD",
       "Maturity": "2/1/2045"
     },
@@ -2134,7 +2101,7 @@
       "Weight": "0.11",
       "Coupon": "6",
       "Par Value": "4375000",
-      "Market Value": "4132109",
+      "Market Value": "4120602",
       "Local Currency": "USD",
       "Maturity": "12/1/2055"
     },
@@ -2145,7 +2112,7 @@
       "Weight": "0.1",
       "Coupon": "5.75",
       "Par Value": "4000000",
-      "Market Value": "3786366",
+      "Market Value": "3775036",
       "Local Currency": "USD",
       "Maturity": "12/1/2054"
     },
@@ -2156,7 +2123,7 @@
       "Weight": "0.1",
       "Coupon": "4",
       "Par Value": "5000000",
-      "Market Value": "3873339",
+      "Market Value": "3863373",
       "Local Currency": "USD",
       "Maturity": "12/1/2049"
     },
@@ -2167,9 +2134,20 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "3885000",
-      "Market Value": "3870825",
+      "Market Value": "3861474",
       "Local Currency": "USD",
       "Maturity": "10/1/2043"
+    },
+    {
+      "Name": "AZSNUR 5.125 01/01/59",
+      "Identifier": "US04052TDC62",
+      "SEDOL": "-",
+      "Weight": "0.1",
+      "Coupon": "5.12",
+      "Par Value": "4555000",
+      "Market Value": "4069933",
+      "Local Currency": "USD",
+      "Maturity": "1/1/2059"
     },
     {
       "Name": "BTAGEN 0.000 04/01/51",
@@ -2178,7 +2156,7 @@
       "Weight": "0.1",
       "Coupon": "0",
       "Par Value": "5000000",
-      "Market Value": "3917361",
+      "Market Value": "3907369",
       "Local Currency": "USD",
       "Maturity": "4/1/2051"
     },
@@ -2189,7 +2167,7 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "4000000",
-      "Market Value": "4064736",
+      "Market Value": "4063191",
       "Local Currency": "USD",
       "Maturity": "3/1/2042"
     },
@@ -2200,7 +2178,7 @@
       "Weight": "0.1",
       "Coupon": "4.25",
       "Par Value": "4901752.79",
-      "Market Value": "3917572",
+      "Market Value": "3913466",
       "Local Currency": "USD",
       "Maturity": "1/15/2035"
     },
@@ -2211,7 +2189,7 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "4265000",
-      "Market Value": "3946254",
+      "Market Value": "3906497",
       "Local Currency": "USD",
       "Maturity": "8/15/2047"
     },
@@ -2222,7 +2200,7 @@
       "Weight": "0.1",
       "Coupon": "6.38",
       "Par Value": "4250000",
-      "Market Value": "3748675",
+      "Market Value": "3739112",
       "Local Currency": "USD",
       "Maturity": "6/1/2059"
     },
@@ -2233,7 +2211,7 @@
       "Weight": "0.1",
       "Coupon": "3",
       "Par Value": "6390000",
-      "Market Value": "4005385",
+      "Market Value": "3990881",
       "Local Currency": "USD",
       "Maturity": "8/1/2056"
     },
@@ -2244,7 +2222,7 @@
       "Weight": "0.1",
       "Coupon": "3.1",
       "Par Value": "4993462",
-      "Market Value": "4064905",
+      "Market Value": "4053680",
       "Local Currency": "USD",
       "Maturity": "7/1/2045"
     },
@@ -2255,7 +2233,7 @@
       "Weight": "0.1",
       "Coupon": "4",
       "Par Value": "5725000",
-      "Market Value": "3981813",
+      "Market Value": "3969359",
       "Local Currency": "USD",
       "Maturity": "7/1/2056"
     },
@@ -2266,7 +2244,7 @@
       "Weight": "0.1",
       "Coupon": "4.3",
       "Par Value": "5000000",
-      "Market Value": "3707633",
+      "Market Value": "3695620",
       "Local Currency": "USD",
       "Maturity": "7/1/2059"
     },
@@ -2277,7 +2255,7 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "3780000",
-      "Market Value": "3727641",
+      "Market Value": "3726130",
       "Local Currency": "USD",
       "Maturity": "12/1/2030"
     },
@@ -2288,7 +2266,7 @@
       "Weight": "0.1",
       "Coupon": "5.62",
       "Par Value": "3790000",
-      "Market Value": "3846300",
+      "Market Value": "3846832",
       "Local Currency": "USD",
       "Maturity": "5/15/2043"
     },
@@ -2299,20 +2277,20 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "3500000",
-      "Market Value": "3713815",
+      "Market Value": "3707846",
       "Local Currency": "USD",
       "Maturity": "7/1/2036"
     },
     {
-      "Name": "DISGEN 0.000 06/15/55",
-      "Identifier": "US254842BD82",
-      "SEDOL": "BFM3YM1",
+      "Name": "FLSFAC 6.875 11/15/64",
+      "Identifier": "US34077UAJ97",
+      "SEDOL": "-",
       "Weight": "0.1",
-      "Coupon": "0",
-      "Par Value": "45000000",
-      "Market Value": "3682687",
+      "Coupon": "6.88",
+      "Par Value": "4000000",
+      "Market Value": "4070940",
       "Local Currency": "USD",
-      "Maturity": "6/15/2055"
+      "Maturity": "11/15/2064"
     },
     {
       "Name": "JEFUTL 5.250 10/01/40",
@@ -2321,7 +2299,7 @@
       "Weight": "0.1",
       "Coupon": "5.25",
       "Par Value": "3620000",
-      "Market Value": "3735003",
+      "Market Value": "3730619",
       "Local Currency": "USD",
       "Maturity": "10/1/2040"
     },
@@ -2332,7 +2310,7 @@
       "Weight": "0.1",
       "Coupon": "3.5",
       "Par Value": "4275000",
-      "Market Value": "4028407",
+      "Market Value": "4024785",
       "Local Currency": "USD",
       "Maturity": "11/1/2032"
     },
@@ -2343,9 +2321,20 @@
       "Weight": "0.1",
       "Coupon": "6.5",
       "Par Value": "4000000",
-      "Market Value": "3872572",
+      "Market Value": "3862509",
       "Local Currency": "USD",
       "Maturity": "7/15/2060"
+    },
+    {
+      "Name": "METHGR 5.000 07/01/45",
+      "Identifier": "US592041C472",
+      "SEDOL": "-",
+      "Weight": "0.1",
+      "Coupon": "5",
+      "Par Value": "4000000",
+      "Market Value": "4068199",
+      "Local Currency": "USD",
+      "Maturity": "7/1/2045"
     },
     {
       "Name": "MISMED 5.500 11/15/56",
@@ -2354,7 +2343,7 @@
       "Weight": "0.1",
       "Coupon": "5.5",
       "Par Value": "3915000",
-      "Market Value": "3926655",
+      "Market Value": "3914859",
       "Local Currency": "USD",
       "Maturity": "11/15/2056"
     },
@@ -2365,7 +2354,7 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "3925000",
-      "Market Value": "3972969",
+      "Market Value": "3970639",
       "Local Currency": "USD",
       "Maturity": "12/1/2064"
     },
@@ -2376,7 +2365,7 @@
       "Weight": "0.1",
       "Coupon": "4.38",
       "Par Value": "4324695.94",
-      "Market Value": "3970557",
+      "Market Value": "3965953",
       "Local Currency": "USD",
       "Maturity": "9/20/2036"
     },
@@ -2387,31 +2376,9 @@
       "Weight": "0.1",
       "Coupon": "4",
       "Par Value": "4500000",
-      "Market Value": "4042478",
+      "Market Value": "4036417",
       "Local Currency": "USD",
       "Maturity": "8/15/2036"
-    },
-    {
-      "Name": "NHPFAC 5.500 01/01/57",
-      "Identifier": "US64542PGC32",
-      "SEDOL": "-",
-      "Weight": "0.1",
-      "Coupon": "5.5",
-      "Par Value": "4375000",
-      "Market Value": "3683250",
-      "Local Currency": "USD",
-      "Maturity": "1/1/2057"
-    },
-    {
-      "Name": "NJSTRN 4.000 06/15/39",
-      "Identifier": "US64613CAB46",
-      "SEDOL": "-",
-      "Weight": "0.1",
-      "Coupon": "4",
-      "Par Value": "4000000",
-      "Market Value": "3694157",
-      "Local Currency": "USD",
-      "Maturity": "6/15/2039"
     },
     {
       "Name": "NYTTRN 5.000 08/01/31",
@@ -2420,7 +2387,7 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "3930000",
-      "Market Value": "4007312",
+      "Market Value": "4007817",
       "Local Currency": "USD",
       "Maturity": "8/1/2031"
     },
@@ -2431,7 +2398,7 @@
       "Weight": "0.1",
       "Coupon": "5.25",
       "Par Value": "4000000",
-      "Market Value": "4009950",
+      "Market Value": "3999977",
       "Local Currency": "USD",
       "Maturity": "8/15/2043"
     },
@@ -2442,9 +2409,20 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "4285000",
-      "Market Value": "4032807",
+      "Market Value": "4023320",
       "Local Currency": "USD",
       "Maturity": "7/1/2045"
+    },
+    {
+      "Name": "PILGEN 6.500 09/15/56",
+      "Identifier": "US721614BR56",
+      "SEDOL": "-",
+      "Weight": "0.1",
+      "Coupon": "6.5",
+      "Par Value": "4000000",
+      "Market Value": "4030793",
+      "Local Currency": "USD",
+      "Maturity": "9/15/2056"
     },
     {
       "Name": "RCPFAC 5.875 03/01/57",
@@ -2453,9 +2431,20 @@
       "Weight": "0.1",
       "Coupon": "5.88",
       "Par Value": "4000000",
-      "Market Value": "3792167",
+      "Market Value": "3780774",
       "Local Currency": "USD",
       "Maturity": "3/1/2057"
+    },
+    {
+      "Name": "SACGEN 5.000 09/01/42",
+      "Identifier": "US786153RT56",
+      "SEDOL": "-",
+      "Weight": "0.1",
+      "Coupon": "5",
+      "Par Value": "4000000",
+      "Market Value": "4066810",
+      "Local Currency": "USD",
+      "Maturity": "9/1/2042"
     },
     {
       "Name": "SIEDEV 5.000 06/15/54",
@@ -2464,7 +2453,7 @@
       "Weight": "0.1",
       "Coupon": "5",
       "Par Value": "5550000",
-      "Market Value": "3982951",
+      "Market Value": "3972351",
       "Local Currency": "USD",
       "Maturity": "6/15/2054"
     },
@@ -2475,7 +2464,7 @@
       "Weight": "0.1",
       "Coupon": "0",
       "Par Value": "29210000",
-      "Market Value": "3873567",
+      "Market Value": "3836698",
       "Local Currency": "USD",
       "Maturity": "6/1/2052"
     },
@@ -2486,20 +2475,9 @@
       "Weight": "0.1",
       "Coupon": "4",
       "Par Value": "4925000",
-      "Market Value": "3952954",
+      "Market Value": "3943334",
       "Local Currency": "USD",
       "Maturity": "6/1/2049"
-    },
-    {
-      "Name": "WINGEN 4.250 05/01/40",
-      "Identifier": "US97535RAG56",
-      "SEDOL": "-",
-      "Weight": "0.1",
-      "Coupon": "4.25",
-      "Par Value": "4000000",
-      "Market Value": "3689117",
-      "Local Currency": "USD",
-      "Maturity": "5/1/2040"
     },
     {
       "Name": "AUCDEV 6.125 12/01/55",
@@ -2508,7 +2486,7 @@
       "Weight": "0.09",
       "Coupon": "6.12",
       "Par Value": "3725000",
-      "Market Value": "3616134",
+      "Market Value": "3605244",
       "Local Currency": "USD",
       "Maturity": "12/1/2055"
     },
@@ -2519,7 +2497,7 @@
       "Weight": "0.09",
       "Coupon": "4",
       "Par Value": "4500000",
-      "Market Value": "3524614",
+      "Market Value": "3513635",
       "Local Currency": "USD",
       "Maturity": "3/1/2051"
     },
@@ -2530,7 +2508,7 @@
       "Weight": "0.09",
       "Coupon": "4",
       "Par Value": "3750000",
-      "Market Value": "3547347",
+      "Market Value": "3541330",
       "Local Currency": "USD",
       "Maturity": "6/1/2039"
     },
@@ -2541,7 +2519,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "4000000",
-      "Market Value": "3633100",
+      "Market Value": "3621454",
       "Local Currency": "USD",
       "Maturity": "7/1/2054"
     },
@@ -2552,7 +2530,7 @@
       "Weight": "0.09",
       "Coupon": "3.5",
       "Par Value": "3810000",
-      "Market Value": "3484273",
+      "Market Value": "3477348",
       "Local Currency": "USD",
       "Maturity": "12/31/2035"
     },
@@ -2563,7 +2541,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3700000",
-      "Market Value": "3341738",
+      "Market Value": "3334624",
       "Local Currency": "USD",
       "Maturity": "1/1/2044"
     },
@@ -2574,7 +2552,7 @@
       "Weight": "0.09",
       "Coupon": "5.25",
       "Par Value": "3700000",
-      "Market Value": "3416204",
+      "Market Value": "3408812",
       "Local Currency": "USD",
       "Maturity": "1/1/2045"
     },
@@ -2585,7 +2563,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3500000",
-      "Market Value": "3584944",
+      "Market Value": "3579466",
       "Local Currency": "USD",
       "Maturity": "1/1/2046"
     },
@@ -2596,7 +2574,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3550000",
-      "Market Value": "3325587",
+      "Market Value": "3320816",
       "Local Currency": "USD",
       "Maturity": "12/1/2036"
     },
@@ -2607,7 +2585,7 @@
       "Weight": "0.09",
       "Coupon": "0",
       "Par Value": "18000000",
-      "Market Value": "3611578",
+      "Market Value": "3579734",
       "Local Currency": "USD",
       "Maturity": "5/15/2050"
     },
@@ -2618,7 +2596,7 @@
       "Weight": "0.09",
       "Coupon": "4",
       "Par Value": "5130000",
-      "Market Value": "3636752",
+      "Market Value": "3625058",
       "Local Currency": "USD",
       "Maturity": "4/1/2056"
     },
@@ -2629,7 +2607,7 @@
       "Weight": "0.09",
       "Coupon": "4",
       "Par Value": "3920000",
-      "Market Value": "3358111",
+      "Market Value": "3349714",
       "Local Currency": "USD",
       "Maturity": "7/1/2041"
     },
@@ -2640,7 +2618,7 @@
       "Weight": "0.09",
       "Coupon": "6.38",
       "Par Value": "3500000",
-      "Market Value": "3391418",
+      "Market Value": "3381862",
       "Local Currency": "USD",
       "Maturity": "12/15/2061"
     },
@@ -2651,7 +2629,7 @@
       "Weight": "0.09",
       "Coupon": "0",
       "Par Value": "4090000",
-      "Market Value": "3371558",
+      "Market Value": "3368488",
       "Local Currency": "USD",
       "Maturity": "1/1/2032"
     },
@@ -2662,9 +2640,20 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3695000",
-      "Market Value": "3638755",
+      "Market Value": "3630854",
       "Local Currency": "USD",
       "Maturity": "12/1/2040"
+    },
+    {
+      "Name": "DISGEN 0.000 06/15/55",
+      "Identifier": "US254842BD82",
+      "SEDOL": "BFM3YM1",
+      "Weight": "0.09",
+      "Coupon": "0",
+      "Par Value": "45000000",
+      "Market Value": "3643632",
+      "Local Currency": "USD",
+      "Maturity": "6/15/2055"
     },
     {
       "Name": "DUTDEV 5.000 07/01/51",
@@ -2673,7 +2662,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3800000",
-      "Market Value": "3441637",
+      "Market Value": "3432171",
       "Local Currency": "USD",
       "Maturity": "7/1/2051"
     },
@@ -2684,7 +2673,7 @@
       "Weight": "0.09",
       "Coupon": "4",
       "Par Value": "4045000",
-      "Market Value": "3434791",
+      "Market Value": "3393627",
       "Local Currency": "USD",
       "Maturity": "10/1/2049"
     },
@@ -2695,7 +2684,7 @@
       "Weight": "0.09",
       "Coupon": "4.7",
       "Par Value": "4000000",
-      "Market Value": "3470003",
+      "Market Value": "3460226",
       "Local Currency": "USD",
       "Maturity": "1/1/2052"
     },
@@ -2706,7 +2695,7 @@
       "Weight": "0.09",
       "Coupon": "3.5",
       "Par Value": "5000000",
-      "Market Value": "3440044",
+      "Market Value": "3427539",
       "Local Currency": "USD",
       "Maturity": "8/1/2055"
     },
@@ -2717,7 +2706,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3500000",
-      "Market Value": "3569179",
+      "Market Value": "3569722",
       "Local Currency": "USD",
       "Maturity": "7/15/2027"
     },
@@ -2728,7 +2717,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3815000",
-      "Market Value": "3630749",
+      "Market Value": "3613480",
       "Local Currency": "USD",
       "Maturity": "7/1/2047"
     },
@@ -2739,7 +2728,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3375000",
-      "Market Value": "3330395",
+      "Market Value": "3311068",
       "Local Currency": "USD",
       "Maturity": "9/1/2046"
     },
@@ -2750,7 +2739,7 @@
       "Weight": "0.09",
       "Coupon": "5",
       "Par Value": "3500000",
-      "Market Value": "3580590",
+      "Market Value": "3581028",
       "Local Currency": "USD",
       "Maturity": "7/1/2041"
     },
@@ -2761,9 +2750,20 @@
       "Weight": "0.09",
       "Coupon": "5.2",
       "Par Value": "4000000",
-      "Market Value": "3586884",
+      "Market Value": "3575758",
       "Local Currency": "USD",
       "Maturity": "6/1/2054"
+    },
+    {
+      "Name": "MNGDEV 4.125 06/01/43",
+      "Identifier": "US61022CAG42",
+      "SEDOL": "-",
+      "Weight": "0.09",
+      "Coupon": "4.12",
+      "Par Value": "4190000",
+      "Market Value": "3611574",
+      "Local Currency": "USD",
+      "Maturity": "6/1/2043"
     }
   ]
 }

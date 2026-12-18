@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$24.54",
-    "value": 24.54,
-    "asOfDate": "Dec 16 2026"
+    "display": "$24.50",
+    "value": 24.5,
+    "asOfDate": "Dec 17 2026"
   },
   "aum": {
-    "display": "$25.77 M",
-    "value": 25770000,
-    "asOfDate": "Dec 16 2026"
+    "display": "$25.72 M",
+    "value": 25720000,
+    "asOfDate": "Dec 17 2026"
   },
   "pricing": {
     "exchange": "Cboe BZX Exchange, Inc",
-    "closePrice": "$24.55",
-    "premiumDiscount": "0.02%"
+    "closePrice": "$24.51",
+    "premiumDiscount": "0.06%"
   },
   "inceptionDate": "Sep 27 2021",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 7.05,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 9.09,
+    "indicatedDividendYield": 9.11,
     "secYield": 7.59,
     "secYieldUnsubsidized": 7.44,
     "tr1yText": "0.85%",
@@ -108,7 +108,7 @@
     "cagr5yText": "2.22%",
     "cagr10yText": null,
     "siAnnText": "2.03%",
-    "indicatedDividendYieldText": "9.09%",
+    "indicatedDividendYieldText": "9.11%",
     "dividendYieldText": "7.05%",
     "secYieldText": "7.59%",
     "secYieldUnsubsidizedText": "7.44%",
@@ -634,18 +634,18 @@
     ]
   },
   "holdings": {
-    "totalRows": 387,
+    "totalRows": 385,
     "pageSize": 250,
     "pageCount": 2,
     "pages": [
       "./holdings/001.json",
       "./holdings/002.json"
     ],
-    "asOfDate": "16-Dec-2026",
+    "asOfDate": "17-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 1312,
+    "totalRows": 1313,
     "pageSize": 1000,
     "pageCount": 2,
     "pages": [
@@ -654,12 +654,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 491,
+    "totalRows": 492,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "16-Dec-2026"
+    "asOfDate": "17-Dec-2026"
   }
 }
