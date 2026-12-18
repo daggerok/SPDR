@@ -94,10 +94,10 @@
     "cagr5y": 7.29,
     "cagr10y": 9.69,
     "siAnn": 11.08,
-    "dividendYield": 1.01,
+    "dividendYield": 1.49,
     "dividendYieldSource": "indicated",
     "dividendYieldBasis": "indicated",
-    "indicatedDividendYield": 1.01,
+    "indicatedDividendYield": 1.49,
     "secYield": null,
     "secYieldUnsubsidized": null,
     "tr1yText": "10.47%",
@@ -108,8 +108,8 @@
     "cagr5yText": "7.29%",
     "cagr10yText": "9.69%",
     "siAnnText": "11.08%",
-    "indicatedDividendYieldText": "1.01%",
-    "dividendYieldText": "1.01%",
+    "indicatedDividendYieldText": "1.49%",
+    "dividendYieldText": "1.49%",
     "secYieldText": null,
     "secYieldUnsubsidizedText": null,
     "ytdText": "10.43%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/18/2026",
+        "12/18/2026",
+        "01/29/2027",
+        "2.374460",
+        "-",
+        "-"
+      ],
       [
         "09/18/2026",
         "09/18/2026",
@@ -1141,7 +1149,7 @@
     "status": "ok"
   },
   "history": {
-    "totalRows": 3998,
+    "totalRows": 3999,
     "pageSize": 1000,
     "pageCount": 4,
     "pages": [
@@ -1152,12 +1160,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 491,
+    "totalRows": 492,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "16-Dec-2026"
+    "asOfDate": "17-Dec-2026"
   }
 }
