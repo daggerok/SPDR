@@ -13,7 +13,7 @@
     "premiumDiscountDownload": "https://www.ssga.com/library-content/products/fund-data/etfs/us/pdhist-us-en-mmk.xlsx",
     "distributionsDownload": "https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=MMK",
     "productDataDownload": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-product-data-us-en.xlsx",
-    "factsheet": "https://www.ssga.com/library-content/products/factsheets/etfs/us/factsheet-us-en-mmk.pdf"
+    "factsheet": null
   },
   "expenseRatio": {
     "display": "0.18%",
@@ -28,14 +28,14 @@
     "value": 0.18
   },
   "nav": {
-    "display": "$100.23",
-    "value": 100.23,
-    "asOfDate": "Dec 18 2026"
+    "display": "$100.25",
+    "value": 100.25,
+    "asOfDate": "Dec 21 2026"
   },
   "aum": {
-    "display": "$35.08 M",
-    "value": 35080000,
-    "asOfDate": "Dec 18 2026"
+    "display": "$35.09 M",
+    "value": 35090000,
+    "asOfDate": "Dec 21 2026"
   },
   "pricing": {
     "exchange": "New York Stock Exchange LLC",
@@ -218,13 +218,13 @@
     ]
   },
   "holdings": {
-    "totalRows": 78,
+    "totalRows": 73,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "18-Dec-2026",
+    "asOfDate": "21-Dec-2026",
     "status": "ok"
   },
   "history": {
@@ -236,12 +236,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 215,
+    "totalRows": 216,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "18-Dec-2026"
+    "asOfDate": "21-Dec-2026"
   }
 }
