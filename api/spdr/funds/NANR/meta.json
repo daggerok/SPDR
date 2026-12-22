@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$75.39",
-    "value": 75.39,
-    "asOfDate": "Dec 14 2026"
+    "display": "$76.01",
+    "value": 76.01,
+    "asOfDate": "Dec 18 2026"
   },
   "aum": {
-    "display": "$729.35 M",
-    "value": 729350000,
-    "asOfDate": "Dec 14 2026"
+    "display": "$735.37 M",
+    "value": 735370000,
+    "asOfDate": "Dec 18 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$75.40",
-    "premiumDiscount": "0.01%"
+    "closePrice": "$76.05",
+    "premiumDiscount": "0.12%"
   },
   "inceptionDate": "Dec 15 2015",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": 16.24,
     "cagr10y": 11.51,
     "siAnn": 13.88,
-    "dividendYield": 1.87,
+    "dividendYield": 2.11,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 1.89,
+    "indicatedDividendYield": 2.35,
     "secYield": 1.81,
     "secYieldUnsubsidized": 1.81,
     "tr1yText": "21.34%",
@@ -108,8 +108,8 @@
     "cagr5yText": "16.24%",
     "cagr10yText": "11.51%",
     "siAnnText": "13.88%",
-    "indicatedDividendYieldText": "1.89%",
-    "dividendYieldText": "1.87%",
+    "indicatedDividendYieldText": "2.35%",
+    "dividendYieldText": "2.11%",
     "secYieldText": "1.81%",
     "secYieldUnsubsidizedText": "1.81%",
     "ytdText": "18.82%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/17/2026",
+        "12/17/2026",
+        "12/21/2026",
+        "0.891420",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "06/01/2026",
         "06/01/2026",
@@ -312,11 +320,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "14-Dec-2026",
+    "asOfDate": "18-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 2766,
+    "totalRows": 2770,
     "pageSize": 1000,
     "pageCount": 3,
     "pages": [
@@ -326,12 +334,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 489,
+    "totalRows": 493,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "14-Dec-2026"
+    "asOfDate": "18-Dec-2026"
   }
 }

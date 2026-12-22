@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$153.18",
-    "value": 153.18,
-    "asOfDate": "Dec 14 2026"
+    "display": "$168.19",
+    "value": 168.19,
+    "asOfDate": "Dec 18 2026"
   },
   "aum": {
-    "display": "$104,853.21 M",
-    "value": 104853210000,
-    "asOfDate": "Dec 14 2026"
+    "display": "$115,059.54 M",
+    "value": 115059540000,
+    "asOfDate": "Dec 18 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$153.19",
-    "premiumDiscount": "-0.02%"
+    "closePrice": "$168.27",
+    "premiumDiscount": "0.07%"
   },
   "inceptionDate": "Dec 16 1998",
   "returns": {
@@ -94,12 +94,12 @@
     "cagr5y": 14.81,
     "cagr10y": 22.41,
     "siAnn": 10.04,
-    "dividendYield": 0.55,
+    "dividendYield": 0.5,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 0.58,
-    "secYield": 0.55,
-    "secYieldUnsubsidized": 0.55,
+    "indicatedDividendYield": 0.61,
+    "secYield": 0.51,
+    "secYieldUnsubsidized": 0.51,
     "tr1yText": "13.78%",
     "tr3yText": "78.34%",
     "tr5yText": "99.48%",
@@ -108,10 +108,10 @@
     "cagr5yText": "14.81%",
     "cagr10yText": "22.41%",
     "siAnnText": "10.04%",
-    "indicatedDividendYieldText": "0.58%",
-    "dividendYieldText": "0.55%",
-    "secYieldText": "0.55%",
-    "secYieldUnsubsidizedText": "0.55%",
+    "indicatedDividendYieldText": "0.61%",
+    "dividendYieldText": "0.50%",
+    "secYieldText": "0.51%",
+    "secYieldUnsubsidizedText": "0.51%",
     "ytdText": "12.96%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-11-30"
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/21/2026",
+        "12/21/2026",
+        "12/23/2026",
+        "0.255526",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "09/21/2026",
         "09/21/2026",
@@ -888,11 +896,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "14-Dec-2026",
+    "asOfDate": "18-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 5800,
+    "totalRows": 5804,
     "pageSize": 1000,
     "pageCount": 6,
     "pages": [
@@ -905,12 +913,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 489,
+    "totalRows": 493,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "14-Dec-2026"
+    "asOfDate": "18-Dec-2026"
   }
 }

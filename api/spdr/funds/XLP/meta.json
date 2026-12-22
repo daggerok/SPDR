@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$89.05",
-    "value": 89.05,
-    "asOfDate": "Dec 14 2026"
+    "display": "$89.11",
+    "value": 89.11,
+    "asOfDate": "Dec 18 2026"
   },
   "aum": {
-    "display": "$15,430.25 M",
-    "value": 15430250000,
-    "asOfDate": "Dec 14 2026"
+    "display": "$15,141.38 M",
+    "value": 15141380000,
+    "asOfDate": "Dec 18 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$89.05",
-    "premiumDiscount": "-0.01%"
+    "closePrice": "$89.14",
+    "premiumDiscount": "0.02%"
   },
   "inceptionDate": "Dec 16 1998",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 2.47,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 2.43,
+    "indicatedDividendYield": 4,
     "secYield": 2.37,
     "secYieldUnsubsidized": 2.37,
     "tr1yText": "18.13%",
@@ -108,7 +108,7 @@
     "cagr5yText": "8.18%",
     "cagr10yText": "8.96%",
     "siAnnText": "7.05%",
-    "indicatedDividendYieldText": "2.43%",
+    "indicatedDividendYieldText": "4.00%",
     "dividendYieldText": "2.47%",
     "secYieldText": "2.37%",
     "secYieldUnsubsidizedText": "2.37%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/21/2026",
+        "12/21/2026",
+        "12/23/2026",
+        "0.891237",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "09/21/2026",
         "09/21/2026",
@@ -1024,11 +1032,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "14-Dec-2026",
+    "asOfDate": "18-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 5800,
+    "totalRows": 5804,
     "pageSize": 1000,
     "pageCount": 6,
     "pages": [
@@ -1041,12 +1049,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 489,
+    "totalRows": 493,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "14-Dec-2026"
+    "asOfDate": "18-Dec-2026"
   }
 }

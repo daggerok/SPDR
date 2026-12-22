@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$24.06",
-    "value": 24.06,
-    "asOfDate": "Dec 14 2026"
+    "display": "$24.01",
+    "value": 24.01,
+    "asOfDate": "Dec 18 2026"
   },
   "aum": {
-    "display": "$55.33 M",
-    "value": 55330000,
-    "asOfDate": "Dec 14 2026"
+    "display": "$61.23 M",
+    "value": 61230000,
+    "asOfDate": "Dec 18 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$24.06",
-    "premiumDiscount": "0.05%"
+    "closePrice": "$24.03",
+    "premiumDiscount": "0.11%"
   },
   "inceptionDate": "Sep 23 2024",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 4.66,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 4.57,
+    "indicatedDividendYield": 5.13,
     "secYield": 5.51,
     "secYieldUnsubsidized": 5.51,
     "tr1yText": "0.42%",
@@ -108,7 +108,7 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": "2.77%",
-    "indicatedDividendYieldText": "4.57%",
+    "indicatedDividendYieldText": "5.13%",
     "dividendYieldText": "4.66%",
     "secYieldText": "5.51%",
     "secYieldUnsubsidizedText": "5.51%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/22/2026",
+        "12/22/2026",
+        "12/28/2026",
+        "0.102695",
+        "0.000000",
+        "0.009940"
+      ],
       [
         "12/01/2026",
         "12/01/2026",
@@ -352,11 +360,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "14-Dec-2026",
+    "asOfDate": "18-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 559,
+    "totalRows": 564,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -364,12 +372,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 489,
+    "totalRows": 493,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "14-Dec-2026"
+    "asOfDate": "18-Dec-2026"
   }
 }

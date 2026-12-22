@@ -30,17 +30,17 @@
   "nav": {
     "display": "$23.66",
     "value": 23.66,
-    "asOfDate": "Dec 14 2026"
+    "asOfDate": "Dec 18 2026"
   },
   "aum": {
-    "display": "$295.73 M",
-    "value": 295730000,
-    "asOfDate": "Dec 14 2026"
+    "display": "$295.75 M",
+    "value": 295750000,
+    "asOfDate": "Dec 18 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$23.66",
-    "premiumDiscount": "-0.06%"
+    "closePrice": "$23.68",
+    "premiumDiscount": "0.10%"
   },
   "inceptionDate": "Apr 06 2021",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 6.49,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 6.55,
+    "indicatedDividendYield": 6.23,
     "secYield": 6.81,
     "secYieldUnsubsidized": 6.81,
     "tr1yText": "-1.05%",
@@ -108,7 +108,7 @@
     "cagr5yText": "1.41%",
     "cagr10yText": null,
     "siAnnText": "1.30%",
-    "indicatedDividendYieldText": "6.55%",
+    "indicatedDividendYieldText": "6.23%",
     "dividendYieldText": "6.49%",
     "secYieldText": "6.81%",
     "secYieldUnsubsidizedText": "6.81%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/22/2026",
+        "12/22/2026",
+        "12/28/2026",
+        "0.122903",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "12/01/2026",
         "12/01/2026",
@@ -674,7 +682,7 @@
     ]
   },
   "holdings": {
-    "totalRows": 583,
+    "totalRows": 582,
     "pageSize": 250,
     "pageCount": 3,
     "pages": [
@@ -682,11 +690,11 @@
       "./holdings/002.json",
       "./holdings/003.json"
     ],
-    "asOfDate": "14-Dec-2026",
+    "asOfDate": "18-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 1431,
+    "totalRows": 1436,
     "pageSize": 1000,
     "pageCount": 2,
     "pages": [
@@ -695,12 +703,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 489,
+    "totalRows": 493,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "14-Dec-2026"
+    "asOfDate": "18-Dec-2026"
   }
 }
