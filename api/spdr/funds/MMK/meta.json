@@ -13,7 +13,7 @@
     "premiumDiscountDownload": "https://www.ssga.com/library-content/products/fund-data/etfs/us/pdhist-us-en-mmk.xlsx",
     "distributionsDownload": "https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=MMK",
     "productDataDownload": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-product-data-us-en.xlsx",
-    "factsheet": null
+    "factsheet": "https://www.ssga.com/library-content/products/factsheets/etfs/us/factsheet-us-en-mmk.pdf"
   },
   "expenseRatio": {
     "display": "0.18%",
@@ -28,19 +28,19 @@
     "value": 0.18
   },
   "nav": {
-    "display": "$100.25",
-    "value": 100.25,
-    "asOfDate": "Dec 21 2026"
+    "display": "$99.91",
+    "value": 99.91,
+    "asOfDate": "Dec 22 2026"
   },
   "aum": {
-    "display": "$35.09 M",
-    "value": 35090000,
-    "asOfDate": "Dec 21 2026"
+    "display": "$34.97 M",
+    "value": 34970000,
+    "asOfDate": "Dec 22 2026"
   },
   "pricing": {
     "exchange": "New York Stock Exchange LLC",
-    "closePrice": "$100.22",
-    "premiumDiscount": "-0.02%"
+    "closePrice": "$99.91",
+    "premiumDiscount": "0.00%"
   },
   "inceptionDate": "Feb 10 2026",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.2,
+    "dividendYield": 4.21,
     "dividendYieldSource": "indicated",
     "dividendYieldBasis": "indicated",
-    "indicatedDividendYield": 4.2,
+    "indicatedDividendYield": 4.21,
     "secYield": null,
     "secYieldUnsubsidized": null,
     "tr1yText": null,
@@ -108,8 +108,8 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": null,
-    "indicatedDividendYieldText": "4.20%",
-    "dividendYieldText": "4.20%",
+    "indicatedDividendYieldText": "4.21%",
+    "dividendYieldText": "4.21%",
     "secYieldText": null,
     "secYieldUnsubsidizedText": null,
     "ytdText": null,
@@ -218,13 +218,13 @@
     ]
   },
   "holdings": {
-    "totalRows": 73,
+    "totalRows": 72,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "21-Dec-2026",
+    "asOfDate": "22-Dec-2026",
     "status": "ok"
   },
   "history": {
@@ -236,12 +236,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 216,
+    "totalRows": 217,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "21-Dec-2026"
+    "asOfDate": "22-Dec-2026"
   }
 }
