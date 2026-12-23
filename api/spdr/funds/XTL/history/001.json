@@ -2,7 +2,7 @@
   "ticker": "XTL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4003,
+  "totalRows": 4004,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "22-Dec-2026",
+      "NAV": "200.200135",
+      "Shares Outstanding": "1900000",
+      "Total Net Assets": "380380257.33"
+    },
     {
       "Date": "21-Dec-2026",
       "NAV": "202.986893",
@@ -6003,12 +6009,6 @@
       "NAV": "79.565902",
       "Shares Outstanding": "875000",
       "Total Net Assets": "69620164.64"
-    },
-    {
-      "Date": "27-Dec-2022",
-      "NAV": "80.803733",
-      "Shares Outstanding": "875000",
-      "Total Net Assets": "70703266.5"
     }
   ]
 }

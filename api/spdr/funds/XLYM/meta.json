@@ -94,10 +94,10 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": null,
-    "dividendYieldSource": null,
-    "dividendYieldBasis": null,
-    "indicatedDividendYield": null,
+    "dividendYield": 0.77,
+    "dividendYieldSource": "indicated",
+    "dividendYieldBasis": "indicated",
+    "indicatedDividendYield": 0.77,
     "secYield": 0.59,
     "secYieldUnsubsidized": 0.59,
     "tr1yText": null,
@@ -108,8 +108,8 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": null,
-    "indicatedDividendYieldText": null,
-    "dividendYieldText": null,
+    "indicatedDividendYieldText": "0.77%",
+    "dividendYieldText": "0.77%",
     "secYieldText": "0.59%",
     "secYieldUnsubsidizedText": "0.59%",
     "ytdText": null,
@@ -117,9 +117,25 @@
     "performanceAsOf": null
   },
   "distributions": {
-    "frequency": null,
-    "headers": [],
-    "rows": []
+    "frequency": "Quarterly",
+    "headers": [
+      "Ex-Date",
+      "Record Date",
+      "Payable Date",
+      "Dividend",
+      "ST Cap Gains",
+      "LT Cap Gains"
+    ],
+    "rows": [
+      [
+        "12/23/2026",
+        "12/23/2026",
+        "12/28/2026",
+        "0.050586",
+        "0.000000",
+        "0.000000"
+      ]
+    ]
   },
   "holdings": {
     "totalRows": 9,
@@ -132,7 +148,7 @@
     "status": "ok"
   },
   "history": {
-    "totalRows": 49,
+    "totalRows": 50,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [

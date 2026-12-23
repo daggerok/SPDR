@@ -2,7 +2,7 @@
   "ticker": "XLK",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 5804,
+  "totalRows": 5805,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "27-Dec-2022",
+      "NAV": "123.408826",
+      "Shares Outstanding": "306505897",
+      "Total Net Assets": "37825532804.66"
+    },
     {
       "Date": "23-Dec-2022",
       "NAV": "124.610414",
@@ -6003,12 +6009,6 @@
       "NAV": "63.353988",
       "Shares Outstanding": "281605897",
       "Total Net Assets": "17840856638.54"
-    },
-    {
-      "Date": "08-Jan-2019",
-      "NAV": "62.580152",
-      "Shares Outstanding": "280405897",
-      "Total Net Assets": "17547843581.64"
     }
   ]
 }
