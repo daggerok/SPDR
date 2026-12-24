@@ -40,7 +40,7 @@
   "pricing": {
     "exchange": "NYSE ARCA",
     "closePrice": "$25.10",
-    "premiumDiscount": null
+    "premiumDiscount": "0.02%"
   },
   "inceptionDate": "Dec 22 2026",
   "returns": {
@@ -122,17 +122,17 @@
     "rows": []
   },
   "holdings": {
-    "totalRows": 39,
+    "totalRows": 40,
     "pageSize": 250,
     "pageCount": 1,
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "22-Dec-2026",
+    "asOfDate": "23-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 1,
+    "totalRows": 2,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -140,12 +140,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 1,
+    "totalRows": 2,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "22-Dec-2026"
+    "asOfDate": "23-Dec-2026"
   }
 }
