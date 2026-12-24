@@ -2,7 +2,7 @@
   "ticker": "EWX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4684,
+  "totalRows": 4685,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "28-Dec-2022",
+      "NAV": "48.712158",
+      "Shares Outstanding": "13200000",
+      "Total Net Assets": "643000481.56"
+    },
     {
       "Date": "27-Dec-2022",
       "NAV": "48.957828",
@@ -6003,12 +6009,6 @@
       "NAV": "42.306614",
       "Shares Outstanding": "11000000",
       "Total Net Assets": "465372752.28"
-    },
-    {
-      "Date": "09-Jan-2019",
-      "NAV": "42.107979",
-      "Shares Outstanding": "11000000",
-      "Total Net Assets": "463187767.02"
     }
   ]
 }

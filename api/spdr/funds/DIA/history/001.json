@@ -2,7 +2,7 @@
   "ticker": "DIA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5805,
+  "totalRows": 5806,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "23-Dec-2026",
+      "NAV": "500.336096",
+      "Shares Outstanding": "90392867",
+      "Total Net Assets": "45226814208.59"
+    },
     {
       "Date": "22-Dec-2026",
       "NAV": "497.091709",
@@ -6003,12 +6009,6 @@
       "NAV": "332.113891",
       "Shares Outstanding": "88942867",
       "Total Net Assets": "29539161604.07"
-    },
-    {
-      "Date": "28-Dec-2022",
-      "NAV": "328.665667",
-      "Shares Outstanding": "89292867",
-      "Total Net Assets": "29347499724.36"
     }
   ]
 }

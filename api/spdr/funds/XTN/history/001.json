@@ -2,7 +2,7 @@
   "ticker": "XTN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4004,
+  "totalRows": 4005,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "23-Dec-2026",
+      "NAV": "98.761466",
+      "Shares Outstanding": "2310000",
+      "Total Net Assets": "228138985.59"
+    },
     {
       "Date": "22-Dec-2026",
       "NAV": "97.475894",
@@ -6003,12 +6009,6 @@
       "NAV": "67.59217",
       "Shares Outstanding": "5900000",
       "Total Net Assets": "398793805.33"
-    },
-    {
-      "Date": "28-Dec-2022",
-      "NAV": "65.90489",
-      "Shares Outstanding": "5900000",
-      "Total Net Assets": "388838852.2"
     }
   ]
 }

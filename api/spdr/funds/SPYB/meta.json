@@ -28,18 +28,18 @@
     "value": null
   },
   "nav": {
-    "display": "$25.00",
-    "value": 25,
-    "asOfDate": "Dec 22 2026"
+    "display": "$25.10",
+    "value": 25.1,
+    "asOfDate": "Dec 23 2026"
   },
   "aum": {
-    "display": "$10.00 M",
-    "value": 10000000,
-    "asOfDate": "Dec 22 2026"
+    "display": "$10.04 M",
+    "value": 10040000,
+    "asOfDate": "Dec 23 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": null,
+    "closePrice": "$25.10",
     "premiumDiscount": null
   },
   "inceptionDate": "Dec 22 2026",
@@ -139,5 +139,13 @@
       "./history/001.json"
     ]
   },
-  "premiumDiscountHistory": null
+  "premiumDiscountHistory": {
+    "totalRows": 1,
+    "pageSize": 1000,
+    "pageCount": 1,
+    "pages": [
+      "./premium-discount/001.json"
+    ],
+    "asOfDate": "22-Dec-2026"
+  }
 }
