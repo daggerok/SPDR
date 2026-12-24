@@ -66,7 +66,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; `null` for funds with less than one year of history at the performance date, and every 1, 3, 5 or 10-year figure is `null` before that anniversary of the inception (calendar date, inclusive)
-- `dividendYield` - official SSGA Fund Dividend Yield, else an indicated yield (latest distribution x payments per year / price; semi-annual = 2), an estimate derived from SSGA data. HECO, XITK and XSW publish an official `0.00%`, which is kept as `0` (a real zero, not a missing value)
+- `dividendYield` - official SSGA Fund Dividend Yield, else an indicated yield (regular distributions of a year / last close), an estimate derived from SSGA data. HECO, XITK and XSW publish an official `0.00%`, which is kept as `0` (a real zero, not a missing value)
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null` (table below)
 - `secYield` - official 30-day SEC yield when published; unavailable otherwise, never `0`
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the Yahoo Finance daily closes since listing (chart API, split-adjusted, not dividend-adjusted; the published NAV and market price history is not split-adjusted), with the last close as the price. Read for every fund the run updates (none after the 25-minute soft deadline); a failed chart, or one that starts more than 31 days after the published history, keeps the published values; `null` (never `0`) when the history is too short:
@@ -100,7 +100,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 | `dividendYieldBasis` | Meaning for SPDR |
 | --- | --- |
 | `official-other` | SSGA `Fund Dividend Yield` from the product-data workbook; SSGA does not state the window there, so it is not claimed to be trailing 12 months |
-| `indicated` | updater estimate: latest distribution x inferred payments per year / NAV, used only for funds missing from the workbook |
+| `indicated` | updater estimate: regular distributions of a year / last close, used only for funds missing from the workbook |
 
 `official-trailing-12m`, `official-distribution-rate` and `computed-trailing-12m` are never produced for SPDR. `dividendYieldSource` (`official` or `indicated`) is kept as is. Funds with a retained index row get the code derived from the yield they carry.
 
@@ -127,7 +127,7 @@ Every control is in `scripts/update-data.config.json`; the table shows the shipp
 | `CONCURRENCY` | `2` | Number of parallel fund update workers; request starts are still spaced by `REQUEST_SLEEP` |
 | `AUM` | `:` | Net Assets range; each bound may be a USD amount, a `K`/`M`/`B`/`T` amount, or one of `nano`, `micro`, `small`, `mid`, `large` |
 | `TER` | `:` | Net expense ratio range in % (strict `min:max`; gross when no waiver is published) |
-| `DIVIDEND_YIELD` | `:` | Dividend yield range in % (strict `min:max`); official Fund Dividend Yield, else the indicated yield from the latest distribution; funds without a value fail a bounded range |
+| `DIVIDEND_YIELD` | `:` | Dividend yield range in % (strict `min:max`); official Fund Dividend Yield, else the indicated yield; funds without a value fail a bounded range |
 | `SEC_YIELD` | `:` | Official 30-day SEC yield range in % (strict `min:max`); funds without a published value fail a bounded range |
 | `TICKERS` | empty (all) | Space-, comma- or semicolon-separated ticker allowlist, e.g. `SPY SPYG SPYD SDY XLK`; a ticker that is neither in the live SPDR catalog nor a published fund is an error before any other request (nothing is written) |
 | `HOLDINGS_PAGE_SIZE` | `250` | Rows in each generated current-holdings JSON page |
