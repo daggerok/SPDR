@@ -1,4 +1,5 @@
 name: Update SPDR ETF data
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Update SPDR ETF data [{0}]', join(inputs.*, ' ')) || 'Update SPDR ETF data' }}
 
 on:
   schedule:
