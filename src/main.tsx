@@ -5778,7 +5778,7 @@ setupSearchHint();
 // Content fades out where it scrolls under a still edge: the table under its head and above the bottom, the lists of the dropdowns, the bodies of the windows
 // (pattern scroll-edge-fade, owner 2026-12-25). CSS: scroll-fade.css. Never edit it in one repo
 
-const SCROLL_FADE_BOXES = '#table-scroll, .ui-modal-body, .dd-list';
+const SCROLL_FADE_BOXES = '#table-scroll, .ui-modal-body, .guide-body, .scr-table-wrap, .dd-list';
 
 /** Which edges of a box hide something: a scroll lands on whole pixels, so a rest of a pixel is the end. */
 function scrollFadeEdges(top: number, view: number, full: number): { under: boolean; more: boolean } {
