@@ -1,6 +1,7 @@
 // Offline tests for the SPDR updater: five groups (controls, parsing, metrics, pipeline, network).
 // XLSX fixtures are built in memory with a minimal STORE-method ZIP writer, so the suite needs no dependencies.
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -65,7 +66,7 @@ const CRC_TABLE = (() => {
 })();
 const crc32 = (bytes: Uint8Array) => {
   let crc = 0xffffffff;
-  for (const byte of bytes) crc = CRC_TABLE[(crc ^ byte) & 0xff] ^ (crc >>> 8);
+  for (const byte of Array.from(bytes)) crc = CRC_TABLE[(crc ^ byte) & 0xff] ^ (crc >>> 8);
   return (crc ^ 0xffffffff) >>> 0;
 };
 
@@ -74,7 +75,7 @@ function buildZip(files: Map<string, Uint8Array>): Uint8Array {
   const locals: Uint8Array[] = [];
   const centrals: Uint8Array[] = [];
   let offset = 0;
-  for (const [name, data] of files) {
+  for (const [name, data] of Array.from(files)) {
     const nameBytes = enc.encode(name);
     const crc = crc32(data);
     const local = new Uint8Array(30 + nameBytes.length + data.length);
@@ -112,7 +113,7 @@ function buildXlsx(rows: string[][]): Uint8Array {
 const table = (bytes: Uint8Array, kind: 'holdings' | 'history' | 'premium-discount') => sheetToTable(parseXlsxSheet(bytes, loadSharedStrings(bytes)), kind);
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const root = new URL('../', import.meta.url);
+const root = new URL('../', pathToFileURL(__filename).href);
 const configFile = () => JSON.parse(readFileSync(new URL('scripts/update-data.config.json', root), 'utf8')) as Record<string, string>;
 
 // Environment, fetch, exit code, time zone and temp dirs are reset around every test.
