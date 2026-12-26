@@ -734,6 +734,7 @@ describe('pipeline 2', () => {
     const entry = { ticker: 'XLK', closed: '2026-10-01', source: 'https://www.sec.gov/Archives/edgar/data/1/notice.htm' };
     expect(() => closedFund([{ ...entry, closed: 'soon' }], 'XLK')).toThrow('CLOSED_FUNDS');
     expect(closedFund([entry], 'xlk')).toEqual(entry);
+    expect(['MYCF', 'MYMF'].map((ticker) => closedFund(CLOSED_FUNDS, ticker)?.closed)).toEqual(['2026-12-09', '2026-12-09']);
     const dir = tempRoot();
     installMock();
     await runMain();
