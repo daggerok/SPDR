@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +282,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -322,7 +322,7 @@ const FUND_DATA_BASE = 'https://www.ssga.com/library-content/products/fund-data/
 const PRODUCT_DATA_URL = `${FUND_DATA_BASE}/spdr-product-data-us-en.xlsx`;
 const SSGA_SITE = 'https://www.ssga.com';
 
-let API_ROOT = new URL('../api/spdr/', import.meta.url);
+let API_ROOT = new URL('../api/spdr/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -843,7 +843,7 @@ function columnIndex(reference: string): number {
 /** Parses the first worksheet of an XLSX file into rows of raw cell strings. */
 export function parseXlsxSheet(bytes: Uint8Array, sharedStrings: string[]): string[][] {
   const entries = readZipEntries(bytes);
-  const names = [...entries.keys()];
+  const names = Array.from(entries.keys());
   const sheetName =
     names.find((name) => /^xl\/worksheets\/sheet1\.xml$/.test(name)) ||
     names.find((name) => /^xl\/worksheets\/sheet\d+\.xml$/.test(name)) ||
@@ -1941,7 +1941,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   // Live details from disk for refreshed funds.
   const refreshed = new Set(results.filter((result) => result.status === 'updated' || result.status === 'unchanged').map((result) => result.ticker));
   const counts = new Map<string, { holdings: number; history: number; premiumDiscount: number; holdingsStatus: string | null }>();
-  for (const ticker of refreshed) {
+  for (const ticker of Array.from(refreshed)) {
     try {
       const meta = JSON.parse(await readFile(metaPath(ticker), 'utf8'));
       counts.set(ticker, {
@@ -2008,7 +2008,7 @@ export async function main(env: Record<string, string | undefined> = process.env
     if (refreshed.has(fund.ticker) || !previous) indexFunds.push(await freshRow(fund));
     else indexFunds.push({ ...previous, metrics: withYieldBasis(previous.metrics), dataFile: (await fileExists(metaPath(fund.ticker))) ? `./funds/${fund.ticker}/meta.json` : null });
   }
-  for (const [ticker, previous] of previousRows) {
+  for (const [ticker, previous] of Array.from(previousRows)) {
     if (!catalogTickers.has(ticker) && (closedFund(CLOSED_FUNDS, ticker) || (await fileExists(metaPath(ticker))))) indexFunds.push({ ...previous, metrics: withYieldBasis(previous.metrics) });
   }
   indexFunds.sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
@@ -2104,7 +2104,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -2160,11 +2160,11 @@ export async function runtimeControls(env: Record<string, string | undefined> = 
 // Entry point (kept at the end: main() relies on the let bindings above)
 // ---------------------------------------------------------------------------
 
-if (import.meta.main) {
+if (require.main === module) {
   if (process.argv.includes('-h') || process.argv.includes('--help')) {
     printHelp();
   } else {
-    await main().catch((error: unknown) => {
+    main().catch((error: unknown) => {
       console.error(`[ ${'error'.padEnd(9)} ] ${untaggedMessage(error)}`);
       process.exitCode = 1;
     });
