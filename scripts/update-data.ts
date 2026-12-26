@@ -337,7 +337,11 @@ const HOLDINGS_PAGE_SIZE_FALLBACK = 250;
 /** Funds whose holdings legitimately fail a holdingsGuard check (geared, futures, look-through, top-N lists): ticker, or '*' for every fund -> relaxed checks. */
 export const HOLDINGS_GUARD_RELAX: Record<string, string[]> = {};
 /** Funds the issuer closed, each confirmed from an SEC filing or the issuer notice (`source`): never fetched or guarded, last published data kept, index row marked closed. */
-export const CLOSED_FUNDS: ClosedFund[] = [];
+export const CLOSED_FUNDS: ClosedFund[] = [
+  // SEC 497 of 2026-11-12: last day of trading 2026-12-09, liquidation 2026-12-15
+  { ticker: 'MYCF', closed: '2026-12-09', source: 'https://www.sec.gov/Archives/edgar/data/1516212/000119312526458575/d512394d497.htm' },
+  { ticker: 'MYMF', closed: '2026-12-09', source: 'https://www.sec.gov/Archives/edgar/data/1516212/000119312526458575/d512394d497.htm' },
+];
 const HISTORY_PAGE_SIZE_FALLBACK = 1000;
 const CONCURRENCY_FALLBACK = 2;
 const REQUEST_SLEEP_FALLBACK = 1;
