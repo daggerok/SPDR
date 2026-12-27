@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
-  CLOSED_FUNDS,
+  CLOSED_FUNDS, REMOVED_FUNDS,
   CONTROL_NAMES,
   RETURNS_BASIS,
   annualizedToTotal,
@@ -775,7 +775,18 @@ describe('pipeline 2', () => {
       await runMain();
       expect(calls.filter((url) => /xlk/i.test(url))).toEqual([]);
       expect(snap()).toEqual(closed);
+      // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+      REMOVED_FUNDS.push('XLK');
+      watch(['SPY', 'XLK', 'GLD']); // the catalog lists it again
+      await runMain({ TICKERS: 'SPY' });
+      expect(readJson(dir, 'index.json').funds.map((f: any) => f.ticker)).toEqual(['GLD', 'SPY', 'XLK']);
+      for (let i = 0; i < 2; i++) {
+        await runMain();
+        expect(readJson(dir, 'index.json').funds.map((f: any) => f.ticker)).toEqual(['GLD', 'SPY']);
+        expect(listFiles(dir).filter((f) => f.includes('XLK'))).toEqual([]);
+      }
     } finally {
+      if (REMOVED_FUNDS.includes('XLK')) REMOVED_FUNDS.splice(REMOVED_FUNDS.indexOf('XLK'), 1);
       CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
     }
   });
