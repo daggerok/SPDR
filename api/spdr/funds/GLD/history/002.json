@@ -2,7 +2,7 @@
   "ticker": "GLD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 5600,
+  "totalRows": 5601,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "27-Jan-2023",
+      "NAV": "178.867741",
+      "Shares Outstanding": "317400000",
+      "Total Net Assets": "56772620882.99"
+    },
     {
       "Date": "26-Jan-2023",
       "NAV": "179.744272",
@@ -6003,12 +6009,6 @@
       "NAV": "122.519892",
       "Shares Outstanding": "262800000",
       "Total Net Assets": "32198227535.23"
-    },
-    {
-      "Date": "11-Mar-2019",
-      "NAV": "122.114869",
-      "Shares Outstanding": "261800000",
-      "Total Net Assets": "31969672787.38"
     }
   ]
 }

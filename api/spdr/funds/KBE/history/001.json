@@ -2,7 +2,7 @@
   "ticker": "KBE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5312,
+  "totalRows": 5313,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "24-Dec-2026",
+      "NAV": "57.528521",
+      "Shares Outstanding": "23652118",
+      "Total Net Assets": "1360671368.12"
+    },
     {
       "Date": "23-Dec-2026",
       "NAV": "57.008037",
@@ -6003,12 +6009,6 @@
       "NAV": "45.173769",
       "Shares Outstanding": "37352118",
       "Total Net Assets": "1687335940.73"
-    },
-    {
-      "Date": "29-Dec-2022",
-      "NAV": "45.380432",
-      "Shares Outstanding": "37552118",
-      "Total Net Assets": "1704131344.27"
     }
   ]
 }
