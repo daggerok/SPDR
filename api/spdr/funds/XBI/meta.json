@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$157.15",
-    "value": 157.15,
-    "asOfDate": "Dec 24 2026"
+    "display": "$155.36",
+    "value": 155.36,
+    "asOfDate": "Dec 28 2026"
   },
   "aum": {
-    "display": "$10,792.46 M",
-    "value": 10792460000,
-    "asOfDate": "Dec 24 2026"
+    "display": "$10,618.94 M",
+    "value": 10618940000,
+    "asOfDate": "Dec 28 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$157.14",
-    "premiumDiscount": "0.02%"
+    "closePrice": "$155.30",
+    "premiumDiscount": "-0.02%"
   },
   "inceptionDate": "Jan 31 2006",
   "returns": {
@@ -98,8 +98,8 @@
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
     "indicatedDividendYield": null,
-    "secYield": -0.2,
-    "secYieldUnsubsidized": -0.2,
+    "secYield": -0.21,
+    "secYieldUnsubsidized": -0.21,
     "tr1yText": "30.70%",
     "tr3yText": "113.67%",
     "tr5yText": "38.75%",
@@ -110,8 +110,8 @@
     "siAnnText": "11.81%",
     "indicatedDividendYieldText": null,
     "dividendYieldText": "0.09%",
-    "secYieldText": "-0.20%",
-    "secYieldUnsubsidizedText": "-0.20%",
+    "secYieldText": "-0.21%",
+    "secYieldUnsubsidizedText": "-0.21%",
     "ytdText": "31.54%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-11-30"
@@ -792,7 +792,7 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "24-Dec-2026",
+    "asOfDate": "28-Dec-2026",
     "status": "ok"
   },
   "history": {
@@ -809,12 +809,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 497,
+    "totalRows": 498,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "24-Dec-2026"
+    "asOfDate": "28-Dec-2026"
   }
 }
