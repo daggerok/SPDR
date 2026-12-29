@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$47.70",
-    "value": 47.7,
-    "asOfDate": "Dec 24 2026"
+    "display": "$47.36",
+    "value": 47.36,
+    "asOfDate": "Dec 28 2026"
   },
   "aum": {
-    "display": "$11.93 M",
-    "value": 11930000,
-    "asOfDate": "Dec 24 2026"
+    "display": "$11.84 M",
+    "value": 11840000,
+    "asOfDate": "Dec 28 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$47.63",
-    "premiumDiscount": "-0.11%"
+    "closePrice": "$47.35",
+    "premiumDiscount": "-0.02%"
   },
   "inceptionDate": "Sep 09 2024",
   "returns": {
@@ -128,6 +128,14 @@
     ],
     "rows": [
       [
+        "12/29/2026",
+        "12/29/2026",
+        "12/31/2026",
+        "0.127586",
+        "0.000000",
+        "0.000000"
+      ],
+      [
         "12/29/2025",
         "12/29/2025",
         "12/31/2025",
@@ -156,7 +164,7 @@
     "status": "ok"
   },
   "history": {
-    "totalRows": 577,
+    "totalRows": 578,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -164,12 +172,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 497,
+    "totalRows": 498,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "24-Dec-2026"
+    "asOfDate": "28-Dec-2026"
   }
 }

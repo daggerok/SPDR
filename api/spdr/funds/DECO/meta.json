@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$51.77",
-    "value": 51.77,
-    "asOfDate": "Dec 24 2026"
+    "display": "$51.22",
+    "value": 51.22,
+    "asOfDate": "Dec 28 2026"
   },
   "aum": {
-    "display": "$15.01 M",
-    "value": 15010000,
-    "asOfDate": "Dec 24 2026"
+    "display": "$14.85 M",
+    "value": 14850000,
+    "asOfDate": "Dec 28 2026"
   },
   "pricing": {
     "exchange": "NASDAQ REGULAR MARKET",
-    "closePrice": "$51.79",
-    "premiumDiscount": "0.10%"
+    "closePrice": "$51.21",
+    "premiumDiscount": "-0.01%"
   },
   "inceptionDate": "Sep 09 2024",
   "returns": {
@@ -97,7 +97,7 @@
     "dividendYield": 1.03,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 1.01,
+    "indicatedDividendYield": 1.02,
     "secYield": 0.01,
     "secYieldUnsubsidized": 0.01,
     "tr1yText": "-0.52%",
@@ -108,7 +108,7 @@
     "cagr5yText": null,
     "cagr10yText": null,
     "siAnnText": "39.41%",
-    "indicatedDividendYieldText": "1.01%",
+    "indicatedDividendYieldText": "1.02%",
     "dividendYieldText": "1.03%",
     "secYieldText": "0.01%",
     "secYieldUnsubsidizedText": "0.01%",
@@ -127,6 +127,14 @@
       "LT Cap Gains"
     ],
     "rows": [
+      [
+        "12/29/2026",
+        "12/29/2026",
+        "12/31/2026",
+        "0.203211",
+        "0.000000",
+        "0.000000"
+      ],
       [
         "12/29/2025",
         "12/29/2025",
@@ -156,7 +164,7 @@
     "status": "ok"
   },
   "history": {
-    "totalRows": 577,
+    "totalRows": 578,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
@@ -164,12 +172,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 497,
+    "totalRows": 498,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "24-Dec-2026"
+    "asOfDate": "28-Dec-2026"
   }
 }

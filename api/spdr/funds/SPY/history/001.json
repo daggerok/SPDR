@@ -2,7 +2,7 @@
   "ticker": "SPY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5807,
+  "totalRows": 5808,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "28-Dec-2026",
+      "NAV": "738.691111",
+      "Shares Outstanding": "1068432116",
+      "Total Net Assets": "789241307122.21"
+    },
     {
       "Date": "24-Dec-2026",
       "NAV": "739.846794",
@@ -6003,12 +6009,6 @@
       "NAV": "380.924272",
       "Shares Outstanding": "927282116",
       "Total Net Assets": "353224264537.45"
-    },
-    {
-      "Date": "30-Dec-2022",
-      "NAV": "382.442976",
-      "Shares Outstanding": "932632116",
-      "Total Net Assets": "356678601861.66"
     }
   ]
 }
