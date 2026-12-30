@@ -2,7 +2,7 @@
   "ticker": "GLD",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 5601,
+  "totalRows": 5602,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "24-Mar-2015",
+      "NAV": "114.346495",
+      "Shares Outstanding": "249300000",
+      "Total Net Assets": "28506581313.93"
+    },
     {
       "Date": "23-Mar-2015",
       "NAV": "113.843739",
@@ -6003,12 +6009,6 @@
       "NAV": "138.273687",
       "Shares Outstanding": "399200000",
       "Total Net Assets": "55198855842.92"
-    },
-    {
-      "Date": "31-Mar-2011",
-      "NAV": "140.323766",
-      "Shares Outstanding": "399200000",
-      "Total Net Assets": "56017247422.78"
     }
   ]
 }

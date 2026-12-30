@@ -2,7 +2,7 @@
   "ticker": "DWX",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4750,
+  "totalRows": 4751,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "23-Jan-2015",
+      "NAV": "42.822615",
+      "Shares Outstanding": "31201326",
+      "Total Net Assets": "1336122355.59"
+    },
     {
       "Date": "22-Jan-2015",
       "NAV": "42.773525",
@@ -6003,12 +6009,6 @@
       "NAV": "57.668671",
       "Shares Outstanding": "6401326",
       "Total Net Assets": "369155963.59"
-    },
-    {
-      "Date": "04-Feb-2011",
-      "NAV": "57.345891",
-      "Shares Outstanding": "6401326",
-      "Total Net Assets": "367089741.24"
     }
   ]
 }
