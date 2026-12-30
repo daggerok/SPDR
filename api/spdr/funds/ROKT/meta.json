@@ -28,18 +28,18 @@
     "value": null
   },
   "nav": {
-    "display": "$99.44",
-    "value": 99.44,
-    "asOfDate": "Dec 28 2026"
+    "display": "$99.25",
+    "value": 99.25,
+    "asOfDate": "Dec 29 2026"
   },
   "aum": {
-    "display": "$137.22 M",
-    "value": 137220000,
-    "asOfDate": "Dec 28 2026"
+    "display": "$136.96 M",
+    "value": 136960000,
+    "asOfDate": "Dec 29 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$99.37",
+    "closePrice": "$99.16",
     "premiumDiscount": "-0.01%"
   },
   "inceptionDate": "Oct 22 2018",
@@ -98,8 +98,8 @@
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
     "indicatedDividendYield": 0.22,
-    "secYield": 0.2,
-    "secYieldUnsubsidized": 0.2,
+    "secYield": 0.19,
+    "secYieldUnsubsidized": 0.19,
     "tr1yText": "27.19%",
     "tr3yText": "139.11%",
     "tr5yText": "163.69%",
@@ -110,8 +110,8 @@
     "siAnnText": "16.56%",
     "indicatedDividendYieldText": "0.22%",
     "dividendYieldText": "0.22%",
-    "secYieldText": "0.20%",
-    "secYieldUnsubsidizedText": "0.20%",
+    "secYieldText": "0.19%",
+    "secYieldUnsubsidizedText": "0.19%",
     "ytdText": "15.94%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-11-30"
@@ -400,11 +400,11 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "28-Dec-2026",
+    "asOfDate": "29-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 2056,
+    "totalRows": 2057,
     "pageSize": 1000,
     "pageCount": 3,
     "pages": [
@@ -414,12 +414,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 498,
+    "totalRows": 499,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "28-Dec-2026"
+    "asOfDate": "29-Dec-2026"
   }
 }

@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$35.25",
-    "value": 35.25,
-    "asOfDate": "Dec 28 2026"
+    "display": "$32.64",
+    "value": 32.64,
+    "asOfDate": "Dec 29 2026"
   },
   "aum": {
-    "display": "$1,433.80 M",
-    "value": 1433800000,
-    "asOfDate": "Dec 28 2026"
+    "display": "$1,331.40 M",
+    "value": 1331400000,
+    "asOfDate": "Dec 29 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$35.26",
-    "premiumDiscount": "-0.02%"
+    "closePrice": "$32.60",
+    "premiumDiscount": "0.01%"
   },
   "inceptionDate": "Apr 25 2012",
   "returns": {
@@ -94,12 +94,12 @@
     "cagr5y": 10.22,
     "cagr10y": 8.07,
     "siAnn": 4.51,
-    "dividendYield": 3.05,
+    "dividendYield": 9,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
     "indicatedDividendYield": 0.83,
-    "secYield": 3.31,
-    "secYieldUnsubsidized": 3.31,
+    "secYield": 3.78,
+    "secYieldUnsubsidized": 3.78,
     "tr1yText": "14.73%",
     "tr3yText": "42.84%",
     "tr5yText": "62.67%",
@@ -109,9 +109,9 @@
     "cagr10yText": "8.07%",
     "siAnnText": "4.51%",
     "indicatedDividendYieldText": "0.83%",
-    "dividendYieldText": "3.05%",
-    "secYieldText": "3.31%",
-    "secYieldUnsubsidizedText": "3.31%",
+    "dividendYieldText": "9.00%",
+    "secYieldText": "3.78%",
+    "secYieldUnsubsidizedText": "3.78%",
     "ytdText": "13.64%",
     "returnsBasis": "official SSGA month-end NAV total returns (YTD, 1Y, annualized 3Y/5Y/10Y and since inception); tr3y/tr5y/tr10y are derived from the official annualized figures as (1 + CAGR)^n - 1; no Yahoo or market-price estimates",
     "performanceAsOf": "2026-11-30"
@@ -608,7 +608,7 @@
     "pages": [
       "./holdings/001.json"
     ],
-    "asOfDate": "28-Dec-2026",
+    "asOfDate": "29-Dec-2026",
     "status": "ok"
   },
   "history": {
@@ -623,12 +623,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 498,
+    "totalRows": 499,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "28-Dec-2026"
+    "asOfDate": "29-Dec-2026"
   }
 }
