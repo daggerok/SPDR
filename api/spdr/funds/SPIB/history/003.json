@@ -2,7 +2,7 @@
   "ticker": "SPIB",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4502,
+  "totalRows": 4503,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "15-Jan-2019",
+      "NAV": "33.179596",
+      "Shares Outstanding": "121300072",
+      "Total Net Assets": "4024687342.23"
+    },
     {
       "Date": "14-Jan-2019",
       "NAV": "33.160005",
@@ -6003,12 +6009,6 @@
       "NAV": "34.467797",
       "Shares Outstanding": "15700072",
       "Total Net Assets": "541146901.48"
-    },
-    {
-      "Date": "26-Jan-2015",
-      "NAV": "34.449026",
-      "Shares Outstanding": "15700072",
-      "Total Net Assets": "540852194.62"
     }
   ]
 }

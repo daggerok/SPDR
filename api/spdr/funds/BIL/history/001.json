@@ -2,7 +2,7 @@
   "ticker": "BIL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4931,
+  "totalRows": 4932,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "30-Dec-2026",
+      "NAV": "91.35961",
+      "Shares Outstanding": "574624503",
+      "Total Net Assets": "52497470586.05"
+    },
     {
       "Date": "29-Dec-2026",
       "NAV": "91.347732",
@@ -6003,12 +6009,6 @@
       "NAV": "91.456399",
       "Shares Outstanding": "296794503",
       "Total Net Assets": "27143756504.37"
-    },
-    {
-      "Date": "04-Jan-2023",
-      "NAV": "91.456433",
-      "Shares Outstanding": "295644503",
-      "Total Net Assets": "27038591684.22"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EFAX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2559,
+  "totalRows": 2560,
   "headers": [
     "Date",
     "NAV",
@@ -10,6 +10,12 @@
     "Total Net Assets"
   ],
   "rows": [
+    {
+      "Date": "30-Dec-2026",
+      "NAV": "51.475174",
+      "Shares Outstanding": "9100000",
+      "Total Net Assets": "468424082.72"
+    },
     {
       "Date": "29-Dec-2026",
       "NAV": "51.450768",
@@ -6003,12 +6009,6 @@
       "NAV": "68.692499",
       "Shares Outstanding": "3500000",
       "Total Net Assets": "240423746.76"
-    },
-    {
-      "Date": "04-Jan-2023",
-      "NAV": "69.410891",
-      "Shares Outstanding": "3500000",
-      "Total Net Assets": "242938119.83"
     }
   ]
 }
