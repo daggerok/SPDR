@@ -2,7 +2,7 @@
   "ticker": "GWX",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 2064,
+  "totalRows": 2065,
   "headers": [
     "Name",
     "Ticker",
@@ -14,16 +14,6 @@
     "Local Currency"
   ],
   "rows": [
-    {
-      "Name": "VERDERA ENERGY CORP",
-      "Ticker": "VUECF",
-      "Identifier": "92339J107",
-      "SEDOL": "BNRQDQ8",
-      "Weight": "0.000216",
-      "Sector": "-",
-      "Shares Held": "11313",
-      "Local Currency": "USD"
-    },
     {
       "Name": "ENPLUS CO LTD",
       "Ticker": "-",
@@ -43,6 +33,16 @@
       "Sector": "-",
       "Shares Held": "3435",
       "Local Currency": "KRW"
+    },
+    {
+      "Name": "SOUTH KOREAN WON",
+      "Ticker": "-",
+      "Identifier": "KRW999999",
+      "SEDOL": "-",
+      "Weight": "0.000069",
+      "Sector": "-",
+      "Shares Held": "622464279",
+      "Local Currency": "-"
     },
     {
       "Name": "WELLBIOTEC CO LTD",
@@ -653,6 +653,16 @@
       "Sector": "-",
       "Shares Held": "21873",
       "Local Currency": "AUD"
+    },
+    {
+      "Name": "US DOLLAR",
+      "Ticker": "-",
+      "Identifier": "999USDZ92",
+      "SEDOL": "-",
+      "Weight": "-0.000737",
+      "Sector": "-",
+      "Shares Held": "-6540.38",
+      "Local Currency": "USD"
     }
   ]
 }
