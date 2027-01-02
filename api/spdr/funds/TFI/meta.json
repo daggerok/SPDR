@@ -28,19 +28,19 @@
     "value": null
   },
   "nav": {
-    "display": "$42.85",
-    "value": 42.85,
-    "asOfDate": "Dec 23 2026"
+    "display": "$43.32",
+    "value": 43.32,
+    "asOfDate": "Dec 30 2026"
   },
   "aum": {
-    "display": "$2,963.12 M",
-    "value": 2963120000,
-    "asOfDate": "Dec 23 2026"
+    "display": "$3,255.62 M",
+    "value": 3255620000,
+    "asOfDate": "Dec 30 2026"
   },
   "pricing": {
     "exchange": "NYSE ARCA",
-    "closePrice": "$42.90",
-    "premiumDiscount": "0.16%"
+    "closePrice": "$43.32",
+    "premiumDiscount": "0.07%"
   },
   "inceptionDate": "Sep 11 2007",
   "returns": {
@@ -94,10 +94,10 @@
     "cagr5y": -0.43,
     "cagr10y": 1.81,
     "siAnn": 2.88,
-    "dividendYield": 3.8,
+    "dividendYield": 3.77,
     "dividendYieldSource": "official",
     "dividendYieldBasis": "official-other",
-    "indicatedDividendYield": 3.79,
+    "indicatedDividendYield": 3.75,
     "secYield": 4.06,
     "secYieldUnsubsidized": 4.06,
     "tr1yText": "-0.24%",
@@ -108,8 +108,8 @@
     "cagr5yText": "-0.43%",
     "cagr10yText": "1.81%",
     "siAnnText": "2.88%",
-    "indicatedDividendYieldText": "3.79%",
-    "dividendYieldText": "3.80%",
+    "indicatedDividendYieldText": "3.75%",
+    "dividendYieldText": "3.77%",
     "secYieldText": "4.06%",
     "secYieldUnsubsidizedText": "4.06%",
     "ytdText": "-0.43%",
@@ -1986,7 +1986,7 @@
     ]
   },
   "holdings": {
-    "totalRows": 2176,
+    "totalRows": 2244,
     "pageSize": 250,
     "pageCount": 9,
     "pages": [
@@ -2000,11 +2000,11 @@
       "./holdings/008.json",
       "./holdings/009.json"
     ],
-    "asOfDate": "24-Dec-2026",
+    "asOfDate": "31-Dec-2026",
     "status": "ok"
   },
   "history": {
-    "totalRows": 4854,
+    "totalRows": 4858,
     "pageSize": 1000,
     "pageCount": 5,
     "pages": [
@@ -2016,12 +2016,12 @@
     ]
   },
   "premiumDiscountHistory": {
-    "totalRows": 496,
+    "totalRows": 251,
     "pageSize": 1000,
     "pageCount": 1,
     "pages": [
       "./premium-discount/001.json"
     ],
-    "asOfDate": "23-Dec-2026"
+    "asOfDate": "31-Dec-2026"
   }
 }
